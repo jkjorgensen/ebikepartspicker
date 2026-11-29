@@ -82,18 +82,33 @@ def buy(pr,label=None):
   vendor = pr.get('v') or host(pr['url'])
   if pr.get('aff'): return f'<a class="sbuy sbuy-voro" href="{e(pr["url"])}" rel="sponsored noopener" target="_blank">Buy at {e(vendor)}</a> <a class="sp-chk" href="/affiliate-disclosure">(affiliate link)</a>'
   return f'<a class="sbuy" href="{e(pr["url"])}" rel="noopener" target="_blank">View at {e(vendor)}</a>'
-def fit_title(t,mx=70):
-  """Keep titles <=70 chars: drop middle ' | ' segments, then shorten long phrases, then trim the name at a word."""
+def fit_title(t,mx=60):
+  """Shorten titles without ever emitting an ellipsis.
+  Prefer <=60 chars by dropping middle phrases. Compare titles with two
+  bike names may stay <=70 so a name is not cut off. Long product names
+  are trimmed at a word boundary, with no trailing '…'.
+  The old ': Parts List & Total' → ' Build' replacement is gone: the guide
+  template already contains 'Build' and it produced 'Build Build'."""
   if len(t)<=mx: return t
-  for a,b in [(' — Fitment, Specs & Prices',' — Fit & Prices'),(' | Fit-Checked, Prices Checked',''),(' Upgrades & Parts',' Parts'),(': Parts List & Total',' Build'),(': Which Bikes They Fit',''),(' Upgrades',''),(' — Fit & Prices','')]:
+  for a,b in [(' — Fitment, Specs & Prices',' — Fit & Prices'),(' | Fit-Checked, Prices Checked',''),(' Upgrades & Parts',' Parts'),(': Which Bikes They Fit',''),(' Fit-Checked Parts by Goal',' Parts by Goal'),(' Parts by Goal',' Parts'),(' Upgrades',''),(' — Fit & Prices','')]:
     if len(t)<=mx: break
     t=t.replace(a,b)
   if len(t)<=mx: return t
+  if ' vs ' in t and len(t)<=70: return t
   suf=' | eBikePartsPicker'
   main=t[:-len(suf)] if t.endswith(suf) else t
-  room=mx-len(suf)
-  if len(main)>room: main=main[:room-1].rsplit(' ',1)[0].rstrip(' ,-|/:(—')+'…'
-  return main+suf
+  room=mx-len(suf) if t.endswith(suf) else mx
+  if len(main)>room:
+    cut=main[:room].rsplit(' ',1)[0].rstrip(' ,-|/:(—')
+    main=cut if cut else main[:room].rstrip(' ,-|/:(—')
+    drop={'for','the','and','or','of','to','with','on','in','by','at','vs','&','|','-','/','+'}
+    while main:
+      last=main.split()[-1]
+      if last.lower().rstrip(' ,-|/:(—') in drop or last in {'&','|','-','/','+'}:
+        main=' '.join(main.split()[:-1]).rstrip(' ,-|/:(—')
+      else:
+        break
+  return main+suf if t.endswith(suf) else main
 def fit_desc(d,mn=50,mx=160):
   d=re.sub(r'\s+',' ',d or '').strip()
   if len(d)>mx: d=d[:mx-1].rsplit(' ',1)[0].rstrip(' ,;:.(—-')+'…'
@@ -179,8 +194,9 @@ for b in seo_bikes:
     if ps: cats.append((c,sorted(ps,key=lambda p:(not (p['price'] or {}).get('aff'),p['status']!='confirmed',(p['price'] or {}).get('p') or 9e9))))
   nconf=sum(p['status']=='confirmed' for p in parts)
   if nconf:
-    lede=f'{nconf} aftermarket parts that fit the {e(b["name"])}: each is either listed for this bike by the seller or manufacturer, or sold as a universal-fit part. Prices were checked on the retailer\u2019s page. Pick parts to see your build\u2019s total price, weight and estimated power.'
-    desc=f'{nconf} aftermarket parts that fit the {b["name"]}: suspension, wheels, brakes, controls and more, with retailer prices (stock last checked {STOCK_CHECKED}). Build and price your {b["name"]}.'
+    pw,vf=('part','fits') if nconf==1 else ('parts','fit')
+    lede=f'{nconf} aftermarket {pw} that {vf} the {e(b["name"])}: each is either listed for this bike by the seller or manufacturer, or sold as a universal-fit part. Prices were checked on the retailer\u2019s page. Pick parts to see your build\u2019s total price, weight and estimated power.'
+    desc=f'{nconf} aftermarket {pw} that {vf} the {b["name"]}: suspension, wheels, brakes, controls and more, with retailer prices (stock last checked {STOCK_CHECKED}). Build and price your {b["name"]}.'
   else:
     lede=f'No aftermarket parts are confirmed to fit the {e(b["name"])} yet. Open the builder to browse unverified options, or check back as we add exact-model evidence.'
     desc=f'Build and price the {b["name"]}. No confirmed aftermarket fitment yet. Specs and a link to the parts builder are below.'
@@ -192,7 +208,7 @@ for b in seo_bikes:
   bikebuy=bike_buy_html(bid, b['name'])
   faqh,faqld=G.bike_faq(b,D,ROOT,BUY_URLS,bike_price,{c['id']:c['name'] for c in D['cats']},lambda d: os.path.isdir(os.path.join(ROOT,'compare',d)),BASE)
   gl=''.join(f'<li><a href="/guides/{bid}-{g["tier"]}/">{e(b["name"])} {e(TIER.get(g["tier"],g["tier"]))} build</a></li>' for g in guides_by_bike.get(bid,[]))
-  extra=_fb.strip_html(FEATURED_BY_BIKE.get(bid,[]), e)+(f'<h2>Build guides</h2><ul class="seo-links">{gl}</ul>' if gl else '')+(f'<p><a href="/power/#{bid}">Power upgrades for the {e(b["name"])}</a></p>' if bid in power_bikes else '')
+  extra=_fb.strip_html(FEATURED_BY_BIKE.get(bid,[]), e)+(f'<h2>Build guides</h2><ul class="seo-links">{gl}</ul>' if gl else '')+(f'<p><a href="/power/#{bid}">Power upgrades for the {e(b["name"])}</a></p>' if bid in power_bikes else '')+('<p><a href="/guides/">All build guides</a></p>')
   toc=' '.join(f'<a href="#{c["id"]}">{e(c["name"])}</a>' for c,_ in cats)
   secs=''.join(f'<section id="{c["id"]}" class="bk-sec" style="--n:{len(ps)}"><h2>{e(c["name"])} for the {e(b["name"])}</h2><ul class="sp-list" data-ux-fitlist>{"".join(partrow(p,bid) for p in ps)}</ul></section>' for c,ps in cats)
   body=f"""<h1>{e(b['name'])} upgrades &amp; parts</h1>
@@ -203,7 +219,8 @@ for b in seo_bikes:
 <p class="seo-cta"><a class="cta" href="{e(builder(bid))}">Build your {e(b['name'])}</a></p>
 {extra}<nav class="seo-toc">{toc}</nav>{secs}
 {faqh}{G.guide_bike_buy(b,BUY_URLS,bike_buy_html)}<p>{FM}<a href="/bikes/">All bikes</a></p>"""
-  il={"@context":"https://schema.org","@type":"ItemList","name":f"{b['name']} upgrades and parts","numberOfItems":len(parts),"itemListElement":[{"@type":"ListItem","position":i+1,"name":p['name']} for i,p in enumerate(parts[:100])]}
+  shown=parts[:100]
+  il={"@context":"https://schema.org","@type":"ItemList","name":f"{b['name']} upgrades and parts","numberOfItems":len(shown),"itemListElement":[{"@type":"ListItem","position":i+1,"name":p['name']} for i,p in enumerate(shown)]}
   u=page(f'/bikes/{bid}/',f"{b['name']} Upgrades & Parts | Fit-Checked, Prices Checked | eBikePartsPicker",
     desc,
     body,[('Home','/'),('Bikes','/bikes/'),(b['name'],f'/bikes/{bid}/')],(BASE+f'/img/og/{bid}.jpg' if pimg==bid else None),[il]+([faqld] if faqld else []),preload=f'<link rel="preload" as="image" href="/img/bikes/{pimg}-800.webp?v={IMGV}" imagesrcset="/img/bikes/{pimg}-800.webp?v={IMGV} 800w, /img/bikes/{pimg}.webp?v={IMGV} 1600w" imagesizes="(max-width: 900px) 100vw, 720px" fetchpriority="high">',robots=('noindex,follow' if len(parts)<THIN else None))
@@ -231,16 +248,39 @@ for g in D['guides']:
 <p class="seo-cta"><a class="cta" href="{e(builder(b['id'],sel))}">Customize this build</a>{(' <a class="sbuy sbuy-voro" href="'+e(b['srcUrl'])+'" rel="sponsored noopener" target="_blank">Buy the '+e(b['name'])+' at Voro Motors</a> <a class="sp-chk" href="/affiliate-disclosure">(affiliate link)</a>') if b['src']=='voro' and b['srcUrl'] and not G.is_aff_buy(BUY_URLS.get(b['id'])) else ''}</p>{G.guide_bike_buy(b,BUY_URLS,bike_buy_html)}{pw}
 <div class="seo-pc"><div><h2>Pros</h2><ul>{pc}</ul></div><div><h2>Cons</h2><ul>{cc}</ul></div></div>
 <p>More: <a href="/bikes/{b['id']}/">all {e(b['name'])} parts</a>{''.join(f' \u00b7 <a href="/guides/{b["id"]}-{o["tier"]}/">{e(TIER.get(o["tier"]))} build</a>' for o in guides_by_bike[b['id']] if o['tier']!=g['tier'])}</p>"""
-  urls.append(page(f'/guides/{b["id"]}-{g["tier"]}/',f"{b['name']} {tn} Build: Parts List & Total ({money(tot)}) | eBikePartsPicker",
-    f"{tn} {b['name']} build: {', '.join(r['name'] for r in g['rows'][:3])}. Every part fit-confirmed, retailer prices, stock last checked {STOCK_CHECKED}. Parts total {money(tot)}.",
+  st={'budget':'Budget','smart':'Smart','dream':'Dream'}.get(g['tier'],tn)
+  gdesc=None
+  tail=f'Every part fit-confirmed, prices checked {STOCK_CHECKED}. Total {money(tot)}.'
+  for k in (3,2,1,0):
+    names=', '.join(r['name'] for r in g['rows'][:k])
+    cand=f"{tn} {b['name']} build"+ (f": {names}." if names else ".")+f" {tail}"
+    if len(cand)<=160:
+      gdesc=cand; break
+  if gdesc is None: gdesc=cand
+  gt=f"{b['name']} {st} Build {money(tot)} | eBikePartsPicker"
+  if len(gt)>60: gt=f"{b['name']} {st} {money(tot)} | eBikePartsPicker"
+  urls.append(page(f'/guides/{b["id"]}-{g["tier"]}/',gt,
+    gdesc,
     body,[('Home','/'),('Bikes','/bikes/'),(b['name'],f'/bikes/{b["id"]}/'),(f'{tn} build',f'/guides/{b["id"]}-{g["tier"]}/')],BASE+f'/img/og/{b["id"]}.jpg'))
+# guides index
+_gi=[]
+for b in seo_bikes:
+  gs=guides_by_bike.get(b['id']) or []
+  if not gs: continue
+  items=''.join(f'<li><a href="/guides/{b["id"]}-{g["tier"]}/">{e(TIER.get(g["tier"],g["tier"]))} build</a> <span class="sp-chk">{money(sum(r["p"] for r in g["rows"]))}</span></li>' for g in gs)
+  _gi.append(f'<h2 id="{e(b["id"])}">{e(b["name"])}</h2><ul class="seo-links">{items}</ul>')
+if _gi:
+  urls.append(page('/guides/','E-Moto Build Guides | eBikePartsPicker',
+    f'{len(D["guides"])} fit-checked e-moto build guides, grouped by bike, with confirmed parts and checked prices. Stock last checked {STOCK_CHECKED}.',
+    f'<h1>Build guides</h1><p class="seo-lede">{len(D["guides"])} guides grouped by bike. Every part is a confirmed fit for that bike (the seller listing names it) and every price was checked on the retailer’s page.</p>'+''.join(_gi),
+    [('Home','/'),('Build guides','/guides/')]))
 # power
 ps=''
 for pw in D['power']:
   b=BK[pw['bike']]; tot=sum(r['p'] for r in pw['rows'])
   rows=''.join(f'<li class="sp-row"><span class="sp-noimg"></span><div class="sp-info"><span class="sp-cat">{e(r["cat"])}</span><strong>{e(r["name"])}</strong><div><span class="sp-price">{money(r["p"])}</span><span class="sp-chk">{e(r["v"])}, checked {e(r["chk"])}</span></div></div><div class="sp-act">{buy(r)}</div></li>' for r in pw['rows'])
   ps+=f'<section id="{b["id"]}"><h2>{e(b["name"])}: {e(pw["title"])}</h2><ul class="sp-list">{rows}</ul><p class="seo-total">Power upgrade total: <strong>{money(tot)}</strong></p><p><a href="/#power-{b["id"]}">See fit evidence, estimated system power and the limiting part</a></p></section>'
-urls.append(page('/power/','E-Moto Power Upgrades: Ultra Bee & Talaria MX4 Motor, Controller, Battery | eBikePartsPicker',
+urls.append(page('/power/','E-Moto Power Upgrades: Ultra Bee & MX4 | eBikePartsPicker',
   'Sourced power-upgrade combos for the Sur-Ron Ultra Bee and Talaria Sting MX4: motor, controller, battery and harness that the sellers say work together, with checked prices.',
   f'<h1>Power upgrades</h1><p class="seo-lede">Motor, controller and battery combos are only listed when seller or manufacturer listings show the parts fit the bike and work together (voltage, connectors or harness, mounting).</p>{ps}',
   [('Home','/'),('Power upgrades','/power/')]))
@@ -359,6 +399,55 @@ for c in SNAP['cats']:
     pr=min([x['p'] for x in o['prices'] if x.get('p') is not None] or [None]) if o['prices'] else None
     SI['p'].append([o['pid'],o['name'],c['id'],u,o['img'],fits,pr])
 open(os.path.join(ROOT,'search-index.json'),'w').write(json.dumps(SI,separators=(',',':'),ensure_ascii=False))
+
+def load_upcoming():
+  """Parse upcoming.js (UPCOMING + UPCOMING_CHECKED) with Node; never invent entries."""
+  import subprocess
+  src=os.path.join(ROOT,'upcoming.js')
+  js=('const fs=require("fs");const vm=require("vm");const c={};'
+      'vm.createContext(c);vm.runInContext(fs.readFileSync(process.argv[1],"utf8"),c);'
+      'process.stdout.write(JSON.stringify({checked:c.UPCOMING_CHECKED,items:c.UPCOMING}));')
+  out=subprocess.check_output(['node','-e',js,src])
+  data=json.loads(out)
+  if not data.get('checked') or not isinstance(data.get('items'),list):
+    raise SystemExit('could not parse UPCOMING from upcoming.js')
+  return data
+
+# Static /upcoming/ page: same entries as the Upcoming tab (skip status=shipping).
+_UPSTATUS={'shipping':'Shipping now','preorder':'Pre-order','announced':'Announced','rumored':'Rumored'}
+_up=load_upcoming()
+_up_items=[u for u in _up['items'] if u.get('status')!='shipping']
+_cards=[]
+_seob={b['id'] for b in seo_bikes}
+for u in _up_items:
+  bid=u.get('bikeId') or ''
+  img=''
+  if bid and os.path.exists(os.path.join(ROOT,'img','bikes',bid+'.webp')):
+    img=f'<img src="/img/bikes/{e(bid)}-800.webp?v={IMGV}" alt="{e(u["name"])} electric dirt bike" width="800" height="500" loading="lazy" decoding="async">'
+  else:
+    img='<div class="imgph">Official photo not released yet</div>'
+  st=u.get('status') or ''
+  lab=_UPSTATUS.get(st,st)
+  date=f'<div class="udate">{e(u["date"])}</div>' if u.get('date') else ''
+  blurb=f'<p class="blurb">{e(u["blurb"])}</p>' if u.get('blurb') else ''
+  meta=[]
+  if u.get('price'): meta.append(f'<span>{money(u["price"])} MSRP</span>')
+  if u.get('source'): meta.append(f'<a href="{e(u["source"])}" target="_blank" rel="noopener">Source</a>')
+  metah=f'<div class="umeta">{"".join(meta)}</div>' if meta else ''
+  cta=''
+  if bid and bid in BK:
+    if bid in _seob:
+      cta=f'<p><a class="cta" href="/bikes/{e(bid)}/">See {e(u["name"])} parts</a></p>'
+    else:
+      cta=f'<p><a class="cta" href="{e(builder(bid))}">Build the {e(u["name"])}</a></p>'
+  _cards.append(f'<div class="card">{img}<div class="body"><div class="urow"><h3>{e(u["name"])}</h3><span class="ustatus {e(st)}">{e(lab)}</span></div>{date}{blurb}{metah}{cta}</div></div>')
+_up_body=(f'<h1>Upcoming e-motos</h1>'
+          f'<p class="seo-lede">Release dates change — checked {e(_up["checked"])}. This list matches the Upcoming tab: announced and pre-order bikes only. Bikes already shipping are on the Parts by bike pages.</p>'
+          f'<div class="cards">{"".join(_cards)}</div>')
+urls.append(page('/upcoming/','Upcoming E-Motos | eBikePartsPicker',
+  f'Announced and pre-order e-motos, with listed prices and sources. Release dates change — checked {_up["checked"]}.',
+  _up_body,[('Home','/'),('Upcoming e-motos','/upcoming/')]))
+
 static=['/','/about.html','/fitment-methodology.html','/affiliate-disclosure.html','/contact.html','/privacy.html','/terms.html','/report-a-part.html','/submission-guidelines.html','/submit-build.html']
 allu=[BASE+(s[:-5] if s.endswith('.html') else s) for s in static if os.path.exists(os.path.join(ROOT,s.strip('/') or 'index.html'))]+[u for u in urls if u not in NOINDEX]
 open(os.path.join(ROOT,'sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in allu)+'</urlset>\n')
@@ -396,6 +485,15 @@ def _stamp_sw():
   else:
     print('sw.js already at',V)
 _stamp_sw()
+
+def _stamp_index_v():
+  """Bump index.html cache-busters that track V. Leave motion.*, vendor, track.js and forms.js alone."""
+  ip=os.path.join(ROOT,'index.html'); t=open(ip).read(); o=t
+  for _name in ('styles.css','data.js','upcoming.js','builds.js','buy.js','ux.js','app.js','quiz.js','compare.js','used.js'):
+    t=re.sub(r'((?:src|href)="'+re.escape(_name)+r'\?v=)[^"]+"', r'\g<1>'+V+'"', t)
+  if t!=o: open(ip,'w').write(t); print('index.html ?v= stamped to',V)
+  else: print('index.html ?v= already at',V)
+_stamp_index_v()
 
 # Nov 28 audit P1 (1b): home page, FAQ text, FAQ schema and data.js follow the real last stock-check
 # date and the real catalog counts, so crawlers and no-JS readers never see stale placeholders.
