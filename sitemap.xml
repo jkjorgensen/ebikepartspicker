@@ -76,6 +76,7 @@
   <url><loc>https://ebikepartspicker.net/guides/sr-budget/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ebikepartspicker.net/guides/sr-smart/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ebikepartspicker.net/guides/sr-dream/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/guides/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ebikepartspicker.net/power/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/motor/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/controller/</loc><lastmod>2026-11-29</lastmod></url>
@@ -2689,26 +2690,27 @@
   <url><loc>https://ebikepartspicker.net/parts/titanium/titanium-warp9-countershaft-bolt-stark-varg/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/titanium/mtnmotoworks-tuttio-soleil-01-titanium-bolt-kit/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/titanium/chargedcycleworks-warp9-titanium-sprocket-bolts/</loc><lastmod>2026-11-29</lastmod></url>
-<url><loc>https://ebikepartspicker.net/upgrades/lightbee/</loc></url>
-<url><loc>https://ebikepartspicker.net/upgrades/ss20/</loc></url>
-<url><loc>https://ebikepartspicker.net/upgrades/mx4/</loc></url>
-<url><loc>https://ebikepartspicker.net/upgrades/ultrabee/</loc></url>
-<url><loc>https://ebikepartspicker.net/upgrades/ss30/</loc></url>
-<url><loc>https://ebikepartspicker.net/upgrades/mx5/</loc></url>
-<url><loc>https://ebikepartspicker.net/upgrades/sr/</loc></url>
-<url><loc>https://ebikepartspicker.net/upgrades/ventus-plus/</loc></url>
-<url><loc>https://ebikepartspicker.net/upgrades/komodo/</loc></url>
-<url><loc>https://ebikepartspicker.net/compare/lightbee-vs-mx4/</loc></url>
-<url><loc>https://ebikepartspicker.net/compare/ultrabee-vs-mx5/</loc></url>
-<url><loc>https://ebikepartspicker.net/compare/lightbee-vs-ss20/</loc></url>
-<url><loc>https://ebikepartspicker.net/compare/sr-vs-ultrabee/</loc></url>
-<url><loc>https://ebikepartspicker.net/compare/ultrabee-vs-ss30/</loc></url>
-<url><loc>https://ebikepartspicker.net/compare/mx5-vs-ss30/</loc></url>
-<url><loc>https://ebikepartspicker.net/compare/lightbee-vs-sr/</loc></url>
-<url><loc>https://ebikepartspicker.net/compare/ss20-vs-mx4/</loc></url>
-<url><loc>https://ebikepartspicker.net/compare/ultrabee-vs-komodo/</loc></url>
-<url><loc>https://ebikepartspicker.net/compare/ventus-plus-vs-ultrabee/</loc></url>
-<url><loc>https://ebikepartspicker.net/compare/storm-bee-vs-ultrabee/</loc></url>
-<url><loc>https://ebikepartspicker.net/compare/mx4-vs-ss30/</loc></url>
-<url><loc>https://ebikepartspicker.net/compare/</loc></url>
+  <url><loc>https://ebikepartspicker.net/upcoming/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/upgrades/lightbee/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/upgrades/ss20/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/upgrades/mx4/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/upgrades/ultrabee/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/upgrades/ss30/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/upgrades/mx5/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/upgrades/sr/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/upgrades/ventus-plus/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/upgrades/komodo/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/compare/lightbee-vs-mx4/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/compare/ultrabee-vs-mx5/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/compare/lightbee-vs-ss20/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/compare/sr-vs-ultrabee/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/compare/ultrabee-vs-ss30/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/compare/mx5-vs-ss30/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/compare/lightbee-vs-sr/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/compare/ss20-vs-mx4/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/compare/ultrabee-vs-komodo/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/compare/ventus-plus-vs-ultrabee/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/compare/storm-bee-vs-ultrabee/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/compare/mx4-vs-ss30/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/compare/</loc><lastmod>2026-11-29</lastmod></url>
 </urlset>

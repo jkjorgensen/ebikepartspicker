@@ -6,19 +6,34 @@ R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D=json.load(open(f'{R}/data/seo-fit-snapshot.json'))
 BJ={b['id']:b for b in (lambda j:j if isinstance(j,list) else j['bikes'])(json.load(open(f'{R}/data/bikes.json')))}
 BK={b['id']:b for b in D['bikes']}
-BASE='https://ebikepartspicker.net'; IMGV='4.5.0'
-def fit_title(t,mx=70):
-  """Keep titles <=70 chars: drop middle ' | ' segments, then shorten long phrases, then trim the name at a word."""
+BASE='https://ebikepartspicker.net'
+# V, IMGV and TODAY stay in sync with scripts/build_seo.py.
+_m=re.search(r"V='([^']+)'; IMGV='([^']+)'; TODAY='([^']+)'", open(f'{R}/scripts/build_seo.py').read())
+V,IMGV,TODAY=_m.group(1),_m.group(2),_m.group(3)
+def fit_title(t,mx=60):
+  """Shorten titles without ever emitting an ellipsis. Prefer <=60 chars.
+  Compare titles with two bike names may stay <=70 so a name is not cut off.
+  The old ': Parts List & Total' -> ' Build' replacement is gone (it caused 'Build Build')."""
   if len(t)<=mx: return t
-  for a,b in [(' — Fitment, Specs & Prices',' — Fit & Prices'),(' | Fit-Checked, Prices Checked',''),(' Upgrades & Parts',' Parts'),(': Parts List & Total',' Build'),(': Which Bikes They Fit',''),(' Upgrades',''),(' — Fit & Prices','')]:
+  for a,b in [(' — Fitment, Specs & Prices',' — Fit & Prices'),(' | Fit-Checked, Prices Checked',''),(' Upgrades & Parts',' Parts'),(': Which Bikes They Fit',''),(' Fit-Checked Parts by Goal',' Parts by Goal'),(' Parts by Goal',' Parts'),(' Upgrades',''),(' — Fit & Prices','')]:
     if len(t)<=mx: break
     t=t.replace(a,b)
   if len(t)<=mx: return t
+  if ' vs ' in t and len(t)<=70: return t
   suf=' | eBikePartsPicker'
   main=t[:-len(suf)] if t.endswith(suf) else t
-  room=mx-len(suf)
-  if len(main)>room: main=main[:room-1].rsplit(' ',1)[0].rstrip(' ,-|/:(—')+'…'
-  return main+suf
+  room=mx-len(suf) if t.endswith(suf) else mx
+  if len(main)>room:
+    cut=main[:room].rsplit(' ',1)[0].rstrip(' ,-|/:(—')
+    main=cut if cut else main[:room].rstrip(' ,-|/:(—')
+    drop={'for','the','and','or','of','to','with','on','in','by','at','vs','&','|','-','/','+'}
+    while main:
+      last=main.split()[-1]
+      if last.lower().rstrip(' ,-|/:(—') in drop or last in {'&','|','-','/','+'}:
+        main=' '.join(main.split()[:-1]).rstrip(' ,-|/:(—')
+      else:
+        break
+  return main+suf if t.endswith(suf) else main
 def fit_desc(d,mn=50,mx=160):
   d=re.sub(r'\s+',' ',d or '').strip()
   if len(d)>mx: d=d[:mx-1].rsplit(' ',1)[0].rstrip(' ,;:.(—-')+'…'
@@ -41,8 +56,10 @@ def fits(bid):
         p=min(o['prices'],key=lambda x:x.get('p') or 9e9)
         out.setdefault(GOAL.get(c['id'],'Other upgrades'),[]).append((c['name'],o,st,p))
   return out
-def head(title,desc,path,img):
+def head(title,desc,path,img,crumbs):
   title=fit_title(title); desc=fit_desc(desc)
+  bl={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":BASE+u} for i,(n,u) in enumerate(crumbs)]}
+  cr=' <span>/</span> '.join(f'<a href="{e(u)}">{e(n)}</a>' for n,u in crumbs[:-1])+f' <span>/</span> {e(crumbs[-1][0])}'
   return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
@@ -55,15 +72,16 @@ def head(title,desc,path,img):
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="eBikePartsPicker">
-<link rel="stylesheet" href="/styles.css?v=4.17.25">
+<link rel="stylesheet" href="/styles.css?v={V}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"></noscript>
+<script type="application/ld+json">{json.dumps(bl,ensure_ascii=False)}</script>
 </head><body class="tp">
 <header class="tp-head"><a class="tp-brand" href="/">eBikePartsPicker</a><div class="ux-tools"><button type="button" class="ux-sbtn" data-ux-search aria-label="Search parts, bikes and categories"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ux-sbtn-t">Search</span><kbd>/</kbd></button><button type="button" class="ux-bike" data-ux-bike><span class="ux-bike-t">Pick your bike</span></button></div><a class="tp-back" href="/">← Back to the builder</a></header>
-<main class="tp-main">'''
+<main class="tp-main"><nav class="crumbs">{cr}</nav>'''
 FOOT='''<p class="seo-fine">Prices were checked on the retailer’s page on the date shown and can change. Fit status comes from the seller or manufacturer listing; confirm fitment, price and stock before you buy. Some links on this site are affiliate links (<a href="/affiliate-disclosure">disclosure</a>).</p></main>
 <footer class="sitefoot tp-foot"><nav class="tp-nav"><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms of use</a><a href="/affiliate-disclosure">Affiliate disclosure</a><a href="/fitment-methodology">Fitment methodology</a><a href="/report-a-part">Report a part</a></nav></footer>
 <script src="/track.js?v=1" defer></script>
@@ -73,6 +91,7 @@ FOOT='''<p class="seo-fine">Prices were checked on the retailer’s page on the 
 <script>window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();});</script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>
 </body></html>'''
+FOOT=FOOT.replace('/ux.js?v=4.17.25','/ux.js?v='+V)
 def spec(bid):
   b=BK[bid]; s=BJ.get(bid,{}).get('stock_specs',{})
   src={'msrp':'MSRP','voro':'at Voro Motors'}.get(b['src'],'retailer price')
@@ -83,9 +102,9 @@ def spec(bid):
 pages=[]
 for bid in UP:
   b=BK[bid]; g=fits(bid); n=sum(len(v) for v in g.values()); path=f'/upgrades/{bid}/'
-  t=f"{b['name']} Upgrades: {n} Fit-Checked Parts by Goal | eBikePartsPicker"
+  t=f"{b['name']}: {n} Fit-Checked Parts by Goal | eBikePartsPicker"
   d=f"{b['name']} upgrades grouped by goal — power, suspension, brakes, wheels and tires — with seller-confirmed fitment and prices checked on the retailer page."
-  h=head(t,d,path,bid)+f'<h1>{e(b["name"])} upgrades</h1><img src="/img/bikes/{bid}-800.webp?v={IMGV}" alt="{e(b["name"])} electric dirt bike" width="800" height="500" style="width:100%;height:auto;border-radius:14px;background:#0d0f12">'
+  h=head(t,d,path,bid,[('Home','/'),(b['name'],f'/bikes/{bid}/'),('Upgrades',path)])+f'<h1>{e(b["name"])} upgrades</h1><img src="/img/bikes/{bid}-800.webp?v={IMGV}" alt="{e(b["name"])} electric dirt bike" width="800" height="500" style="width:100%;height:auto;border-radius:14px;background:#0d0f12">'
   h+=f'<p>{n} parts in our catalog have seller-confirmed fitment for the {e(b["name"])} (stock: {e(spec(bid)["Peak power"])}, {e(spec(bid)["Weight"])}). Grouped by what you want to improve. Parts marked “fits with mods” need the adapter or changes the seller lists.</p>'
   h+=f'<p><a class="cta" href="/#{{%22b%22:%22{bid}%22}}">Open the {e(b["name"])} in the builder</a> · <a href="/bikes/{bid}/">All {e(b["name"])} parts</a></p>'
   for goal in ['Power','Suspension','Brakes','Wheels & tires','Other upgrades']:
@@ -98,9 +117,9 @@ for bid in UP:
 for a,c in VS:
   A,C=BK[a],BK[c]; sa,sc=spec(a),spec(c); fa,fc=sum(len(v) for v in fits(a).values()),sum(len(v) for v in fits(c).values())
   path=f'/compare/{a}-vs-{c}/'
-  t=f"{A['name']} vs {C['name']}: Specs, Price & Upgrade Options | eBikePartsPicker"
+  t=f"{A['name']} vs {C['name']} | eBikePartsPicker"
   d=f"{A['name']} vs {C['name']} side by side: price, peak power, weight, wheel sizes and how many fit-checked upgrade parts each has."
-  h=head(t,d,path,a)+f'<h1>{e(A["name"])} vs {e(C["name"])}</h1>'
+  h=head(t,d,path,a,[('Home','/'),('Compare','/compare/'),(f"{A['name']} vs {C['name']}",path)])+f'<h1>{e(A["name"])} vs {e(C["name"])}</h1>'
   h+=f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><img src="/img/bikes/{a}-800.webp?v={IMGV}" alt="{e(A["name"])}" width="800" height="500" style="width:100%;height:auto;border-radius:12px"><img src="/img/bikes/{c}-800.webp?v={IMGV}" alt="{e(C["name"])}" width="800" height="500" style="width:100%;height:auto;border-radius:12px"></div>'
   h+=f'<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;margin:16px 0"><tr><th style="text-align:left"></th><th style="text-align:left">{e(A["name"])}</th><th style="text-align:left">{e(C["name"])}</th></tr>'
   for k in sa: h+=f'<tr style="border-top:1px solid #2a2f37"><td style="padding:8px 6px">{k}</td><td>{e(sa[k])}</td><td>{e(sc[k])}</td></tr>'
@@ -116,7 +135,7 @@ for a,c in VS:
   os.makedirs(R+path,exist_ok=True); open(R+path+'index.html','w').write(h+FOOT); pages.append(path)
 # compare index + links from upgrades pages
 li=''.join(f'<li><a href="/compare/{a}-vs-{c}/">{e(BK[a]["name"])} vs {e(BK[c]["name"])}</a></li>' for a,c in VS)
-h=head('Compare E-Moto Bikes: Specs, Price & Upgrade Options | eBikePartsPicker','Side-by-side comparisons of popular e-moto bikes: price, peak power, weight, wheel sizes and fit-checked upgrade counts.','/compare/','ultrabee')+f'<h1>Compare bikes</h1><ul>{li}</ul>'
+h=head('Compare E-Moto Bikes | eBikePartsPicker','Side-by-side comparisons of popular e-moto bikes: price, peak power, weight, wheel sizes and fit-checked upgrade counts.','/compare/','ultrabee',[('Home','/'),('Compare','/compare/')])+f'<h1>Compare bikes</h1><ul>{li}</ul>'
 os.makedirs(R+'/compare',exist_ok=True); open(R+'/compare/index.html','w').write(h+FOOT); pages.append('/compare/')
 for bid in UP:
   cs=[(a,c) for a,c in VS if bid in (a,c)]
@@ -125,6 +144,6 @@ for bid in UP:
   s=s.replace('<p class="seo-fine">','<h2>Compare</h2><ul>'+''.join(f'<li><a href="/compare/{a}-vs-{c}/">{e(BK[a]["name"])} vs {e(BK[c]["name"])}</a></li>' for a,c in cs)+'</ul><p class="seo-fine">',1)
   open(f,'w').write(s)
 sm=open(R+'/sitemap.xml').read()
-add=''.join(f'<url><loc>{BASE}{p}</loc></url>\n' for p in pages if BASE+p not in sm)
+add=''.join(f'  <url><loc>{BASE}{p}</loc><lastmod>{TODAY}</lastmod></url>\n' for p in pages if BASE+p not in sm)
 open(R+'/sitemap.xml','w').write(sm.replace('</urlset>',add+'</urlset>'))
 print(len(pages),'pages')
