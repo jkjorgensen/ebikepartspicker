@@ -1,7 +1,7 @@
 """Generate static crawlable pages from the app data. Run: python scripts/seo_extract.py /tmp/seo.json && python scripts/build_seo.py /tmp/seo.json"""
 import json,sys,os,html,shutil,urllib.parse,re
 D=json.load(open(sys.argv[1])); ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE='https://ebikepartspicker.net'; V='4.17.24'; IMGV='4.5.0'; TODAY='2026-11-28'; STOCK_CHECKED='Nov 28, 2026'
+BASE='https://ebikepartspicker.net'; V='4.17.27'; IMGV='4.5.0'; TODAY='2026-11-28'; STOCK_CHECKED='Nov 28, 2026'
 # PWA service-worker registration snippet (plain string, NOT an f-string:
 # its braces would break the page() f-string below).
 SWREG="<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>"
@@ -123,6 +123,7 @@ def page(path,title,desc,body,crumbs,img=None,ld_extra=None,preload='',robots=No
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="eBikePartsPicker">
 <link rel="stylesheet" href="/styles.css?v={V}">
+<link rel="stylesheet" href="/ui-polish.css?v={V}">
 {FONTS}{preload}
 <script type="application/ld+json">{json.dumps(lds if len(lds)>1 else bl,ensure_ascii=False)}</script>
 </head><body class="tp seo">
