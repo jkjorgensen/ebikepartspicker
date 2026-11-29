@@ -1,7 +1,7 @@
 """Generate static crawlable pages from the app data. Run: python scripts/seo_extract.py /tmp/seo.json && python scripts/build_seo.py /tmp/seo.json"""
 import json,sys,os,html,shutil,urllib.parse,re
 D=json.load(open(sys.argv[1])); ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE='https://ebikepartspicker.net'; V='4.17.24'; IMGV='4.5.0'; TODAY='2026-11-28'; STOCK_CHECKED='Nov 28, 2026'
+BASE='https://ebikepartspicker.net'; V='4.17.28'; IMGV='4.5.0'; TODAY='2026-11-29'; STOCK_CHECKED='Nov 28, 2026'
 # PWA service-worker registration snippet (plain string, NOT an f-string:
 # its braces would break the page() f-string below).
 SWREG="<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>"
@@ -107,7 +107,7 @@ def page(path,title,desc,body,crumbs,img=None,ld_extra=None,preload='',robots=No
   bl={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":BASE+u} for i,(n,u) in enumerate(crumbs)]}
   lds=[bl]+(ld_extra or [])
   cr=' <span>/</span> '.join(f'<a href="{e(u)}">{e(n)}</a>' for n,u in crumbs[:-1])+f' <span>/</span> {e(crumbs[-1][0])}'
-  nav=''.join(f'<a href="/{s}">{t}</a>' for s,t in [x for x in [('about','About'),('fitment-methodology','Fitment methodology'),('affiliate-disclosure','Affiliate disclosure'),('privacy','Privacy'),('terms','Terms'),('contact','Contact')] if os.path.exists(os.path.join(ROOT,x[0]+'.html'))])
+  nav='<a href="/builds/">Featured builds</a>'+''.join(f'<a href="/{s}">{t}</a>' for s,t in [x for x in [('about','About'),('fitment-methodology','Fitment methodology'),('affiliate-disclosure','Affiliate disclosure'),('privacy','Privacy'),('terms','Terms'),('contact','Contact')] if os.path.exists(os.path.join(ROOT,x[0]+'.html'))])
   AFF=' (<a href="/affiliate-disclosure">disclosure</a>)' if os.path.exists(os.path.join(ROOT,'affiliate-disclosure.html')) else ''
   out=f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -162,6 +162,11 @@ def partrow(p,bid):
 guides_by_bike={}
 for g in D['guides']: guides_by_bike.setdefault(g['bike'],[]).append(g)
 power_bikes={pw['bike'] for pw in D['power']}
+import importlib.util as _ilu
+_spec=_ilu.spec_from_file_location('featured_builds', os.path.join(ROOT,'scripts','featured_builds.py'))
+_fb=_ilu.module_from_spec(_spec); _spec.loader.exec_module(_fb)
+_fb_urls, FEATURED, FEATURED_BY_BIKE = _fb.generate({'ROOT':ROOT,'SNAP':SNAP,'e':e,'page':page,'builder':builder,'BASE':BASE,'BK':BK,'STOCK_CHECKED':STOCK_CHECKED})
+urls.extend(_fb_urls)
 seo_bikes=[b for b in D['bikes'] if len(b['parts'])>=3 or os.path.exists(os.path.join(ROOT,'bikes',b['id'],'index.html'))]
 # bike pages
 for b in seo_bikes:
@@ -183,7 +188,7 @@ for b in seo_bikes:
   specs=''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in spec)
   bikebuy=bike_buy_html(bid, b['name'])
   gl=''.join(f'<li><a href="/guides/{bid}-{g["tier"]}/">{e(b["name"])} {e(TIER.get(g["tier"],g["tier"]))} build</a></li>' for g in guides_by_bike.get(bid,[]))
-  extra=(f'<h2>Build guides</h2><ul class="seo-links">{gl}</ul>' if gl else '')+(f'<p><a href="/power/#{bid}">Power upgrades for the {e(b["name"])}</a></p>' if bid in power_bikes else '')
+  extra=_fb.strip_html(FEATURED_BY_BIKE.get(bid,[]), e)+(f'<h2>Build guides</h2><ul class="seo-links">{gl}</ul>' if gl else '')+(f'<p><a href="/power/#{bid}">Power upgrades for the {e(b["name"])}</a></p>' if bid in power_bikes else '')
   toc=' '.join(f'<a href="#{c["id"]}">{e(c["name"])}</a>' for c,_ in cats)
   secs=''.join(f'<section id="{c["id"]}" class="bk-sec" style="--n:{len(ps)}"><h2>{e(c["name"])} for the {e(b["name"])}</h2><ul class="sp-list" data-ux-fitlist>{"".join(partrow(p,bid) for p in ps)}</ul></section>' for c,ps in cats)
   body=f"""<h1>{e(b['name'])} upgrades &amp; parts</h1>
