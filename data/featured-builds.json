@@ -1,0 +1,950 @@
+{
+  "comment": "Featured creator builds. List a part only when the linked source names it. pid is a conservative catalog match; the generator only puts a pid in 'Pick these parts' when checkFit is confirmed for bike_id. Do not copy creator photos.",
+  "builds": [
+    {
+      "id": "electric-cycle-rider-ultra-bee",
+      "creator": "Electric Cycle Rider",
+      "title": "Electric Cycle Rider's Ultra Bee",
+      "bike_id": "ultrabee",
+      "bike_label": "Sur-Ron Ultra Bee",
+      "bike_note": "The source does not name a model year or peak kW. Linked parts use the site's Ultra Bee 24.5kW (2026) catalog when the seller lists them for the Ultra Bee. Confirm fitment for your year.",
+      "blurb": "A heavily built Ultra Bee ECR ran against a nearly stock Stark Varg at Thunder Valley and in the Colorado mountains.",
+      "source_date": "2024-12-21",
+      "source_date_label": "December 21, 2024",
+      "sources": [
+        {
+          "label": "ECR article, December 21, 2024",
+          "url": "https://electriccyclerider.com/2024/12/21/stark-varg-vs-modded-surron-ultra-bee-a-head-to-head-showdown/"
+        },
+        {
+          "label": "EVSHIFT page with the parts list (same test)",
+          "url": "https://www.evshift.com/315402/14k-stark-vs-12-5k-surron-ultra-bee-electric-dirt-bike-test/"
+        },
+        {
+          "label": "YouTube, published December 21, 2024",
+          "url": "https://www.youtube.com/watch?v=ntmls0snHo0",
+          "youtube_id": "ntmls0snHo0",
+          "youtube_title": "$14K STARK vs $12.5K SURRON ULTRA BEE | Electric Dirt Bike Test"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Sirris F43 Fork (motocross tune)",
+          "pid": "sirris-f43-ultra-bee",
+          "note": "Source names a motocross tune. Linked to the generic Sirris F43 Ultra Bee listing, not a shop-specific tune SKU."
+        },
+        {
+          "name": "Sirris R46 Shock (motocross tune)",
+          "pid": "sirris-r46-ultrabee",
+          "note": "Source names a motocross tune. Linked to the generic Sirris R46 Ultra Bee listing, not a shop-specific tune SKU."
+        },
+        {
+          "name": "KKE Steering Stabilizer",
+          "pid": "chargedcycleworks-kke-ultra-bee-steering-stabilizer"
+        },
+        {
+          "name": "EBMX X-9000 controller, running 17 kW on the stock motor and battery",
+          "note": "Source does not name V2 or V3, so this is not loaded in the picker."
+        },
+        {
+          "name": "SXS Ultra Bee skid plate"
+        },
+        {
+          "name": "Warp 9 disk guard",
+          "pid": "chargedcycleworks-warp9-disc-guard-surron-ultra-bee",
+          "note": "The site listing is the rear disc guard. The source does not say front or rear. Not loaded in the picker.",
+          "picker": false
+        },
+        {
+          "name": "ODI handlebars",
+          "note": "Model not named."
+        },
+        {
+          "name": "Warp 9 throttle tube",
+          "pid": "chargedcycleworks-surron-ultra-bee-aluminum-throttle-tube"
+        },
+        {
+          "name": "ODI grips (half-waffle, from the EVSHIFT parts-list link)",
+          "pid": "cockpit-odi-universal-lock-on-grips-half-waffle-for-emoto",
+          "note": "The catalog listing is not a confirmed Ultra Bee fit, so this is not loaded in the picker."
+        },
+        {
+          "name": "Warp 9 Ultra Bee sprocket",
+          "note": "Tooth count not named."
+        },
+        {
+          "name": "Gates GT4 belt",
+          "pid": "chargedcycleworks-gates-gt4-power-grip-belt-surron-ultra-bee"
+        },
+        {
+          "name": "Warp 9 Ultra Bee adjustable kickstand",
+          "pid": "chargedcycleworks-warp9-adjustable-kickstand-surron-ultra-bee"
+        },
+        {
+          "name": "Warp 9 custom Ultra Bee wheels (21/18 in the article)",
+          "note": "The article says 21/18 Warp 9 custom wheels. No wheels-only (no-tire) catalog match was used, because the closest listing is a wheel-and-tire combo."
+        },
+        {
+          "name": "Warp 9 Ultra Bee brake rotors",
+          "note": "Size not named."
+        },
+        {
+          "name": "Warp 9 Ultra Bee foot pegs",
+          "pid": "chargedcycleworks-surron-ultra-bee-foot-pegs",
+          "note": "Linked to the Warp 9 Elite Ultra Bee pegs listing."
+        },
+        {
+          "name": "Dunlop MX34 tires on the 21/18 wheels",
+          "note": "Front and rear sizes were not named."
+        }
+      ]
+    },
+    {
+      "id": "roaming-with-josh-ultra-bee",
+      "creator": "Roaming With Josh",
+      "title": "Roaming With Josh's 2024 Ultra Bee trail build",
+      "bike_id": "ultrabee",
+      "bike_label": "2024 Sur-Ron Ultra Bee",
+      "bike_note": "The video is a 2024 Ultra Bee. Linked parts use the site's Ultra Bee 24.5kW (2026) catalog when the seller lists them for the Ultra Bee. Confirm fitment for your year.",
+      "blurb": "Josh's personal trail bike: Sirris trail-tune suspension, KKE 18/21 wheels, Dunlop MX53 tires, a Guts seat cover, and Warp 9 flex risers. An EBMX X-9000 and a bigger battery were planned, not installed, in this video.",
+      "source_date": "2024-11-24",
+      "source_date_label": "November 24, 2024",
+      "sources": [
+        {
+          "label": "YouTube, published November 24, 2024",
+          "url": "https://www.youtube.com/watch?v=IoqRmclk4s4",
+          "youtube_id": "IoqRmclk4s4",
+          "youtube_title": "2024 Surron Ultra Bee Trail Build | My Complete Mod List"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Guts seat cover",
+          "pid": "guts-seat-cover"
+        },
+        {
+          "name": "Warp 9 handlebar risers with self-dampening buffers",
+          "pid": "chargedcycleworks-warp9-surron-ultra-bee-flex-bar-mounts",
+          "note": "He had not yet chosen the soft (blue) or firmer (red) buffers after a ride."
+        },
+        {
+          "name": "Sirris F43 fork, trail tune",
+          "pid": "chargedcycleworks-sirris-f43-trail-tune-front-fork",
+          "note": "He said he is about 175 lb, or about 180 lb in gear, and had not yet adjusted compression."
+        },
+        {
+          "name": "Sirris R46 shock, trail tune",
+          "pid": "chargedcycleworks-sirris-r46-trail-tune-rear-shock-surron-ultra-bee"
+        },
+        {
+          "name": "KKE 18-inch rear / 21-inch front wheels",
+          "pid": "kke-18-21-ultrabee",
+          "note": "Linked to the KKE 18/21 Ultra Bee wheelset listed without tires. He named the tires separately."
+        },
+        {
+          "name": "Dunlop Geomax MX53 tires, front and rear",
+          "pid": "tire-dunlop-mx53-ccw",
+          "note": "On the 21/18 wheels. Exact tire sizes were not named."
+        }
+      ]
+    },
+    {
+      "id": "shifty-ebikes-ultra-bee-stage-0",
+      "creator": "Shifty E-bikes",
+      "title": "Shifty E-bikes Ultra Bee Stage 0",
+      "bike_id": "ultrabee",
+      "bike_label": "Sur-Ron Ultra Bee",
+      "bike_note": "The source does not name a model year or peak kW. Linked parts use the site's Ultra Bee 24.5kW (2026) catalog when the seller lists them for the Ultra Bee. Confirm fitment for your year.",
+      "blurb": "The first video in a planned four-part Ultra Bee series: cockpit comfort and First Top EV CNC covers. Later stages were not used here.",
+      "source_date": "2025-06-24",
+      "source_date_label": "June 24, 2025",
+      "sources": [
+        {
+          "label": "YouTube, published June 24, 2025",
+          "url": "https://www.youtube.com/watch?v=4IGnAIjf1Mk",
+          "youtube_id": "4IGnAIjf1Mk",
+          "youtube_title": "Surron Ultra Bee First Upgrades | Stage 0 Ultra Bee Build"
+        }
+      ],
+      "parts": [
+        {
+          "name": "ODI Podium Flight bars",
+          "pid": "gritshift-odi-podium-flight-1-1-8-handlebar-e-moto",
+          "note": "The catalog listing is not a confirmed Ultra Bee fit, so this is not loaded in the picker."
+        },
+        {
+          "name": "Warp 9 flex bar mount, red buffers",
+          "pid": "chargedcycleworks-warp9-surron-ultra-bee-flex-bar-mounts",
+          "note": "He chose the red buffers. He said the blue compound was too soft for him."
+        },
+        {
+          "name": "First Top EV motor cover"
+        },
+        {
+          "name": "First Top EV USB cover"
+        },
+        {
+          "name": "First Top EV battery brace bars"
+        }
+      ]
+    },
+    {
+      "id": "kincade-pavich-stark-varg-ex",
+      "creator": "Kincade Pavich",
+      "title": "Kincade Pavich's 2025 Stark Varg EX",
+      "bike_id": "stark-vargex",
+      "bike_label": "2025 Stark Varg EX",
+      "bike_note": "This was a 2025 Varg EX he refreshed and later gave away. The site's Varg EX catalog is still sparse, so many sourced parts will not have a picker match.",
+      "blurb": "A season of hard enduro, then a refresh with named chassis, tire, and protection parts before the bike went to a giveaway winner.",
+      "source_date": "2026-02-20",
+      "source_date_label": "February 20, 2026 (video); parts list on his build page",
+      "sources": [
+        {
+          "label": "Build page with the parts list",
+          "url": "https://kincadepavich.com/builds/stark-varg-build/"
+        },
+        {
+          "label": "YouTube, published February 20, 2026",
+          "url": "https://www.youtube.com/watch?v=fI9QphCdx9I",
+          "youtube_id": "fI9QphCdx9I",
+          "youtube_title": "I Completely Transformed This Stark Varg EX"
+        }
+      ],
+      "parts": [
+        {
+          "name": "DSC Motorsports valved suspension"
+        },
+        {
+          "name": "Mr. Wolf Lunar Mousse Balls"
+        },
+        {
+          "name": "Shinko 216MX front tire"
+        },
+        {
+          "name": "Shinko 525 rear tire"
+        },
+        {
+          "name": "Dirt Tricks rear sprocket"
+        },
+        {
+          "name": "Dirt Tricks front sprocket"
+        },
+        {
+          "name": "Dirt Tricks primary motor cover"
+        },
+        {
+          "name": "Stark titanium footpegs"
+        },
+        {
+          "name": "Tusk titanium rotor bolts"
+        },
+        {
+          "name": "Tusk titanium sprocket bolts"
+        },
+        {
+          "name": "BPD front disc guard"
+        },
+        {
+          "name": "BPD rear disc guard"
+        },
+        {
+          "name": "BPD rear caliper guard"
+        },
+        {
+          "name": "BPD chain guide mount"
+        },
+        {
+          "name": "TM Design Works chain guide"
+        },
+        {
+          "name": "DeCal Works custom graphics"
+        },
+        {
+          "name": "DeCal Works custom seat cover"
+        },
+        {
+          "name": "Enduro Engineering hand guards"
+        },
+        {
+          "name": "ODI bar ends"
+        }
+      ]
+    },
+    {
+      "id": "talaria-boys-reed-mx4",
+      "creator": "Talaria Boys",
+      "title": "Reed's 72V Talaria Sting MX4",
+      "bike_id": "mx4",
+      "bike_label": "Talaria Sting R MX4",
+      "bike_note": "The page says the bike started as a Talaria Sting R and is their current 72V MX4 build.",
+      "blurb": "Talaria Boys' most powerful fleet bike on their site: EBMX power, RFloXa suspension, Warp 9 chassis parts, and a long bolt-on list. This is a partial list of what they named.",
+      "source_date": null,
+      "source_date_label": "Updated August 17 (year not stated on the page)",
+      "sources": [
+        {
+          "label": "Talaria Boys page: Reed's current bike",
+          "url": "https://tbelectricmoto.com/pages/reeds-current-bike"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Warp 9 black handlebar"
+        },
+        {
+          "name": "Warp 9 blue bar mount"
+        },
+        {
+          "name": "Warp 9 Elite pegs"
+        },
+        {
+          "name": "Warp 9 48-tooth sprocket"
+        },
+        {
+          "name": "Warp 9 rotor guard"
+        },
+        {
+          "name": "Warp 9 axle blocks"
+        },
+        {
+          "name": "Warp 9 rear upper suspension linkage"
+        },
+        {
+          "name": "Warp 9 titanium body kit"
+        },
+        {
+          "name": "Warp 9 titanium linkage bolt kit"
+        },
+        {
+          "name": "Warp 9 titanium swingarm bolts"
+        },
+        {
+          "name": "Warp 9 titanium sprocket bolts"
+        },
+        {
+          "name": "Warp 9 titanium brake rotor bolts"
+        },
+        {
+          "name": "Warp 9 titanium bar mount bolt kit"
+        },
+        {
+          "name": "Warp 9 titanium Elite peg pins"
+        },
+        {
+          "name": "Warp 9 16-inch rear / 19-inch front wheel set, finished in baby blue",
+          "note": "Color is from the source. No single color-agnostic Warp 9 16/19 MX4 wheelset was matched with certainty."
+        },
+        {
+          "name": "Dunlop MX53 70/100-19 front tire",
+          "pid": "tire-dunlop-mx53-ccw"
+        },
+        {
+          "name": "Bridgestone Battlecross X30 rear tire",
+          "pid": "tire-bridgestone-x30-ccw"
+        },
+        {
+          "name": "TB Electric key ignition cover"
+        },
+        {
+          "name": "TB Electric chain guard"
+        },
+        {
+          "name": "RFloXa Hawk31 Max, 45/60 lb progressive, 203 mm travel",
+          "note": "The catalog has color-specific Hawk31 Max listings, and neither is a confirmed MX4 fit. Not loaded in the picker."
+        },
+        {
+          "name": "RFloXa RAB53RV rear shock, 550 lb spring",
+          "pid": "rfloxa-rab53rv",
+          "note": "The catalog listing is not a confirmed MX4 fit, so this is not loaded in the picker."
+        },
+        {
+          "name": "EBMX X-9000 V3",
+          "pid": "ebmx-x-9000-v3"
+        },
+        {
+          "name": "eWatt Talaria 72V 63Ah high-power race battery",
+          "pid": "ewatt-72v-63ah-t"
+        },
+        {
+          "name": "EBMX XTA-60 motor",
+          "pid": "ebmx-xta-60"
+        },
+        {
+          "name": "Formula brakes",
+          "note": "The source does not name EB7, EB9, or another kit."
+        },
+        {
+          "name": "Warp 9 220 mm rear rotor"
+        },
+        {
+          "name": "Warp 9 220 mm front rotor"
+        },
+        {
+          "name": "GritShift Blinder",
+          "pid": "chargedcycleworks-gritshift-blinder-led-light-bar-headlight-mx4-mx5"
+        },
+        {
+          "name": "Baja Designs S2 Pro headlight"
+        },
+        {
+          "name": "Two headlight switches"
+        },
+        {
+          "name": "Guts Racing seat cover",
+          "pid": "guts-seat-cover"
+        },
+        {
+          "name": "Tusk 420 chain"
+        },
+        {
+          "name": "SXSlide skid plate"
+        },
+        {
+          "name": "Upgraded grips",
+          "note": "Brand not named."
+        },
+        {
+          "name": "Dirty Bike rear mud/shock guard"
+        },
+        {
+          "name": "Emoto-X carbon gearbox cover"
+        },
+        {
+          "name": "Project 9 tail light",
+          "pid": "tbelectricmoto-project-9-cyber-tail-light-for-talaria-sting-mx4",
+          "note": "Linked to the Project 9 Cyber tail light listed for MX4/MX5."
+        },
+        {
+          "name": "Project 9 underglow"
+        }
+      ]
+    },
+    {
+      "id": "talaria-boys-light-bee-35kw",
+      "creator": "Talaria Boys",
+      "title": "Talaria Boys 35 kW Sur-Ron Light Bee",
+      "bike_id": "lightbee",
+      "bike_label": "Sur-Ron Light Bee X",
+      "bike_note": "The page says they started with a Sur-Ron Light Bee frame.",
+      "blurb": "A frame-up Light Bee with EBMX power, EXT and Formula suspension, Warp 9 18/21 wheels, and SRAM Maven brakes. Partial list of named parts only.",
+      "source_date": null,
+      "source_date_label": "Updated August 17 (year not stated on the page)",
+      "sources": [
+        {
+          "label": "Talaria Boys page: 35 kW Surron LBX build",
+          "url": "https://tbelectricmoto.com/pages/our-35kw-surron-lbx-build"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Warp 9 purple handlebar"
+        },
+        {
+          "name": "Warp 9 black bar mount"
+        },
+        {
+          "name": "Warp 9 purple stem lock"
+        },
+        {
+          "name": "Warp 9 rotor guard"
+        },
+        {
+          "name": "Warp 9 axle blocks"
+        },
+        {
+          "name": "Warp 9 purple Elite pegs"
+        },
+        {
+          "name": "Warp 9 titanium Elite peg pins"
+        },
+        {
+          "name": "Warp 9 purple rear suspension triangle"
+        },
+        {
+          "name": "Warp 9 black rear suspension linkage, 0.75 rise"
+        },
+        {
+          "name": "Sur-Ron titanium body kit"
+        },
+        {
+          "name": "Warp 9 titanium bar mount kit"
+        },
+        {
+          "name": "Sur-Ron titanium linkage bolt kit"
+        },
+        {
+          "name": "Sprocket titanium bolt kit"
+        },
+        {
+          "name": "Brake rotor titanium bolt kit"
+        },
+        {
+          "name": "Titanium rear axle"
+        },
+        {
+          "name": "Titanium jackshaft bolt"
+        },
+        {
+          "name": "Headset frame clamp"
+        },
+        {
+          "name": "Adjustable peg brackets"
+        },
+        {
+          "name": "Adjustable kickstand"
+        },
+        {
+          "name": "Warp 9 purple jackshaft"
+        },
+        {
+          "name": "Warp 9 18-inch rear / 21-inch front wheel set, finished in purple"
+        },
+        {
+          "name": "80/100-21 front tire",
+          "note": "Brand not named."
+        },
+        {
+          "name": "Dunlop MX33 80/100-18 rear tire",
+          "pid": "tire-dunlop-mx33-ccw"
+        },
+        {
+          "name": "Formula Tech E39 fork"
+        },
+        {
+          "name": "EXT Arma rear shock, 500 lb spring",
+          "pid": "ext-arma-mx"
+        },
+        {
+          "name": "EBMX X-9000 V2",
+          "note": "The source names V2, not V3, so this is not loaded in the picker."
+        },
+        {
+          "name": "EBMX Sur-Ron 72V 63Ah high-power race battery",
+          "note": "This is named as an EBMX pack, not the eWatt 72V 63Ah listing."
+        },
+        {
+          "name": "EBMX XLB-60 Core Sur-Ron motor",
+          "pid": "ebmx-xlb-60"
+        },
+        {
+          "name": "SRAM Maven Ultimate brakes"
+        },
+        {
+          "name": "Warp 9 220 mm floating rear rotor"
+        },
+        {
+          "name": "Warp 9 240 mm floating front rotor (noted as only available for the Warp 9 V3 hub)"
+        },
+        {
+          "name": "Gigigo Gio2 headlight"
+        },
+        {
+          "name": "Custom decal kit"
+        },
+        {
+          "name": "Tusk 420x134 chain"
+        },
+        {
+          "name": "GritShift Heavy Hitter skid plate"
+        },
+        {
+          "name": "EBMX extended swingarm",
+          "pid": "swingarm-ebmx-extended"
+        },
+        {
+          "name": "Upgraded grips",
+          "note": "Brand not named."
+        },
+        {
+          "name": "FX throttle"
+        },
+        {
+          "name": "Luna Float seat",
+          "pid": "luna-float-seat"
+        },
+        {
+          "name": "Carbon battery lid"
+        },
+        {
+          "name": "Plasti-dipped carbon fenders"
+        },
+        {
+          "name": "EBMX 64-tooth sprocket"
+        },
+        {
+          "name": "GritShift horn cover plate"
+        }
+      ]
+    },
+    {
+      "id": "talaria-boys-ultra-bee-80v",
+      "creator": "Talaria Boys",
+      "title": "Talaria Boys 80V Ultra Bee",
+      "bike_id": "ultrabee",
+      "bike_label": "Sur-Ron Ultra Bee",
+      "bike_note": "The page says they started with a Sur-Ron Ultra Bee and run an 80V battery. Linked parts use the site's Ultra Bee 24.5kW (2026) catalog when the seller lists them for the Ultra Bee. Confirm fitment for your year.",
+      "blurb": "Fleet Ultra Bee with Sirris and EXT suspension, Warp 9 18/21 wheels, an EBMX controller, and an eWatt 80V 76Ah battery. Partial list of named parts only.",
+      "source_date": null,
+      "source_date_label": "Date not stated on the page",
+      "sources": [
+        {
+          "label": "Talaria Boys page: 80V Surron Ultra Bee",
+          "url": "https://tbelectricmoto.com/pages/our-80v-surron-ultra-bee"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Warp 9 KTM SX tapped handlebar"
+        },
+        {
+          "name": "Warp 9 flex bar mount",
+          "pid": "chargedcycleworks-warp9-surron-ultra-bee-flex-bar-mounts"
+        },
+        {
+          "name": "Warp 9 50-tooth sprocket"
+        },
+        {
+          "name": "Warp 9 rotor guard",
+          "pid": "chargedcycleworks-warp9-disc-guard-surron-ultra-bee",
+          "note": "Linked to the rear disc guard listing. The source does not say front or rear.",
+          "picker": false
+        },
+        {
+          "name": "Warp 9 axle blocks",
+          "pid": "chargedcycleworks-surron-ultra-bee-axle-blocks"
+        },
+        {
+          "name": "Warp 9 kickstand",
+          "note": "The source only says kickstand, not a specific adjustable model."
+        },
+        {
+          "name": "Ultra Bee throttle tube",
+          "pid": "chargedcycleworks-surron-ultra-bee-aluminum-throttle-tube"
+        },
+        {
+          "name": "Warp 9 pegs",
+          "pid": "chargedcycleworks-surron-ultra-bee-foot-pegs"
+        },
+        {
+          "name": "Warp 9 18-inch rear / 21-inch front wheel set",
+          "note": "The closest catalog listing is a wheel-and-tire combo. Tires are named separately here, so the wheelset is listed without a catalog link."
+        },
+        {
+          "name": "Dunlop MX34 front tire, 80/100-21"
+        },
+        {
+          "name": "Tusk T45 rear tire, 100/100-18"
+        },
+        {
+          "name": "Sirris F43 front fork",
+          "pid": "sirris-f43-ultra-bee",
+          "note": "Tune not named. Linked to the generic Sirris F43 Ultra Bee listing."
+        },
+        {
+          "name": "EXT REA rear shock",
+          "pid": "chargedcycleworks-ext-rea-mx-rear-shock-for-surron-ultra-bee"
+        },
+        {
+          "name": "EBMX X-9000",
+          "note": "Version not named, so this is not loaded in the picker."
+        },
+        {
+          "name": "eWatt 80V 76Ah upgraded battery",
+          "pid": "chargedcycleworks-ultra-bee-80v-76ah-battery-lid-charger-bundle-ewatt",
+          "note": "The site listing is a battery, lid, and charger bundle."
+        },
+        {
+          "name": "Sotion FW01 Pro",
+          "note": "The catalog has a Sotion FW01 motor, but it does not say Pro, so this is not linked."
+        },
+        {
+          "name": "Stock brakes",
+          "note": "Stock part, not an aftermarket listing."
+        },
+        {
+          "name": "Warp 9 rotors",
+          "note": "Size not named."
+        },
+        {
+          "name": "Gigigo light, custom wired and mounted",
+          "pid": "chargedcycleworks-gigigo-gi03-headlight",
+          "note": "The source does not name Gi02 vs Gi03. Linked to the site's Gigigo headlight listing."
+        },
+        {
+          "name": "Custom ECD decal kit"
+        },
+        {
+          "name": "Guts seat cover",
+          "pid": "guts-seat-cover"
+        }
+      ]
+    },
+    {
+      "id": "talaria-boys-eride-pro-sr",
+      "creator": "Talaria Boys",
+      "title": "Talaria Boys E Ride Pro SR",
+      "bike_id": "sr",
+      "bike_label": "E Ride Pro SR",
+      "bike_note": null,
+      "blurb": "Short, named list from their SR fleet page, including an EBMX X-9000 V3 they say pulls 30 kW on the stock battery.",
+      "source_date": null,
+      "source_date_label": "Date not stated on the page",
+      "sources": [
+        {
+          "label": "Talaria Boys page: E-Ride Pro SR build",
+          "url": "https://tbelectricmoto.com/pages/talaria-boys-e-ride-pro-sr"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Luna Float Seat Bundle",
+          "pid": "luna-float-seat",
+          "note": "The catalog listing is the Luna Float Seat, not a bundle, and it is not a confirmed SR fit. Not loaded in the picker."
+        },
+        {
+          "name": "Warp 9 3-inch rise handlebar"
+        },
+        {
+          "name": "Warp 9 Elite pegs"
+        },
+        {
+          "name": "Upgraded grips",
+          "note": "Brand not named."
+        },
+        {
+          "name": "ASV brake levers",
+          "note": "F3 vs F4 and Type 1 vs Type 2 were not named."
+        },
+        {
+          "name": "Gigigo upgraded headlight",
+          "pid": "chargedcycleworks-gigigo-gi03-headlight",
+          "note": "The source does not name Gi02 vs Gi03. Linked to the site's Gigigo headlight listing."
+        },
+        {
+          "name": "EBMX X-9000 V3, pulling 30 kW on the stock battery",
+          "pid": "ebmx-x-9000-v3"
+        },
+        {
+          "name": "EXT Ferro front fork",
+          "pid": "ext-ferro",
+          "note": "The catalog lists this as requiring modification on the SR, so it is not loaded in the picker."
+        },
+        {
+          "name": "Project 9 brake pads"
+        }
+      ]
+    },
+    {
+      "id": "talaria-boys-eride-pro-ss-30",
+      "creator": "Talaria Boys",
+      "title": "Talaria Boys E Ride Pro SS 3.0",
+      "bike_id": "ss30",
+      "bike_label": "E Ride Pro SS 3.0",
+      "bike_note": null,
+      "blurb": "Named bolt-ons from their SS 3.0 fleet page, including an RFloXa Hawk35 fork and TB Electric covers. Stock power.",
+      "source_date": null,
+      "source_date_label": "Date not stated on the page",
+      "sources": [
+        {
+          "label": "Talaria Boys page: E-Ride Pro SS 3.0 build",
+          "url": "https://tbelectricmoto.com/pages/talaria-boys-e-ride-pro-ss-3-0"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Luna Float Seat Bundle",
+          "pid": "luna-float-seat",
+          "note": "The catalog listing is the Luna Float Seat, not a bundle, and it is not a confirmed SS 3.0 fit. Not loaded in the picker."
+        },
+        {
+          "name": "Warp 9 3-inch rise handlebar"
+        },
+        {
+          "name": "Warp 9 Elite pegs"
+        },
+        {
+          "name": "Upgraded grips",
+          "note": "Brand not named."
+        },
+        {
+          "name": "ASV brake levers",
+          "note": "F3 vs F4 and Type 1 vs Type 2 were not named."
+        },
+        {
+          "name": "Gigigo upgraded headlight",
+          "pid": "chargedcycleworks-gigigo-gi03-headlight"
+        },
+        {
+          "name": "RFloXa Hawk35 front fork, 60 lb, 203 mm travel",
+          "note": "The catalog has Hawk35 Max and Max Plus listings. The source does not say Max, so this is not linked."
+        },
+        {
+          "name": "Project 9 brake pads"
+        },
+        {
+          "name": "TB Electric key ignition cover"
+        },
+        {
+          "name": "TB Electric key cover"
+        },
+        {
+          "name": "TB Electric display mount"
+        },
+        {
+          "name": "TB Electric skid plate"
+        },
+        {
+          "name": "Project 9 tail light"
+        },
+        {
+          "name": "Project 9 underglow"
+        }
+      ]
+    },
+    {
+      "id": "talaria-boys-mx5",
+      "creator": "Talaria Boys",
+      "title": "Talaria Boys Talaria Sting MX5",
+      "bike_id": "mx5",
+      "bike_label": "Talaria Sting MX5 Pro",
+      "bike_note": null,
+      "blurb": "Fleet MX5 with Warp 9 16/19 wheels, RFloXa suspension, and an EBMX X-9000 they say runs 18 kW and 600 phase amps on the stock battery.",
+      "source_date": null,
+      "source_date_label": "Date not stated on the page",
+      "sources": [
+        {
+          "label": "Talaria Boys page: Talaria Sting MX5 build",
+          "url": "https://tbelectricmoto.com/pages/talaria-sting-mx5-build"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Warp 9 black handlebar"
+        },
+        {
+          "name": "Warp 9 red bar mount"
+        },
+        {
+          "name": "Warp 9 rear suspension linkage"
+        },
+        {
+          "name": "Warp 9 stem lock"
+        },
+        {
+          "name": "Warp 9 MX5 16/19 wheels"
+        },
+        {
+          "name": "Tusk T45 rear tire, 90/100-16"
+        },
+        {
+          "name": "Tusk T45 front tire, 70/100-19"
+        },
+        {
+          "name": "TB Electric chain guard"
+        },
+        {
+          "name": "TB Electric key ignition cover"
+        },
+        {
+          "name": "TB Electric gearbox cover"
+        },
+        {
+          "name": "EBMX X-9000 controller, 18 kW / 600 phase amps on the stock battery",
+          "note": "Version not named, so this is not loaded in the picker."
+        },
+        {
+          "name": "RFloXa RAB53RV rear shock, 550 lb",
+          "pid": "rfloxa-rab53rv",
+          "note": "The catalog listing is not a confirmed MX5 fit, so this is not loaded in the picker."
+        },
+        {
+          "name": "RFloXa Hawk33 Max front fork, 228 mm travel, 55 lb",
+          "pid": "chargedcycleworks-rfloxa-hawk33-max"
+        },
+        {
+          "name": "Warp 9 big headlight kit"
+        },
+        {
+          "name": "Project 9 underglow"
+        },
+        {
+          "name": "Project 9 tail light",
+          "pid": "tbelectricmoto-project-9-cyber-tail-light-for-talaria-sting-mx4"
+        },
+        {
+          "name": "Custom ECD decal kit"
+        },
+        {
+          "name": "Guts seat cover",
+          "pid": "guts-seat-cover"
+        }
+      ]
+    },
+    {
+      "id": "talaria-boys-xxx-red",
+      "creator": "Talaria Boys",
+      "title": "Talaria Boys 72V Talaria XXX Red Edition",
+      "bike_id": "talaria-xxx",
+      "bike_label": "Talaria XXX (X3)",
+      "bike_note": "The site lists the base XXX / X3, not the XXX Pro. The source page is the Red Edition fleet bike.",
+      "blurb": "Named 72V XXX build. The page says the controller is a Nucular P24F or sometimes an X-9000, so no controller is loaded in the picker.",
+      "source_date": null,
+      "source_date_label": "Updated August 17 (year not stated on the page)",
+      "sources": [
+        {
+          "label": "Talaria Boys page: 72V Talaria XXX Red Edition",
+          "url": "https://tbelectricmoto.com/pages/our-72v-talaria-xxx-red-edition"
+        }
+      ],
+      "parts": [
+        {
+          "name": "Warp 9 black 3-inch rise bar"
+        },
+        {
+          "name": "Warp 9 throttle extension cable"
+        },
+        {
+          "name": "Warp 9 black bar mount"
+        },
+        {
+          "name": "Warp 9 black stem lock"
+        },
+        {
+          "name": "Warp 9 lockdown axle blocks"
+        },
+        {
+          "name": "Warp 9 black Talaria pegs"
+        },
+        {
+          "name": "Warp 9 220 mm 2.3 mm rotors"
+        },
+        {
+          "name": "Warp 9 48-tooth sprocket"
+        },
+        {
+          "name": "Luna Float seat",
+          "pid": "luna-float-seat",
+          "note": "The catalog listing is not a confirmed XXX fit, so this is not loaded in the picker."
+        },
+        {
+          "name": "Renthal chain, cut to 104 links"
+        },
+        {
+          "name": "EBMX 74V 44Ah battery"
+        },
+        {
+          "name": "Sur-Ron Sotion motor"
+        },
+        {
+          "name": "TRP black DHR Evo brakes"
+        },
+        {
+          "name": "Manitou Dorado Expert fork"
+        },
+        {
+          "name": "Nucular P24F Talaria XXX controller, or sometimes an X-9000",
+          "note": "The source says they run one or the other. Neither is loaded in the picker."
+        }
+      ]
+    }
+  ]
+}
