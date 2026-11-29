@@ -125,6 +125,7 @@ def page(path,title,desc,body,crumbs,img=None,ld_extra=None,preload='',robots=No
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="eBikePartsPicker">
 <link rel="stylesheet" href="/styles.css?v={V}">
+<link rel="stylesheet" href="/ui-polish.css?v={V}">
 {FONTS}{preload}
 <script type="application/ld+json">{json.dumps(lds if len(lds)>1 else bl,ensure_ascii=False)}</script>
 </head><body class="tp seo">
