@@ -9444,6 +9444,206 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-rear-tyre-inner-tube-100-90-18e4"
         }
       ]
+    },
+    {
+      "id": "onewheelcom-pint-tire",
+      "name": "Pint Tire",
+      "brand": "Onewheel",
+      "category": "tires",
+      "price_usd": 70.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/pint-tire",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/pint-tire"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-pint-tire.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 70.0,
+          "buy_url": "https://onewheel.com/products/pint-tire"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-pint-performace-tire",
+      "name": "Pint Performance Tire",
+      "brand": "Onewheel",
+      "category": "tires",
+      "price_usd": 120.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/pint-performace-tire",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/pint-performace-tire"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-pint-performace-tire.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 120.0,
+          "buy_url": "https://onewheel.com/products/pint-performace-tire"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-xr-classic-performance-tire",
+      "name": "XR Classic Performance Tire",
+      "brand": "Onewheel",
+      "category": "tires",
+      "price_usd": 125.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/xr-classic-performance-tire",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/xr-classic-performance-tire"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-xr-classic-performance-tire.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 125.0,
+          "buy_url": "https://onewheel.com/products/xr-classic-performance-tire"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-gt-performance-tire",
+      "name": "GT Performance Tire",
+      "brand": "Onewheel",
+      "category": "tires",
+      "price_usd": 110.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/gt-performance-tire",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/gt-performance-tire"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-gt-performance-tire.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 110.0,
+          "buy_url": "https://onewheel.com/products/gt-performance-tire"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-gt-tire",
+      "name": "GT Tire",
+      "brand": "Onewheel",
+      "category": "tires",
+      "price_usd": 105.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/gt-tire",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/gt-tire"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-gt-tire.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 105.0,
+          "buy_url": "https://onewheel.com/products/gt-tire"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-gt-s-series-rally-xl-tire",
+      "name": "GT S-Series Rally XL Tire",
+      "brand": "Onewheel",
+      "category": "tires",
+      "price_usd": 125.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/gt-s-series-rally-xl-tire",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/gt-s-series-rally-xl-tire"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-gt-s-series-rally-xl-tire.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 125.0,
+          "buy_url": "https://onewheel.com/products/gt-s-series-rally-xl-tire"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-gt-tire",
+      "name": "Antic Tire",
+      "brand": "Antic",
+      "category": "tires",
+      "price_usd": 75.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/gt-tire",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/gt-tire"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-gt-tire.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 75.0,
+          "buy_url": "https://anticbikes.com/products/gt-tire"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-gt-performance-tire",
+      "name": "Antic Performance Tire",
+      "brand": "Antic",
+      "category": "tires",
+      "price_usd": 110.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/gt-performance-tire",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/gt-performance-tire"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-gt-performance-tire.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 110.0,
+          "buy_url": "https://anticbikes.com/products/gt-performance-tire"
+        }
+      ]
     }
   ],
   "compatibility": [
@@ -29323,6 +29523,176 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-rear-tyre-inner-tube-100-90-18e4"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-tire",
+      "bike_id": "onewheel-pint",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-tire"
+      ],
+      "notes": "Product description names the Onewheel Pint. Description: \"The Onewheel Pint and Pint X tire\" (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-tire",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-tire"
+      ],
+      "notes": "Product description names the Onewheel Pint X. Description: \"The Onewheel Pint and Pint X tire\" (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-performace-tire",
+      "bike_id": "onewheel-pint",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-performace-tire"
+      ],
+      "notes": "Product description names the Onewheel Pint. Description: \"This Onewheel Pint, Pint X, and Pint S compatible tire\" (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-performace-tire",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-performace-tire"
+      ],
+      "notes": "Product description names the Onewheel Pint X. Description: \"This Onewheel Pint, Pint X, and Pint S compatible tire\" (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-performace-tire",
+      "bike_id": "onewheel-pint-s",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-performace-tire"
+      ],
+      "notes": "Product description names the Onewheel Pint S. Description: \"This Onewheel Pint, Pint X, and Pint S compatible tire\" (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-xr-classic-performance-tire",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/xr-classic-performance-tire"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-performance-tire",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-performance-tire"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT. XR Classic: 6in option only (seller compatibility list) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-performance-tire",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-performance-tire"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series. XR Classic: 6in option only (seller compatibility list) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-performance-tire",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-performance-tire"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel XR Classic. XR Classic: 6in option only (seller compatibility list) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-tire",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-tire"
+      ],
+      "notes": "Product title names the Onewheel GT. Title names the GT (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-s-series-rally-xl-tire",
+      "bike_id": "onewheel-gt-s-rally-xl",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-s-series-rally-xl-tire"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series Rally XL (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-gt-tire",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/gt-tire"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic Tire (Slick or Treaded) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-gt-tire",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/gt-tire"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic Tire (Slick or Treaded) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-gt-tire",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/gt-tire"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic Tire (Slick or Treaded) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-gt-performance-tire",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/gt-performance-tire"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Performance Treaded or Slick (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-gt-performance-tire",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/gt-performance-tire"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Performance Treaded or Slick (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-gt-performance-tire",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/gt-performance-tire"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Performance Treaded or Slick (checked Dec 1, 2026)"
     }
   ]
 }

@@ -818,6 +818,186 @@
       "notes": "Base XXX / X3 only (not the XXX Pro). Peak kW left blank: sources conflict (4.2 / 5.5 / 6.5 kW). Wheel sizes left blank: Luna lists 17/17, Talaria lists 19/17. No real unwatermarked photo yet (placeholder shown). Fitment: confirmed rows only from data/fitment-research-2026-11-22-segway-talaria-xxx.csv.",
       "fitment_sparse": true,
       "size": "light"
+    },
+    {
+      "id": "onewheel-pint",
+      "image": "img/bikes/onewheel-pint.webp",
+      "name": "Onewheel Pint",
+      "price_source": "msrp",
+      "price_usd": 950,
+      "price_source_url": "https://onewheel.com/products/pint",
+      "price_checked": "2026-12-01",
+      "stock_specs": {
+        "peak_kw": null,
+        "weight_lb": 23,
+        "top_speed": "16 mph",
+        "range": "6–8 mi",
+        "spec_source_url": "https://onewheel.com/pages/compare"
+      },
+      "notes": "Onewheel board. Price is the regular onewheel.com price (Cyber Monday sale prices not used).",
+      "size": "onewheel"
+    },
+    {
+      "id": "onewheel-pint-x",
+      "image": "img/bikes/onewheel-pint-x.webp",
+      "name": "Onewheel Pint X",
+      "price_source": "msrp",
+      "price_usd": 1200,
+      "price_source_url": "https://onewheel.com/products/onewheel-pint-x",
+      "price_checked": "2026-12-01",
+      "stock_specs": {
+        "peak_kw": null,
+        "weight_lb": 27,
+        "top_speed": "18–20 mph",
+        "range": "12–18 mi",
+        "spec_source_url": "https://onewheel.com/pages/compare"
+      },
+      "notes": "Onewheel board. Price is the regular onewheel.com price (Cyber Monday sale prices not used). onewheel.com lists 20 mph on the Pint X page and compare table, 18 mph in its menu.",
+      "size": "onewheel"
+    },
+    {
+      "id": "onewheel-pint-s",
+      "image": "img/bikes/onewheel-pint-s.webp",
+      "name": "Onewheel Pint S",
+      "price_source": "msrp",
+      "price_usd": 1400,
+      "price_source_url": "https://onewheel.com/products/onewheel-pint-s",
+      "price_checked": "2026-12-01",
+      "stock_specs": {
+        "peak_kw": null,
+        "weight_lb": 27,
+        "top_speed": "20 mph",
+        "range": "12–18 mi",
+        "spec_source_url": "https://onewheel.com/pages/compare"
+      },
+      "notes": "Onewheel board. Price is the regular onewheel.com price (Cyber Monday sale prices not used).",
+      "size": "onewheel"
+    },
+    {
+      "id": "onewheel-xr-classic",
+      "image": "img/bikes/onewheel-xr-classic.webp",
+      "name": "Onewheel XR Classic",
+      "price_source": "msrp",
+      "price_usd": 1900,
+      "price_source_url": "https://onewheel.com/products/onewheel-xr-classic",
+      "price_checked": "2026-12-01",
+      "stock_specs": {
+        "peak_kw": null,
+        "weight_lb": 30,
+        "top_speed": "20 mph",
+        "range": "17–24 mi",
+        "spec_source_url": "https://onewheel.com/pages/compare"
+      },
+      "notes": "Onewheel board. Price is the regular onewheel.com price (Cyber Monday sale prices not used).",
+      "size": "onewheel"
+    },
+    {
+      "id": "onewheel-gt",
+      "image": "img/bikes/onewheel-gt.webp",
+      "name": "Onewheel GT",
+      "price_source": "msrp",
+      "price_usd": 2300,
+      "price_source_url": "https://onewheel.com/products/onewheel-gt",
+      "price_checked": "2026-12-01",
+      "stock_specs": {
+        "peak_kw": null,
+        "weight_lb": 35,
+        "top_speed": "20 mph",
+        "range": "20–32 mi",
+        "spec_source_url": "https://onewheel.com/pages/compare"
+      },
+      "notes": "Onewheel board. Price is the regular onewheel.com price (Cyber Monday sale prices not used).",
+      "size": "onewheel"
+    },
+    {
+      "id": "onewheel-gt-s-series",
+      "image": "img/bikes/onewheel-gt-s-series.webp",
+      "name": "Onewheel GT S-Series",
+      "price_source": "msrp",
+      "price_usd": 2900,
+      "price_source_url": "https://onewheel.com/products/onewheel-gt-s-series",
+      "price_checked": "2026-12-01",
+      "stock_specs": {
+        "peak_kw": null,
+        "weight_lb": 33,
+        "top_speed": "25 mph",
+        "range": "16–25 mi",
+        "spec_source_url": "https://onewheel.com/pages/compare"
+      },
+      "notes": "Onewheel board. Price is the regular onewheel.com price (Cyber Monday sale prices not used).",
+      "size": "onewheel"
+    },
+    {
+      "id": "onewheel-gt-s-rally-xl",
+      "image": "img/bikes/onewheel-gt-s-rally-xl.webp",
+      "name": "Onewheel GT S-Series Rally XL",
+      "price_source": "msrp",
+      "price_usd": 3500,
+      "price_source_url": "https://onewheel.com/products/onewheel-gt-s-series",
+      "price_checked": "2026-12-01",
+      "stock_specs": {
+        "peak_kw": null,
+        "weight_lb": 34,
+        "top_speed": "25 mph",
+        "range": "18–28 mi",
+        "spec_source_url": "https://onewheel.com/pages/compare"
+      },
+      "notes": "Onewheel board. Price is the regular onewheel.com price (Cyber Monday sale prices not used). Rally XL is a variant on the GT S-Series product page.",
+      "size": "onewheel"
+    },
+    {
+      "id": "antic-base",
+      "image": "img/bikes/antic-base.webp",
+      "name": "Antic (Standard)",
+      "price_source": "msrp",
+      "price_usd": 2500,
+      "price_source_url": "https://anticbikes.com/products/antic-bike",
+      "price_checked": "2026-12-01",
+      "stock_specs": {
+        "peak_kw": null,
+        "weight_lb": 66,
+        "top_speed": "35 mph",
+        "range": "12–28 mi",
+        "spec_source_url": "https://anticbikes.com/products/antic-bike"
+      },
+      "notes": "Antic electric mini bike with Onewheel Mode wheelie assist. Regular anticbikes.com price (sale prices not used).",
+      "size": "antic"
+    },
+    {
+      "id": "antic-long-range",
+      "image": "img/bikes/antic-long-range.webp",
+      "name": "Antic Long Range",
+      "price_source": "msrp",
+      "price_usd": 2700,
+      "price_source_url": "https://anticbikes.com/products/antic-bike",
+      "price_checked": "2026-12-01",
+      "stock_specs": {
+        "peak_kw": null,
+        "weight_lb": 68,
+        "top_speed": "35 mph",
+        "range": "22–50 mi",
+        "spec_source_url": "https://anticbikes.com/products/antic-bike"
+      },
+      "notes": "Antic electric mini bike with Onewheel Mode wheelie assist. Regular anticbikes.com price (sale prices not used).",
+      "size": "antic"
+    },
+    {
+      "id": "antic-long-range-plus",
+      "image": "img/bikes/antic-long-range-plus.webp",
+      "name": "Antic Long Range+",
+      "price_source": "msrp",
+      "price_usd": 2900,
+      "price_source_url": "https://anticbikes.com/products/antic-bike",
+      "price_checked": "2026-12-01",
+      "stock_specs": {
+        "peak_kw": null,
+        "weight_lb": null,
+        "top_speed": "35 mph",
+        "range": "22–50 mi",
+        "spec_source_url": "https://anticbikes.com/products/antic-bike"
+      },
+      "notes": "Antic electric mini bike with Onewheel Mode wheelie assist. Regular anticbikes.com price (sale prices not used). Long Range+ weight not listed.",
+      "size": "antic"
     }
   ]
 }
