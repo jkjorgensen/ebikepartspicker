@@ -4655,6 +4655,106 @@
         }
       ],
       "image": "img/parts/lithiumpowersports-surron-storm-bee-oem-tilt-switch.webp"
+    },
+    {
+      "id": "onewheelcom-maghandle-pro",
+      "name": "Maghandle Pro",
+      "brand": "Onewheel",
+      "category": "cockpit",
+      "price_usd": 70.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/maghandle-pro",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/maghandle-pro"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-maghandle-pro.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 70.0,
+          "buy_url": "https://onewheel.com/products/maghandle-pro"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-cup-holder",
+      "name": "Antic Cup Holder",
+      "brand": "Antic",
+      "category": "cockpit",
+      "price_usd": 45.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/cup-holder",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/cup-holder"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-cup-holder.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 45.0,
+          "buy_url": "https://anticbikes.com/products/cup-holder"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-antic-throttle",
+      "name": "Antic Throttle",
+      "brand": "Antic",
+      "category": "cockpit",
+      "price_usd": 60.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/antic-throttle",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/antic-throttle"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-antic-throttle.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 60.0,
+          "buy_url": "https://anticbikes.com/products/antic-throttle"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-handlebar-grip-left",
+      "name": "Antic Handlebar Grip, Left",
+      "brand": "Antic",
+      "category": "cockpit",
+      "price_usd": 15.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/handlebar-grip-left",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/handlebar-grip-left"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-handlebar-grip-left.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 15.0,
+          "buy_url": "https://anticbikes.com/products/handlebar-grip-left"
+        }
+      ]
     }
   ],
   "compatibility": [
@@ -8475,6 +8575,146 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-tilt-switch"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-maghandle-pro",
+      "bike_id": "onewheel-pint",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/maghandle-pro"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-maghandle-pro",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/maghandle-pro"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-maghandle-pro",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/maghandle-pro"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-maghandle-pro",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/maghandle-pro"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-maghandle-pro",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/maghandle-pro"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-cup-holder",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/cup-holder"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-cup-holder",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/cup-holder"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-cup-holder",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/cup-holder"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-throttle",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-throttle"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-throttle",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-throttle"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-throttle",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-throttle"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-handlebar-grip-left",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/handlebar-grip-left"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-handlebar-grip-left",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/handlebar-grip-left"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-handlebar-grip-left",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/handlebar-grip-left"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
     }
   ]
 }

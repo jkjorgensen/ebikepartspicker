@@ -55,7 +55,7 @@ def head(title,desc,path,img):
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="eBikePartsPicker">
-<link rel="stylesheet" href="/styles.css?v=4.17.27">
+<link rel="stylesheet" href="/styles.css?v=4.17.30">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap">
@@ -68,7 +68,7 @@ FOOT='''<p class="seo-fine">Prices were checked on the retailer’s page on the 
 <footer class="sitefoot tp-foot"><nav class="tp-nav"><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms of use</a><a href="/affiliate-disclosure">Affiliate disclosure</a><a href="/fitment-methodology">Fitment methodology</a><a href="/report-a-part">Report a part</a></nav></footer>
 <script src="/track.js?v=1" defer></script>
 <script src="/view.js?v=1" defer></script>
-<script src="/ux.js?v=4.17.27" defer></script>
+<script src="/ux.js?v=4.17.30" defer></script>
 <!-- PWA install banner off for now (Josh, Nov 17). Manifest + service worker stay so it can come back later. Suppress the browser native prompt; do not call prompt(). -->
 <script>window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();});</script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>
@@ -79,7 +79,7 @@ def spec(bid):
   return {'Price':f"{money(b['price'])} ({src})",'Peak power':f"{b['kw']} kW" if b.get('kw') else 'Not verified',
    'Weight':f"{b['weight']} lb" if b.get('weight') else 'Not verified',
    'Wheels (F/R)':f"{s['front_wheel_in']}\" / {s['rear_wheel_in']}\"" if s.get('front_wheel_in') else 'Not verified',
-   'Size class':{'light':'Lightweight','mid':'Mid-size','full':'Full-size'}.get(b.get('size'),'Not verified')}
+   'Size class':{'light':'Lightweight','mid':'Mid-size','full':'Full-size','onewheel':'Onewheel','antic':'Antic'}.get(b.get('size'),'Not verified')}
 pages=[]
 for bid in UP:
   b=BK[bid]; g=fits(bid); n=sum(len(v) for v in g.values()); path=f'/upgrades/{bid}/'

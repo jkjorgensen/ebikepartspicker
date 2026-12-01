@@ -316,18 +316,20 @@ function batteryRecs(demand){
 }
 
 /* ---------- bike size filter chips (lightweight / mid-size / full-size) ---------- */
-var SIZE_LABEL = { light:'Lightweight', mid:'Mid-size', full:'Full-size' };
+var SIZE_LABEL = { light:'Lightweight', mid:'Mid-size', full:'Full-size', onewheel:'Onewheel', antic:'Antic' };
 function sizeClassName(b){
   if(b.size==='light') return 'Lightweight · Light Bee & Ventus class';
   if(b.size==='mid') return 'Mid-size · Ultra Bee & Bonnell 805 class';
   if(b.size==='full') return 'Full-size · Bonnell 902 & Stark Varg class';
+  if(b.size==='onewheel') return 'Onewheel · self-balancing board';
+  if(b.size==='antic') return 'Antic · electric mini bike';
   return 'Size unlisted';
 }
 function initSizeChips(containerId){
   var host = $(containerId);
   if(!host) return;
   if(!window.__bikeSizeFilter) window.__bikeSizeFilter = 'all';
-  var defs = [['all','All bikes'],['light','Lightweight'],['mid','Mid-size'],['full','Full-size']];
+  var defs = [['all','All bikes'],['light','Lightweight'],['mid','Mid-size'],['full','Full-size'],['onewheel','Onewheel'],['antic','Antic']];
   function render(){
     host.innerHTML = '';
     defs.forEach(function(d){

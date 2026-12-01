@@ -1,7 +1,7 @@
 """Generate static crawlable pages from the app data. Run: python scripts/seo_extract.py /tmp/seo.json && python scripts/build_seo.py /tmp/seo.json"""
 import json,sys,os,html,shutil,urllib.parse,re
 D=json.load(open(sys.argv[1])); ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE='https://ebikepartspicker.net'; V='4.17.27'; IMGV='4.5.0'; TODAY='2026-12-01'; STOCK_CHECKED='Dec 1, 2026'
+BASE='https://ebikepartspicker.net'; V='4.17.30'; IMGV='4.5.0'; TODAY='2026-12-01'; STOCK_CHECKED='Dec 1, 2026'
 # PWA service-worker registration snippet (plain string, NOT an f-string:
 # its braces would break the page() f-string below).
 SWREG="<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>"
@@ -149,6 +149,7 @@ def owner_reports_html(bid):
   return f'<section class="seo-owner"><h2>Owner range reports</h2><ul>{li}</ul><p class="sp-chk">Owner-reported, not a manufacturer spec or a lab test.</p></section>\n'
 urls=[]
 NOINDEX=set()
+KIND={'onewheel':'board','antic':'electric mini bike'}  # hero alt text by bike class
 THIN=10  # fewer confirmed+mod parts than this: noindex, omit from /bikes/ and the sitemap
 def bike_price(b):
   if b['price'] is None: return 'Price not yet verified'
@@ -179,7 +180,7 @@ for b in seo_bikes:
   # no real photo on file yet: neutral placeholder + default OG image (never a lookalike)
   pimg=bid if os.path.exists(os.path.join(ROOT,'img','bikes',bid+'.webp')) else 'no-photo'
   FM='<a href="/fitment-methodology">How we confirm fitment</a> \u00b7 ' if os.path.exists(os.path.join(ROOT,'fitment-methodology.html')) else ''
-  spec=[('Price',bike_price(b))]+([('Peak power',f'{b["kw"]} kW')] if b.get('kw') else [])+([('Weight',f'{b["weight"]} lb')] if b.get('weight') else [])
+  spec=[('Price',bike_price(b))]+([('Peak power',f'{b["kw"]} kW')] if b.get('kw') else [])+([('Top speed',b['top'])] if b.get('top') else [])+([('Range',b['range'])] if b.get('range') else [])+([('Weight',f'{b["weight"]} lb')] if b.get('weight') else [])+([('Feature',b['feat'])] if b.get('feat') else [])
   specs=''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in spec)
   bikebuy=bike_buy_html(bid, b['name'])
   gl=''.join(f'<li><a href="/guides/{bid}-{g["tier"]}/">{e(b["name"])} {e(TIER.get(g["tier"],g["tier"]))} build</a></li>' for g in guides_by_bike.get(bid,[]))
@@ -188,7 +189,7 @@ for b in seo_bikes:
   secs=''.join(f'<section id="{c["id"]}" class="bk-sec" style="--n:{len(ps)}"><h2>{e(c["name"])} for the {e(b["name"])}</h2><ul class="sp-list" data-ux-fitlist>{"".join(partrow(p,bid) for p in ps)}</ul></section>' for c,ps in cats)
   body=f"""<h1>{e(b['name'])} upgrades &amp; parts</h1>
 <p class="seo-lede">{lede}</p>
-<figure class="seo-hero" data-ux-pagebike="{e(bid)}" data-name="{e(b['name'])}"><img src="/img/bikes/{pimg}-800.webp?v={IMGV}" srcset="/img/bikes/{pimg}-800.webp?v={IMGV} 800w, /img/bikes/{pimg}.webp?v={IMGV} 1600w" sizes="(max-width: 900px) 100vw, 720px" fetchpriority="high" decoding="async" alt="{e(b['name'])} electric dirt bike" width="1600" height="1000"></figure>
+<figure class="seo-hero" data-ux-pagebike="{e(bid)}" data-name="{e(b['name'])}"><img src="/img/bikes/{pimg}-800.webp?v={IMGV}" srcset="/img/bikes/{pimg}-800.webp?v={IMGV} 800w, /img/bikes/{pimg}.webp?v={IMGV} 1600w" sizes="(max-width: 900px) 100vw, 720px" fetchpriority="high" decoding="async" alt="{e(b['name'])} {KIND.get(b.get('size'),'electric dirt bike')}" width="1600" height="1000"></figure>
 <dl class="seo-specs">{specs}</dl>
 {owner_reports_html(bid)}{bikebuy}
 <p class="seo-cta"><a class="cta" href="{e(builder(bid))}">Build your {e(b['name'])}</a></p>
@@ -201,7 +202,11 @@ for b in seo_bikes:
   urls.append(u)
   if len(parts)<THIN: NOINDEX.add(u)
 # bikes index
-li=''.join(f'<li><a href="/bikes/{b["id"]}/">{e(b["name"])} upgrades &amp; parts</a> <span class="sp-chk">{sum(p["status"]=="confirmed" for p in b["parts"])} confirmed parts</span></li>' for b in seo_bikes if len(b['parts'])>=THIN)
+def _bli(bs): return ''.join(f'<li><a href="/bikes/{b["id"]}/">{e(b["name"])} upgrades &amp; parts</a> <span class="sp-chk">{sum(p["status"]=="confirmed" for p in b["parts"])} confirmed parts</span></li>' for b in bs if len(b['parts'])>=THIN)
+li=_bli([b for b in seo_bikes if b.get('size') not in KIND])
+for _k,_h in (('onewheel','Onewheel boards'),('antic','Antic electric mini bikes')):
+  _l=_bli([b for b in seo_bikes if b.get('size')==_k])
+  if _l: li+=f'</ul><h2>{_h}</h2><ul class="seo-links">{_l}'
 urls.append(page('/bikes/','E-Moto Bikes: Upgrades & Parts by Model | eBikePartsPicker','Browse fit-checked aftermarket parts for the Sur-Ron Light Bee, Ultra Bee, Talaria Sting MX4, E Ride Pro and more, with checked prices.',
   f'<h1>Upgrades &amp; parts by bike</h1><ul class="seo-links">{li}</ul>',[('Home','/'),('Bikes','/bikes/')]))
 # guides

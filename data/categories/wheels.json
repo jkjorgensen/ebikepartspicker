@@ -5806,6 +5806,31 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-rim-lock-2-15in"
         }
       ]
+    },
+    {
+      "id": "anticbikes-front-wheel-assembly",
+      "name": "Antic Front Wheel Assembly",
+      "brand": "Antic",
+      "category": "wheels",
+      "price_usd": 85.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/front-wheel-assembly",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/front-wheel-assembly"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-front-wheel-assembly.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 85.0,
+          "buy_url": "https://anticbikes.com/products/front-wheel-assembly"
+        }
+      ]
     }
   ],
   "compatibility": [
@@ -8993,6 +9018,36 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-rim-lock-2-15in"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "anticbikes-front-wheel-assembly",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/front-wheel-assembly"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Price is the No Tire option (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-front-wheel-assembly",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/front-wheel-assembly"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Price is the No Tire option (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-front-wheel-assembly",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/front-wheel-assembly"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Price is the No Tire option (checked Dec 1, 2026)"
     }
   ]
 }

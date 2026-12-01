@@ -58,6 +58,16 @@ var BIKES = [
   {id:'segway-x160', name:'Segway X160', price:null, src:'msrp', weight:105.8, kw:3, size:'light', sparse:1},
   {id:'segway-x260', name:'Segway X260', price:null, src:'msrp', weight:121.3, kw:5, size:'light', sparse:1},
   {id:'talaria-xxx', name:'Talaria XXX (X3)', price:null, src:'msrp', weight:125, kw:null, size:'light', sparse:1, noPhoto:1},
+  {id:'onewheel-pint', name:'Onewheel Pint', price:950, src:'msrp', srcUrl:'https://onewheel.com/products/pint', srcChk:'2026-12-01', weight:23, kw:null, size:'onewheel', top:'16 mph', range:'6–8 mi', noQuiz:1},
+  {id:'onewheel-pint-x', name:'Onewheel Pint X', price:1200, src:'msrp', srcUrl:'https://onewheel.com/products/onewheel-pint-x', srcChk:'2026-12-01', weight:27, kw:null, size:'onewheel', top:'18–20 mph', range:'12–18 mi', topNote:'onewheel.com lists 20 mph on the Pint X page and compare table, 18 mph in its menu', noQuiz:1},
+  {id:'onewheel-pint-s', name:'Onewheel Pint S', price:1400, src:'msrp', srcUrl:'https://onewheel.com/products/onewheel-pint-s', srcChk:'2026-12-01', weight:27, kw:null, size:'onewheel', top:'20 mph', range:'12–18 mi', noQuiz:1},
+  {id:'onewheel-xr-classic', name:'Onewheel XR Classic', price:1900, src:'msrp', srcUrl:'https://onewheel.com/products/onewheel-xr-classic', srcChk:'2026-12-01', weight:30, kw:null, size:'onewheel', top:'20 mph', range:'17–24 mi', noQuiz:1},
+  {id:'onewheel-gt', name:'Onewheel GT', price:2300, src:'msrp', srcUrl:'https://onewheel.com/products/onewheel-gt', srcChk:'2026-12-01', weight:35, kw:null, size:'onewheel', top:'20 mph', range:'20–32 mi', noQuiz:1},
+  {id:'onewheel-gt-s-series', name:'Onewheel GT S-Series', price:2900, src:'msrp', srcUrl:'https://onewheel.com/products/onewheel-gt-s-series', srcChk:'2026-12-01', weight:33, kw:null, size:'onewheel', top:'25 mph', range:'16–25 mi', noQuiz:1},
+  {id:'onewheel-gt-s-rally-xl', name:'Onewheel GT S-Series Rally XL', price:3500, src:'msrp', srcUrl:'https://onewheel.com/products/onewheel-gt-s-series', srcChk:'2026-12-01', weight:34, kw:null, size:'onewheel', top:'25 mph', range:'18–28 mi', noQuiz:1},
+  {id:'antic-base', name:'Antic (Standard)', price:2500, src:'msrp', srcUrl:'https://anticbikes.com/products/antic-bike', srcChk:'2026-12-01', weight:66, kw:null, size:'antic', top:'35 mph', range:'12–28 mi', feat:'Onewheel Mode wheelie assist'},
+  {id:'antic-long-range', name:'Antic Long Range', price:2700, src:'msrp', srcUrl:'https://anticbikes.com/products/antic-bike', srcChk:'2026-12-01', weight:68, kw:null, size:'antic', top:'35 mph', range:'22–50 mi', feat:'Onewheel Mode wheelie assist'},
+  {id:'antic-long-range-plus', name:'Antic Long Range+', price:2900, src:'msrp', srcUrl:'https://anticbikes.com/products/antic-bike', srcChk:'2026-12-01', weight:null, kw:null, size:'antic', top:'35 mph', range:'22–50 mi', feat:'Onewheel Mode wheelie assist'},
 ];
 
 var FITMENT = {
@@ -517,6 +527,48 @@ var CATEGORIES = [
      ],
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-01'
+    },
+    {name:'Onewheel Pint (X) Motor', pid:'onewheelcom-onewheel-pint-x-motor', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:450, url:'https://onewheel.com/products/onewheel-pint-x-motor', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-onewheel-pint-x-motor.webp'
+    },
+    {name:'Onewheel XR Classic Motor', pid:'onewheelcom-onewheel-xr-classic-motor', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:600, url:'https://onewheel.com/products/onewheel-xr-classic-motor', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-onewheel-xr-classic-motor.webp'
+    },
+    {name:'Onewheel GT Motor', pid:'onewheelcom-onewheel-gt-motor', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:600, url:'https://onewheel.com/products/onewheel-gt-motor', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-onewheel-gt-motor.webp'
+    },
+    {name:'Onewheel GT S-Series Motor', pid:'onewheelcom-onewheel-gt-s-series-motor', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:800, url:'https://onewheel.com/products/onewheel-gt-s-series-motor', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt-s-series','onewheel-gt','onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-onewheel-gt-s-series-motor.webp'
+    },
+    {name:'Antic Motor', pid:'anticbikes-onewheel-gt-motor', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:600, url:'https://anticbikes.com/products/onewheel-gt-motor', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-onewheel-gt-motor.webp'
+    },
+    {name:'Antic S-Series Motor', pid:'anticbikes-onewheel-gt-s-series-motor', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:800, url:'https://anticbikes.com/products/onewheel-gt-s-series-motor', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-onewheel-gt-s-series-motor.webp'
     },
 ]},
   {id:'controller', name:'Controller', blurb:'The controller is the brain — it meters power from the battery to the motor and sets how the bike feels.', tips:['Voltage range must cover your battery','Match phase amps to your motor — too small chokes it','Some bikes need a wiring harness adapter — check fitment','App and Bluetooth tuning varies a lot by brand'], options:[
@@ -3621,6 +3673,13 @@ var CATEGORIES = [
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-01'
     },
+    {name:'Antic Front Wheel Assembly', pid:'anticbikes-front-wheel-assembly', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:85, url:'https://anticbikes.com/products/front-wheel-assembly', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-front-wheel-assembly.webp'
+    },
 ]},
   {id:'brakes', name:'Brakes', blurb:'As the bike gets faster, stopping matters more. Bigger rotors and better calipers transform confidence.', tips:['Rotor size changes may need a caliper relocation bracket','Match master cylinder to caliper','Pad compound: organic for feel, sintered for bite and life'], options:[
     {name:'Stock brakes', prices:[]},
@@ -5257,6 +5316,27 @@ var CATEGORIES = [
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-01'
     },
+    {name:'Antic Split Brake Kit', pid:'anticbikes-split-brake-kit', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:35, url:'https://anticbikes.com/products/split-brake-kit', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-split-brake-kit.webp'
+    },
+    {name:'Antic Brake Pads', pid:'anticbikes-break-pads', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:15, url:'https://anticbikes.com/products/break-pads', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-break-pads.webp'
+    },
+    {name:'Antic Brake Disk', pid:'anticbikes-brake-disk', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:25, url:'https://anticbikes.com/products/brake-disk', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-brake-disk.webp'
+    },
 ]},
   {id:'plastics', name:'Plastics', blurb:'Bodywork — the look of the bike plus roost protection.', tips:['Mounting is bike-specific — \'universal\' rarely is','Full kits look cleaner than piecing together','Graphics usually sold separately'], options:[
     {name:'Stock plastics', prices:[]},
@@ -6691,6 +6771,83 @@ var CATEGORIES = [
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-01'
     },
+    {name:'Fender Pint', pid:'onewheelcom-fender-pint', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:75, url:'https://onewheel.com/products/fender-pint', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-fender-pint.webp'
+    },
+    {name:'Pint Carbon Fiber Fender', pid:'onewheelcom-pint-carbon-fiber-fender', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:175, url:'https://onewheel.com/products/pint-carbon-fiber-fender', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-pint-carbon-fiber-fender.webp'
+    },
+    {name:'Pint (X) Crop Top Fender', pid:'onewheelcom-pint-x-crop-top-fender', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:55, url:'https://onewheel.com/products/pint-x-crop-top-fender', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-pint-x-crop-top-fender.webp'
+    },
+    {name:'GT Fender', pid:'onewheelcom-gt-fender', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:85, url:'https://onewheel.com/products/gt-fender', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-fender.webp'
+    },
+    {name:'GT Carbon Fiber Fender', pid:'onewheelcom-gt-carbon-fiber-fender', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:175, url:'https://onewheel.com/products/gt-carbon-fiber-fender', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-carbon-fiber-fender.webp'
+    },
+    {name:'GT Crop Top Fender', pid:'onewheelcom-gt-crop-top-fender', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:65, url:'https://onewheel.com/products/gt-crop-top-fender', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-crop-top-fender.webp'
+    },
+    {name:'XL Hybrid Fender', pid:'onewheelcom-xl-hybrid-fender', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:100, url:'https://onewheel.com/products/xl-hybrid-fender', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt-s-rally-xl'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-xl-hybrid-fender.webp'
+    },
+    {name:'Antic Front Fender', pid:'anticbikes-front-fender', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:85, url:'https://anticbikes.com/products/front-fender', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-front-fender.webp'
+    },
+    {name:'Antic Back Fender', pid:'anticbikes-back-fender', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:85, url:'https://anticbikes.com/products/back-fender', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-back-fender.webp'
+    },
+    {name:'FlightFins FlightFender (Pint, Pint X)', pid:'thefloatlife-pint-flightfender-for-onewheel-standard-x-s', tier:'mid',
+     prices:[
+      {v:'The Float Life', p:89.95, url:'https://thefloatlife.com/products/pint-flightfender-for-onewheel-standard-x-s', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x'], likely:[], no:[],
+     badge:'FlightFins', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/thefloatlife-pint-flightfender-for-onewheel-standard-x-s.webp'
+    },
+    {name:'FlightFins FlightFender (GT, GT S-Series, XR Classic)', pid:'thefloatlife-gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve', tier:'mid',
+     prices:[
+      {v:'The Float Life', p:139.95, url:'https://thefloatlife.com/products/gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series','onewheel-xr-classic'], likely:[], no:[],
+     badge:'FlightFins', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/thefloatlife-gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve.webp'
+    },
 ]},
   {id:'batteries', name:'Batteries', blurb:'Your fuel tank and your power ceiling. A weak battery chokes even the best motor and controller combo.', tips:['Continuous kW rating must meet what your controller pulls — check the Powertrain panel for bottlenecks','Voltage must match your controller\'s range','Confirm it physically fits your frame — sizes vary a lot','Swappable packs are convenient; fixed packs usually hold more capacity'], options:[
     {name:'Stock batteries', prices:[]},
@@ -7760,6 +7917,34 @@ var CATEGORIES = [
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-01'
     },
+    {name:'Antic Bar Pad', pid:'anticbikes-antic-bar-pad', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:35, url:'https://anticbikes.com/products/antic-bar-pad', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-antic-bar-pad.webp'
+    },
+    {name:'Antic Handlebar', pid:'anticbikes-antic-handlebar', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:55, url:'https://anticbikes.com/products/antic-handlebar', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-antic-handlebar.webp'
+    },
+    {name:'Antic Bar Clamp Top', pid:'anticbikes-bar-clamp-top', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:24, url:'https://anticbikes.com/products/bar-clamp-top', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-bar-clamp-top.webp'
+    },
+    {name:'Antic Bar Clamp Bottom', pid:'anticbikes-bar-clamp-bottom', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:28, url:'https://anticbikes.com/products/bar-clamp-bottom', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-bar-clamp-bottom.webp'
+    },
 ]},
   {id:'chargers', name:'Charger', blurb:'Faster charging means less downtime between rides.', tips:['Voltage must match your battery exactly','More amps = faster charging, but also more heat','Some fast chargers need 220V for full speed'], options:[
     {name:'Stock charger', prices:[]},
@@ -7935,6 +8120,69 @@ var CATEGORIES = [
      ],
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-01'
+    },
+    {name:'Pint Ultracharger', pid:'onewheelcom-pint-ultracharger', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:110, url:'https://onewheel.com/products/pint-ultracharger', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-pint-ultracharger.webp'
+    },
+    {name:'Pint Home Charger', pid:'onewheelcom-pint-home-charger', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:80, url:'https://onewheel.com/products/pint-home-charger', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-pint-home-charger.webp'
+    },
+    {name:'GT Home Charger', pid:'onewheelcom-gt-home-charger', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:110, url:'https://onewheel.com/products/gt-home-charger', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-home-charger.webp'
+    },
+    {name:'GT Hypercharger', pid:'onewheelcom-gt-hyper-charger', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:210, url:'https://onewheel.com/products/gt-hyper-charger', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-hyper-charger.webp'
+    },
+    {name:'GT Car Charger', pid:'onewheelcom-gt-car-charger', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:100, url:'https://onewheel.com/products/gt-car-charger', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-car-charger.webp'
+    },
+    {name:'GT S-Series Home Charger', pid:'onewheelcom-gt-s-series-home-charger', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:130, url:'https://onewheel.com/products/gt-s-series-home-charger', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt-s-series'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-s-series-home-charger.webp'
+    },
+    {name:'GT S-Series Hypercharger', pid:'onewheelcom-gt-s-series-hypercharger', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:230, url:'https://onewheel.com/products/gt-s-series-hypercharger', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt-s-series','onewheel-gt-s-rally-xl'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-s-series-hypercharger.webp'
+    },
+    {name:'Antic Home Charger', pid:'anticbikes-home-charger', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:110, url:'https://anticbikes.com/products/home-charger', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-home-charger.webp'
+    },
+    {name:'Antic Hypercharger', pid:'anticbikes-hyper-charger', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:210, url:'https://anticbikes.com/products/hyper-charger', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-hyper-charger.webp'
     },
 ]},
   {id:'cockpit', name:'Cockpit', blurb:'Grips, throttles, and displays — the details you touch every ride.', tips:['Throttle type must match your controller','Lock-on grips stay put; slip-ons are cheaper'], options:[
@@ -8982,6 +9230,34 @@ var CATEGORIES = [
      ],
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/lithiumpowersports-surron-storm-bee-oem-tilt-switch.webp'
+    },
+    {name:'Maghandle Pro', pid:'onewheelcom-maghandle-pro', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:70, url:'https://onewheel.com/products/maghandle-pro', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x','onewheel-xr-classic','onewheel-gt','onewheel-gt-s-series'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-maghandle-pro.webp'
+    },
+    {name:'Antic Cup Holder', pid:'anticbikes-cup-holder', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:45, url:'https://anticbikes.com/products/cup-holder', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-cup-holder.webp'
+    },
+    {name:'Antic Throttle', pid:'anticbikes-antic-throttle', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:60, url:'https://anticbikes.com/products/antic-throttle', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-antic-throttle.webp'
+    },
+    {name:'Antic Handlebar Grip, Left', pid:'anticbikes-handlebar-grip-left', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:15, url:'https://anticbikes.com/products/handlebar-grip-left', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-handlebar-grip-left.webp'
     },
 ]},
   {id:'cooling', name:'Cooling', blurb:'High-power builds make serious heat. Cooling keeps your motor and controller alive when you\'re pushing hard.', tips:['Mostly needed above ~15 kW or for sustained high load','Check fitment against your specific motor'], options:[
@@ -11470,6 +11746,27 @@ var CATEGORIES = [
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-01'
     },
+    {name:'Pint Charger Plugs', pid:'onewheelcom-pint-charger-plugs', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:5, url:'https://onewheel.com/products/pint-charger-plugs', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-pint-charger-plugs.webp'
+    },
+    {name:'GT Charger Plug', pid:'onewheelcom-gt-charger-plug', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:5, url:'https://onewheel.com/products/gt-charger-plug', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series','onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-charger-plug.webp'
+    },
+    {name:'Antic Charger Plug', pid:'anticbikes-gt-charger-plug', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:5, url:'https://anticbikes.com/products/gt-charger-plug', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-gt-charger-plug.webp'
+    },
 ]},
   {id:'guards', name:'Guards', blurb:'Cheap insurance — frame, rotor, and case protection that pays for itself the first crash.', tips:['Bike-specific fitment','Rotor guards need caliper clearance'], options:[
     {name:'Stock guards', prices:[]},
@@ -11959,6 +12256,90 @@ var CATEGORIES = [
      ],
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-01'
+    },
+    {name:'Bumpers Pint', pid:'onewheelcom-bumpers-pint', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:45, url:'https://onewheel.com/products/bumpers-pint', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-bumpers-pint.webp'
+    },
+    {name:'Rail Guards Pint', pid:'onewheelcom-pint-rail-guards', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:25, url:'https://onewheel.com/products/pint-rail-guards', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-pint-rail-guards.webp'
+    },
+    {name:'Pint X Bumper', pid:'onewheelcom-pint-x-bumper', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:45, url:'https://onewheel.com/products/pint-x-bumper', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint-x'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-pint-x-bumper.webp'
+    },
+    {name:'Pint X Rail Guards', pid:'onewheelcom-pint-x-rail-guards', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:25, url:'https://onewheel.com/products/pint-x-rail-guards', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint-x'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-pint-x-rail-guards.webp'
+    },
+    {name:'Pint X Freeride Bumpers', pid:'onewheelcom-pint-x-freeride-bumpers', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:125, url:'https://onewheel.com/products/pint-x-freeride-bumpers', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint-x'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-pint-x-freeride-bumpers.webp'
+    },
+    {name:'XR Classic Bumpers', pid:'onewheelcom-xr-classic-bumpers', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:55, url:'https://onewheel.com/products/xr-classic-bumpers', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-xr-classic-bumpers.webp'
+    },
+    {name:'XR Classic Freeride Bumpers', pid:'onewheelcom-xr-classic-freeride-bumpers', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:125, url:'https://onewheel.com/products/xr-classic-freeride-bumpers', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-xr-classic-freeride-bumpers.webp'
+    },
+    {name:'XR Classic Rail Guards', pid:'onewheelcom-xr-classic-rail-guards', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:45, url:'https://onewheel.com/products/xr-classic-rail-guards', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-xr-classic-rail-guards.webp'
+    },
+    {name:'GT Bumpers', pid:'onewheelcom-gt-bumpers', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:55, url:'https://onewheel.com/products/gt-bumpers', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-bumpers.webp'
+    },
+    {name:'GT Freeride Bumpers', pid:'onewheelcom-gt-freeride-bumpers', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:125, url:'https://onewheel.com/products/gt-freeride-bumpers', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series','onewheel-gt-s-rally-xl'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-freeride-bumpers.webp'
+    },
+    {name:'GT Rail Guards', pid:'onewheelcom-gt-rail-guards', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:35, url:'https://onewheel.com/products/gt-rail-guards', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-rail-guards.webp'
+    },
+    {name:'GT S-Series Rally XL Rail Guards', pid:'onewheelcom-gt-s-series-rally-xl-rail-guards', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:50, url:'https://onewheel.com/products/gt-s-series-rally-xl-rail-guards', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt-s-rally-xl'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-s-series-rally-xl-rail-guards.webp'
     },
 ]},
   {id:'linkage', name:'Linkage', blurb:'Connects the shock to the swingarm and sets the leverage curve — subtle but noticeable.', tips:['Bike-specific fitment — no universal options','Usually chosen alongside the shock'], options:[
@@ -14814,6 +15195,27 @@ var CATEGORIES = [
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-01'
     },
+    {name:'GT Stand', pid:'onewheelcom-gt-stand', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:95, url:'https://onewheel.com/products/gt-stand', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series','onewheel-xr-classic','onewheel-pint-x','onewheel-pint-s'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-stand.webp'
+    },
+    {name:'Antic Kickstand', pid:'anticbikes-kickstand', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:30, url:'https://anticbikes.com/products/kickstand', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-kickstand.webp'
+    },
+    {name:'Antic Wheel Bearings', pid:'anticbikes-antic-wheel-bearings', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:20, url:'https://anticbikes.com/products/antic-wheel-bearings', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-antic-wheel-bearings.webp'
+    },
 ]},
   {id:'pegs', name:'Foot Pegs', blurb:'Wider, sharper pegs mean more control — especially standing up.', tips:['Mounts are bike-specific','Titanium saves weight; steel lasts longer'], options:[
     {name:'Stock foot pegs', prices:[]},
@@ -15491,6 +15893,132 @@ var CATEGORIES = [
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-01'
     },
+    {name:'Footpads Pint', pid:'onewheelcom-footpad-pint', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:120, url:'https://onewheel.com/products/footpad-pint', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-footpad-pint.webp'
+    },
+    {name:'Pint (X) Front Flared Footpad', pid:'onewheelcom-pint-x-front-flared-footpad', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:100, url:'https://onewheel.com/products/pint-x-front-flared-footpad', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-pint-x-front-flared-footpad.webp'
+    },
+    {name:'Pint (X) Rear Flared Footpad', pid:'onewheelcom-pint-x-flared-footpad', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:90, url:'https://onewheel.com/products/pint-x-flared-footpad', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-pint-x-flared-footpad.webp'
+    },
+    {name:'Pint (X) High Kick Footpad', pid:'onewheelcom-pint-high-kick-footpad', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:90, url:'https://onewheel.com/products/pint-high-kick-footpad', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-pint-high-kick-footpad.webp'
+    },
+    {name:'Surestance Pint', pid:'onewheelcom-wood-footpads-pint', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:140, url:'https://onewheel.com/products/wood-footpads-pint', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-wood-footpads-pint.webp'
+    },
+    {name:'Pint FST System Base Kit', pid:'onewheelcom-pint-fst-system-base-kit', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:300, url:'https://onewheel.com/products/pint-fst-system-base-kit', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x','onewheel-pint-s'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-pint-fst-system-base-kit.webp'
+    },
+    {name:'XR Classic Surestance Footpad', pid:'onewheelcom-xr-classic-surestance-footpad', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:175, url:'https://onewheel.com/products/xr-classic-surestance-footpad', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-xr-classic','onewheel-gt','onewheel-gt-s-series'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-xr-classic-surestance-footpad.webp'
+    },
+    {name:'GT Lowboy Footpads', pid:'onewheelcom-lowboy-footpads', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:175, url:'https://onewheel.com/products/lowboy-footpads', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series','onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-lowboy-footpads.webp'
+    },
+    {name:'GT Lowboy Flared Footpads', pid:'onewheelcom-gt-lowboy-flared-footpads', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:185, url:'https://onewheel.com/products/gt-lowboy-flared-footpads', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series','onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-lowboy-flared-footpads.webp'
+    },
+    {name:'Lowboy Wood Flared Footpads', pid:'onewheelcom-lowboy-wood-flared-footpads', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:225, url:'https://onewheel.com/products/lowboy-wood-flared-footpads', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series','onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-lowboy-wood-flared-footpads.webp'
+    },
+    {name:'GT Flat Kick Footpads', pid:'onewheelcom-gt-flat-kick-footpads', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:150, url:'https://onewheel.com/products/gt-flat-kick-footpads', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series','onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-flat-kick-footpads.webp'
+    },
+    {name:'GT Rear Footpad', pid:'onewheelcom-gt-rear-footpad', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:100, url:'https://onewheel.com/products/gt-rear-footpad', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series','onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-rear-footpad.webp'
+    },
+    {name:'FST System Footpads', pid:'onewheelcom-fst-system-footpads', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:250, url:'https://onewheel.com/products/fst-system-footpads', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series','onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-fst-system-footpads.webp'
+    },
+    {name:'FST System Base Kit', pid:'onewheelcom-fst-system-base-kit', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:300, url:'https://onewheel.com/products/fst-system-base-kit', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series','onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-fst-system-base-kit.webp'
+    },
+    {name:'Antic Footpegs', pid:'anticbikes-antic-footpegs', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:50, url:'https://anticbikes.com/products/antic-footpegs', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-antic-footpegs.webp'
+    },
+    {name:'Antic Spiked Footpegs', pid:'anticbikes-antic-spiked-footpegs', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:60, url:'https://anticbikes.com/products/antic-spiked-footpegs', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-antic-spiked-footpegs.webp'
+    },
+    {name:'Antic Rear Pegs', pid:'anticbikes-rear-pegs', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:25, url:'https://anticbikes.com/products/rear-pegs', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-rear-pegs.webp'
+    },
+    {name:'Antic Slider Pegs', pid:'anticbikes-slider-pegs', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:70, url:'https://anticbikes.com/products/slider-pegs', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-slider-pegs.webp'
+    },
 ]},
   {id:'seats', name:'Seats', blurb:'Where you spend the whole ride — comfort and control.', tips:['Tall seats help taller riders; standard keeps footing easy','Gripper covers for aggressive riding, smooth for moving around'], options:[
     {name:'Stock seats', prices:[]},
@@ -15929,6 +16457,13 @@ var CATEGORIES = [
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-01'
     },
+    {name:'Antic Seat', pid:'anticbikes-antic-seat', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:65, url:'https://anticbikes.com/products/antic-seat', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-antic-seat.webp'
+    },
 ]},
   {id:'street', name:'Street', blurb:'Lights, mirrors, and signals for road-legal riding where it\'s allowed.', tips:['Legality varies wildly by state — check yours','Wiring effort ranges from plug-and-play to a full afternoon'], options:[
     {name:'Stock street', prices:[]},
@@ -16212,6 +16747,20 @@ var CATEGORIES = [
      ],
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-01'
+    },
+    {name:'Antic Tail Light Kit', pid:'anticbikes-tail-light-kit', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:65, url:'https://anticbikes.com/products/tail-light-kit', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-tail-light-kit.webp'
+    },
+    {name:'Antic Headlight', pid:'anticbikes-tail-light-y-splitter-copy', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:35, url:'https://anticbikes.com/products/tail-light-y-splitter-copy', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-tail-light-y-splitter-copy.webp'
     },
 ]},
   {id:'swingarm', name:'Swingarm', blurb:'A longer swingarm adds straight-line stability at speed.', tips:['Axle and linkage fitment are bike-specific','A longer arm usually means a longer chain','Check tire clearance'], options:[
@@ -18386,6 +18935,62 @@ var CATEGORIES = [
      ],
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-01'
+    },
+    {name:'Pint Tire', pid:'onewheelcom-pint-tire', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:70, url:'https://onewheel.com/products/pint-tire', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-pint-tire.webp'
+    },
+    {name:'Pint Performance Tire', pid:'onewheelcom-pint-performace-tire', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:120, url:'https://onewheel.com/products/pint-performace-tire', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-pint','onewheel-pint-x','onewheel-pint-s'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-pint-performace-tire.webp'
+    },
+    {name:'XR Classic Performance Tire', pid:'onewheelcom-xr-classic-performance-tire', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:125, url:'https://onewheel.com/products/xr-classic-performance-tire', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-xr-classic-performance-tire.webp'
+    },
+    {name:'GT Performance Tire', pid:'onewheelcom-gt-performance-tire', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:110, url:'https://onewheel.com/products/gt-performance-tire', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt','onewheel-gt-s-series','onewheel-xr-classic'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-performance-tire.webp'
+    },
+    {name:'GT Tire', pid:'onewheelcom-gt-tire', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:105, url:'https://onewheel.com/products/gt-tire', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-tire.webp'
+    },
+    {name:'GT S-Series Rally XL Tire', pid:'onewheelcom-gt-s-series-rally-xl-tire', tier:'OEM',
+     prices:[
+      {v:'Onewheel', p:125, url:'https://onewheel.com/products/gt-s-series-rally-xl-tire', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['onewheel-gt-s-rally-xl'], likely:[], no:[],
+     badge:'Onewheel', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/onewheelcom-gt-s-series-rally-xl-tire.webp'
+    },
+    {name:'Antic Tire', pid:'anticbikes-gt-tire', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:75, url:'https://anticbikes.com/products/gt-tire', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-gt-tire.webp'
+    },
+    {name:'Antic Performance Tire', pid:'anticbikes-gt-performance-tire', tier:'OEM',
+     prices:[
+      {v:'Antic Bikes', p:110, url:'https://anticbikes.com/products/gt-performance-tire', chk:'2026-12-01', stock:'in_stock'},
+     ],
+     fits:['antic-base','antic-long-range','antic-long-range-plus'], likely:[], no:[],
+     badge:'Antic', stock:'in_stock', stockChk:'2026-12-01', img:'img/parts/anticbikes-gt-performance-tire.webp'
     },
 ]},
   {id:'titanium', name:'Titanium Hardware', blurb:'Titanium bolt kits and hardware — shed grams and add color to your build.', tips:['Match thread pitch and length to your OEM bolts before ordering','Use anti-seize — titanium galls easily','Axle, brake and motor-mount bolts are safety-critical: follow torque specs','Anodized colors vary between batches — order kits together for a match'], options:[
@@ -25434,4 +26039,209 @@ Object.assign(FITMENT, {
   'lithiumpowersports-surron-storm-bee-oem-shock-axle-bottom|storm-bee':{s:'confirmed_direct_fit',n:'Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)',u:['https://lithiumpowersports.com/products/surron-storm-bee-oem-shock-axle-bottom']},
   'lithiumpowersports-surron-storm-bee-oem-shock-axle-top|storm-bee':{s:'confirmed_direct_fit',n:'Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)',u:['https://lithiumpowersports.com/products/surron-storm-bee-oem-shock-axle-top']},
   'lithiumpowersports-surron-storm-bee-oem-storm-bee-encoder-mcu|storm-bee':{s:'confirmed_direct_fit',n:'Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)',u:['https://lithiumpowersports.com/products/surron-storm-bee-oem-storm-bee-encoder-mcu']},
+});
+
+Object.assign(FITMENT, { /* Onewheel + Antic (Dec 1, 2026): only models the seller names; see PR */
+  'onewheelcom-fender-pint|onewheel-pint':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)',u:['https://onewheel.com/products/fender-pint']},
+  'onewheelcom-fender-pint|onewheel-pint-x':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)',u:['https://onewheel.com/products/fender-pint']},
+  'onewheelcom-pint-carbon-fiber-fender|onewheel-pint':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-carbon-fiber-fender']},
+  'onewheelcom-pint-carbon-fiber-fender|onewheel-pint-x':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-carbon-fiber-fender']},
+  'onewheelcom-pint-x-crop-top-fender|onewheel-pint':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-x-crop-top-fender']},
+  'onewheelcom-pint-x-crop-top-fender|onewheel-pint-x':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-x-crop-top-fender']},
+  'onewheelcom-bumpers-pint|onewheel-pint':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)',u:['https://onewheel.com/products/bumpers-pint']},
+  'onewheelcom-pint-rail-guards|onewheel-pint':{s:'confirmed_direct_fit',n:'Future Motion sells it in the Onewheel Pint accessory bundle on the Onewheel Pint product page. Title names the Pint; offered in the Pint bundle (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-rail-guards']},
+  'onewheelcom-pint-x-bumper|onewheel-pint-x':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-x-bumper']},
+  'onewheelcom-pint-x-rail-guards|onewheel-pint-x':{s:'confirmed_direct_fit',n:'Product title names the Onewheel Pint X. Title names the Pint X; offered in the Pint X bundle (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-x-rail-guards']},
+  'onewheelcom-pint-x-freeride-bumpers|onewheel-pint-x':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-x-freeride-bumpers']},
+  'onewheelcom-pint-charger-plugs|onewheel-pint':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-charger-plugs']},
+  'onewheelcom-pint-charger-plugs|onewheel-pint-x':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-charger-plugs']},
+  'onewheelcom-pint-ultracharger|onewheel-pint':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-ultracharger']},
+  'onewheelcom-pint-ultracharger|onewheel-pint-x':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-ultracharger']},
+  'onewheelcom-pint-home-charger|onewheel-pint':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-home-charger']},
+  'onewheelcom-pint-home-charger|onewheel-pint-x':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-home-charger']},
+  'onewheelcom-maghandle-pro|onewheel-pint':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)',u:['https://onewheel.com/products/maghandle-pro']},
+  'onewheelcom-maghandle-pro|onewheel-pint-x':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)',u:['https://onewheel.com/products/maghandle-pro']},
+  'onewheelcom-maghandle-pro|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)',u:['https://onewheel.com/products/maghandle-pro']},
+  'onewheelcom-maghandle-pro|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/maghandle-pro']},
+  'onewheelcom-maghandle-pro|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)',u:['https://onewheel.com/products/maghandle-pro']},
+  'onewheelcom-pint-tire|onewheel-pint':{s:'confirmed_direct_fit',n:'Product description names the Onewheel Pint. Description: "The Onewheel Pint and Pint X tire" (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-tire']},
+  'onewheelcom-pint-tire|onewheel-pint-x':{s:'confirmed_direct_fit',n:'Product description names the Onewheel Pint X. Description: "The Onewheel Pint and Pint X tire" (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-tire']},
+  'onewheelcom-pint-performace-tire|onewheel-pint':{s:'confirmed_direct_fit',n:'Product description names the Onewheel Pint. Description: "This Onewheel Pint, Pint X, and Pint S compatible tire" (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-performace-tire']},
+  'onewheelcom-pint-performace-tire|onewheel-pint-x':{s:'confirmed_direct_fit',n:'Product description names the Onewheel Pint X. Description: "This Onewheel Pint, Pint X, and Pint S compatible tire" (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-performace-tire']},
+  'onewheelcom-pint-performace-tire|onewheel-pint-s':{s:'confirmed_direct_fit',n:'Product description names the Onewheel Pint S. Description: "This Onewheel Pint, Pint X, and Pint S compatible tire" (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-performace-tire']},
+  'onewheelcom-footpad-pint|onewheel-pint':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)',u:['https://onewheel.com/products/footpad-pint']},
+  'onewheelcom-footpad-pint|onewheel-pint-x':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)',u:['https://onewheel.com/products/footpad-pint']},
+  'onewheelcom-pint-x-front-flared-footpad|onewheel-pint':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-x-front-flared-footpad']},
+  'onewheelcom-pint-x-front-flared-footpad|onewheel-pint-x':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-x-front-flared-footpad']},
+  'onewheelcom-pint-x-flared-footpad|onewheel-pint':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-x-flared-footpad']},
+  'onewheelcom-pint-x-flared-footpad|onewheel-pint-x':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-x-flared-footpad']},
+  'onewheelcom-pint-high-kick-footpad|onewheel-pint':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-high-kick-footpad']},
+  'onewheelcom-pint-high-kick-footpad|onewheel-pint-x':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-high-kick-footpad']},
+  'onewheelcom-wood-footpads-pint|onewheel-pint':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)',u:['https://onewheel.com/products/wood-footpads-pint']},
+  'onewheelcom-wood-footpads-pint|onewheel-pint-x':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)',u:['https://onewheel.com/products/wood-footpads-pint']},
+  'onewheelcom-pint-fst-system-base-kit|onewheel-pint':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint. Compatibility list: "Onewheel Pint X/S", "Onewheel Pint" (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-fst-system-base-kit']},
+  'onewheelcom-pint-fst-system-base-kit|onewheel-pint-x':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint X. Compatibility list: "Onewheel Pint X/S", "Onewheel Pint" (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-fst-system-base-kit']},
+  'onewheelcom-pint-fst-system-base-kit|onewheel-pint-s':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint S. Compatibility list: "Onewheel Pint X/S", "Onewheel Pint" (checked Dec 1, 2026)',u:['https://onewheel.com/products/pint-fst-system-base-kit']},
+  'onewheelcom-onewheel-pint-x-motor|onewheel-pint':{s:'confirmed_direct_fit',n:'Product title names the Onewheel Pint. Title: "Onewheel Pint (X) Motor" (replacement motor) (checked Dec 1, 2026)',u:['https://onewheel.com/products/onewheel-pint-x-motor']},
+  'onewheelcom-onewheel-pint-x-motor|onewheel-pint-x':{s:'confirmed_direct_fit',n:'Product title names the Onewheel Pint X. Title: "Onewheel Pint (X) Motor" (replacement motor) (checked Dec 1, 2026)',u:['https://onewheel.com/products/onewheel-pint-x-motor']},
+  'onewheelcom-gt-stand|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT. Compatibility list includes "Pint S/X" (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-stand']},
+  'onewheelcom-gt-stand|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series. Compatibility list includes "Pint S/X" (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-stand']},
+  'onewheelcom-gt-stand|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic. Compatibility list includes "Pint S/X" (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-stand']},
+  'onewheelcom-gt-stand|onewheel-pint-x':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint X. Compatibility list includes "Pint S/X" (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-stand']},
+  'onewheelcom-gt-stand|onewheel-pint-s':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel Pint S. Compatibility list includes "Pint S/X" (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-stand']},
+  'onewheelcom-gt-charger-plug|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-charger-plug']},
+  'onewheelcom-gt-charger-plug|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-charger-plug']},
+  'onewheelcom-gt-charger-plug|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-charger-plug']},
+  'onewheelcom-gt-home-charger|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-home-charger']},
+  'onewheelcom-gt-home-charger|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-home-charger']},
+  'onewheelcom-gt-hyper-charger|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-hyper-charger']},
+  'onewheelcom-gt-hyper-charger|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-hyper-charger']},
+  'onewheelcom-gt-car-charger|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-car-charger']},
+  'onewheelcom-gt-car-charger|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-car-charger']},
+  'onewheelcom-gt-s-series-home-charger|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-s-series-home-charger']},
+  'onewheelcom-gt-s-series-hypercharger|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series. onewheel.com/pages/compare Rally XL column: "85min with optional S-Series Hypercharger" (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-s-series-hypercharger']},
+  'onewheelcom-gt-s-series-hypercharger|onewheel-gt-s-rally-xl':{s:'confirmed_direct_fit',n:'onewheel.com compare page names it for the Onewheel GT S-Series Rally XL. onewheel.com/pages/compare Rally XL column: "85min with optional S-Series Hypercharger" (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-s-series-hypercharger', 'https://onewheel.com/pages/compare']},
+  'onewheelcom-xr-classic-bumpers|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)',u:['https://onewheel.com/products/xr-classic-bumpers']},
+  'onewheelcom-xr-classic-freeride-bumpers|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)',u:['https://onewheel.com/products/xr-classic-freeride-bumpers']},
+  'onewheelcom-xr-classic-rail-guards|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic. Straight rails only (seller: not compatible with recurve rails) (checked Dec 1, 2026)',u:['https://onewheel.com/products/xr-classic-rail-guards']},
+  'onewheelcom-xr-classic-performance-tire|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)',u:['https://onewheel.com/products/xr-classic-performance-tire']},
+  'onewheelcom-xr-classic-surestance-footpad|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)',u:['https://onewheel.com/products/xr-classic-surestance-footpad']},
+  'onewheelcom-xr-classic-surestance-footpad|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/xr-classic-surestance-footpad']},
+  'onewheelcom-xr-classic-surestance-footpad|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)',u:['https://onewheel.com/products/xr-classic-surestance-footpad']},
+  'onewheelcom-onewheel-xr-classic-motor|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'Product title names the Onewheel XR Classic. Title names the XR Classic (replacement motor) (checked Dec 1, 2026)',u:['https://onewheel.com/products/onewheel-xr-classic-motor']},
+  'onewheelcom-gt-fender|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-fender']},
+  'onewheelcom-gt-fender|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-fender']},
+  'onewheelcom-gt-carbon-fiber-fender|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-carbon-fiber-fender']},
+  'onewheelcom-gt-carbon-fiber-fender|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-carbon-fiber-fender']},
+  'onewheelcom-gt-crop-top-fender|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-crop-top-fender']},
+  'onewheelcom-gt-crop-top-fender|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-crop-top-fender']},
+  'onewheelcom-gt-bumpers|onewheel-gt':{s:'confirmed_direct_fit',n:'Future Motion sells it in the Onewheel GT accessory bundle on the Onewheel GT product page. Offered in both the GT and GT S-Series bundles (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-bumpers']},
+  'onewheelcom-gt-bumpers|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'Future Motion sells it in the Onewheel GT S-Series accessory bundle on the Onewheel GT S-Series product page. Offered in both the GT and GT S-Series bundles (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-bumpers']},
+  'onewheelcom-gt-freeride-bumpers|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT. Compatibility list: "Onewheel GT", "Onewheel GT S-Series (ALL)" (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-freeride-bumpers']},
+  'onewheelcom-gt-freeride-bumpers|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series. Compatibility list: "Onewheel GT", "Onewheel GT S-Series (ALL)" (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-freeride-bumpers']},
+  'onewheelcom-gt-freeride-bumpers|onewheel-gt-s-rally-xl':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series Rally XL. Compatibility list: "Onewheel GT", "Onewheel GT S-Series (ALL)" (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-freeride-bumpers']},
+  'onewheelcom-gt-rail-guards|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-rail-guards']},
+  'onewheelcom-gt-rail-guards|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-rail-guards']},
+  'onewheelcom-gt-performance-tire|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT. XR Classic: 6in option only (seller compatibility list) (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-performance-tire']},
+  'onewheelcom-gt-performance-tire|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series. XR Classic: 6in option only (seller compatibility list) (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-performance-tire']},
+  'onewheelcom-gt-performance-tire|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic. XR Classic: 6in option only (seller compatibility list) (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-performance-tire']},
+  'onewheelcom-gt-tire|onewheel-gt':{s:'confirmed_direct_fit',n:'Product title names the Onewheel GT. Title names the GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-tire']},
+  'onewheelcom-lowboy-footpads|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/lowboy-footpads']},
+  'onewheelcom-lowboy-footpads|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)',u:['https://onewheel.com/products/lowboy-footpads']},
+  'onewheelcom-lowboy-footpads|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)',u:['https://onewheel.com/products/lowboy-footpads']},
+  'onewheelcom-gt-lowboy-flared-footpads|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-lowboy-flared-footpads']},
+  'onewheelcom-gt-lowboy-flared-footpads|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-lowboy-flared-footpads']},
+  'onewheelcom-gt-lowboy-flared-footpads|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-lowboy-flared-footpads']},
+  'onewheelcom-lowboy-wood-flared-footpads|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/lowboy-wood-flared-footpads']},
+  'onewheelcom-lowboy-wood-flared-footpads|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)',u:['https://onewheel.com/products/lowboy-wood-flared-footpads']},
+  'onewheelcom-lowboy-wood-flared-footpads|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)',u:['https://onewheel.com/products/lowboy-wood-flared-footpads']},
+  'onewheelcom-gt-flat-kick-footpads|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-flat-kick-footpads']},
+  'onewheelcom-gt-flat-kick-footpads|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-flat-kick-footpads']},
+  'onewheelcom-gt-flat-kick-footpads|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-flat-kick-footpads']},
+  'onewheelcom-gt-rear-footpad|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-rear-footpad']},
+  'onewheelcom-gt-rear-footpad|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-rear-footpad']},
+  'onewheelcom-gt-rear-footpad|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-rear-footpad']},
+  'onewheelcom-fst-system-footpads|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/fst-system-footpads']},
+  'onewheelcom-fst-system-footpads|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)',u:['https://onewheel.com/products/fst-system-footpads']},
+  'onewheelcom-fst-system-footpads|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)',u:['https://onewheel.com/products/fst-system-footpads']},
+  'onewheelcom-fst-system-base-kit|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)',u:['https://onewheel.com/products/fst-system-base-kit']},
+  'onewheelcom-fst-system-base-kit|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)',u:['https://onewheel.com/products/fst-system-base-kit']},
+  'onewheelcom-fst-system-base-kit|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)',u:['https://onewheel.com/products/fst-system-base-kit']},
+  'onewheelcom-onewheel-gt-motor|onewheel-gt':{s:'confirmed_direct_fit',n:'Product title names the Onewheel GT. Title names the GT (replacement motor) (checked Dec 1, 2026)',u:['https://onewheel.com/products/onewheel-gt-motor']},
+  'onewheelcom-onewheel-gt-s-series-motor|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series. Price is the Stock option; 6in options cost more (checked Dec 1, 2026)',u:['https://onewheel.com/products/onewheel-gt-s-series-motor']},
+  'onewheelcom-onewheel-gt-s-series-motor|onewheel-gt':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT. Price is the Stock option; 6in options cost more (checked Dec 1, 2026)',u:['https://onewheel.com/products/onewheel-gt-s-series-motor']},
+  'onewheelcom-onewheel-gt-s-series-motor|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel XR Classic. Price is the Stock option; 6in options cost more (checked Dec 1, 2026)',u:['https://onewheel.com/products/onewheel-gt-s-series-motor']},
+  'onewheelcom-gt-s-series-rally-xl-rail-guards|onewheel-gt-s-rally-xl':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series Rally XL (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-s-series-rally-xl-rail-guards']},
+  'onewheelcom-gt-s-series-rally-xl-tire|onewheel-gt-s-rally-xl':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series Rally XL (checked Dec 1, 2026)',u:['https://onewheel.com/products/gt-s-series-rally-xl-tire']},
+  'onewheelcom-xl-hybrid-fender|onewheel-gt-s-rally-xl':{s:'confirmed_direct_fit',n:'onewheel.com Compatibility list names the Onewheel GT S-Series Rally XL (checked Dec 1, 2026)',u:['https://onewheel.com/products/xl-hybrid-fender']},
+  'anticbikes-front-fender|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/front-fender']},
+  'anticbikes-front-fender|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/front-fender']},
+  'anticbikes-front-fender|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/front-fender']},
+  'anticbikes-back-fender|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/back-fender']},
+  'anticbikes-back-fender|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/back-fender']},
+  'anticbikes-back-fender|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/back-fender']},
+  'anticbikes-tail-light-kit|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/tail-light-kit']},
+  'anticbikes-tail-light-kit|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/tail-light-kit']},
+  'anticbikes-tail-light-kit|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/tail-light-kit']},
+  'anticbikes-tail-light-y-splitter-copy|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic headlight replacement (checked Dec 1, 2026)',u:['https://anticbikes.com/products/tail-light-y-splitter-copy']},
+  'anticbikes-tail-light-y-splitter-copy|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic headlight replacement (checked Dec 1, 2026)',u:['https://anticbikes.com/products/tail-light-y-splitter-copy']},
+  'anticbikes-tail-light-y-splitter-copy|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic headlight replacement (checked Dec 1, 2026)',u:['https://anticbikes.com/products/tail-light-y-splitter-copy']},
+  'anticbikes-split-brake-kit|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/split-brake-kit']},
+  'anticbikes-split-brake-kit|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/split-brake-kit']},
+  'anticbikes-split-brake-kit|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/split-brake-kit']},
+  'anticbikes-break-pads|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/break-pads']},
+  'anticbikes-break-pads|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/break-pads']},
+  'anticbikes-break-pads|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/break-pads']},
+  'anticbikes-brake-disk|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/brake-disk']},
+  'anticbikes-brake-disk|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/brake-disk']},
+  'anticbikes-brake-disk|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/brake-disk']},
+  'anticbikes-kickstand|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/kickstand']},
+  'anticbikes-kickstand|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/kickstand']},
+  'anticbikes-kickstand|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/kickstand']},
+  'anticbikes-cup-holder|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/cup-holder']},
+  'anticbikes-cup-holder|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/cup-holder']},
+  'anticbikes-cup-holder|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/cup-holder']},
+  'anticbikes-antic-throttle|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-throttle']},
+  'anticbikes-antic-throttle|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-throttle']},
+  'anticbikes-antic-throttle|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-throttle']},
+  'anticbikes-handlebar-grip-left|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/handlebar-grip-left']},
+  'anticbikes-handlebar-grip-left|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/handlebar-grip-left']},
+  'anticbikes-handlebar-grip-left|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/handlebar-grip-left']},
+  'anticbikes-antic-bar-pad|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-bar-pad']},
+  'anticbikes-antic-bar-pad|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-bar-pad']},
+  'anticbikes-antic-bar-pad|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-bar-pad']},
+  'anticbikes-antic-handlebar|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-handlebar']},
+  'anticbikes-antic-handlebar|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-handlebar']},
+  'anticbikes-antic-handlebar|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-handlebar']},
+  'anticbikes-bar-clamp-top|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/bar-clamp-top']},
+  'anticbikes-bar-clamp-top|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/bar-clamp-top']},
+  'anticbikes-bar-clamp-top|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/bar-clamp-top']},
+  'anticbikes-bar-clamp-bottom|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/bar-clamp-bottom']},
+  'anticbikes-bar-clamp-bottom|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/bar-clamp-bottom']},
+  'anticbikes-bar-clamp-bottom|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/bar-clamp-bottom']},
+  'anticbikes-antic-footpegs|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-footpegs']},
+  'anticbikes-antic-footpegs|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-footpegs']},
+  'anticbikes-antic-footpegs|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-footpegs']},
+  'anticbikes-antic-spiked-footpegs|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-spiked-footpegs']},
+  'anticbikes-antic-spiked-footpegs|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-spiked-footpegs']},
+  'anticbikes-antic-spiked-footpegs|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-spiked-footpegs']},
+  'anticbikes-rear-pegs|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/rear-pegs']},
+  'anticbikes-rear-pegs|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/rear-pegs']},
+  'anticbikes-rear-pegs|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/rear-pegs']},
+  'anticbikes-slider-pegs|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/slider-pegs']},
+  'anticbikes-slider-pegs|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/slider-pegs']},
+  'anticbikes-slider-pegs|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/slider-pegs']},
+  'anticbikes-antic-seat|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Price is the Stock seat; the Antic x Thrill Seekers seat is $135 (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-seat']},
+  'anticbikes-antic-seat|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Price is the Stock seat; the Antic x Thrill Seekers seat is $135 (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-seat']},
+  'anticbikes-antic-seat|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Price is the Stock seat; the Antic x Thrill Seekers seat is $135 (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-seat']},
+  'anticbikes-gt-tire|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic Tire (Slick or Treaded) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/gt-tire']},
+  'anticbikes-gt-tire|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic Tire (Slick or Treaded) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/gt-tire']},
+  'anticbikes-gt-tire|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic Tire (Slick or Treaded) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/gt-tire']},
+  'anticbikes-gt-performance-tire|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Performance Treaded or Slick (checked Dec 1, 2026)',u:['https://anticbikes.com/products/gt-performance-tire']},
+  'anticbikes-gt-performance-tire|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Performance Treaded or Slick (checked Dec 1, 2026)',u:['https://anticbikes.com/products/gt-performance-tire']},
+  'anticbikes-gt-performance-tire|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Performance Treaded or Slick (checked Dec 1, 2026)',u:['https://anticbikes.com/products/gt-performance-tire']},
+  'anticbikes-front-wheel-assembly|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Price is the No Tire option (checked Dec 1, 2026)',u:['https://anticbikes.com/products/front-wheel-assembly']},
+  'anticbikes-front-wheel-assembly|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Price is the No Tire option (checked Dec 1, 2026)',u:['https://anticbikes.com/products/front-wheel-assembly']},
+  'anticbikes-front-wheel-assembly|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Price is the No Tire option (checked Dec 1, 2026)',u:['https://anticbikes.com/products/front-wheel-assembly']},
+  'anticbikes-home-charger|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic FAQ lists home-charger charge times for both Base and Long Range (checked Dec 1, 2026)',u:['https://anticbikes.com/products/home-charger']},
+  'anticbikes-home-charger|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic FAQ lists home-charger charge times for both Base and Long Range (checked Dec 1, 2026)',u:['https://anticbikes.com/products/home-charger']},
+  'anticbikes-home-charger|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic FAQ lists home-charger charge times for both Base and Long Range (checked Dec 1, 2026)',u:['https://anticbikes.com/products/home-charger']},
+  'anticbikes-hyper-charger|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic FAQ lists Hypercharger charge times for both Base and Long Range (checked Dec 1, 2026)',u:['https://anticbikes.com/products/hyper-charger']},
+  'anticbikes-hyper-charger|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic FAQ lists Hypercharger charge times for both Base and Long Range (checked Dec 1, 2026)',u:['https://anticbikes.com/products/hyper-charger']},
+  'anticbikes-hyper-charger|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic FAQ lists Hypercharger charge times for both Base and Long Range (checked Dec 1, 2026)',u:['https://anticbikes.com/products/hyper-charger']},
+  'anticbikes-gt-charger-plug|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/gt-charger-plug']},
+  'anticbikes-gt-charger-plug|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/gt-charger-plug']},
+  'anticbikes-gt-charger-plug|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/gt-charger-plug']},
+  'anticbikes-onewheel-gt-motor|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic Motor (stock replacement) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/onewheel-gt-motor']},
+  'anticbikes-onewheel-gt-motor|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic Motor (stock replacement) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/onewheel-gt-motor']},
+  'anticbikes-onewheel-gt-motor|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic Motor (stock replacement) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/onewheel-gt-motor']},
+  'anticbikes-onewheel-gt-s-series-motor|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Seller: upgrades a standard Antic for more low-end torque; top speed drops below 35 mph. Price is the Stock option (checked Dec 1, 2026)',u:['https://anticbikes.com/products/onewheel-gt-s-series-motor']},
+  'anticbikes-antic-wheel-bearings|antic-base':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-wheel-bearings']},
+  'anticbikes-antic-wheel-bearings|antic-long-range':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-wheel-bearings']},
+  'anticbikes-antic-wheel-bearings|antic-long-range-plus':{s:'confirmed_direct_fit',n:'Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)',u:['https://anticbikes.com/products/antic-wheel-bearings']},
+  'thefloatlife-pint-flightfender-for-onewheel-standard-x-s|onewheel-pint':{s:'confirmed_direct_fit',n:'The Float Life listing names the Onewheel Pint. The Float Life description: "compatible with the Onewheel Pint and Pint X". Pint X Flared front footpad needs light sanding (seller note). Lowest option (No Shield / Black Oxide) list $89.95 (checked Dec 1, 2026)',u:['https://thefloatlife.com/products/pint-flightfender-for-onewheel-standard-x-s']},
+  'thefloatlife-pint-flightfender-for-onewheel-standard-x-s|onewheel-pint-x':{s:'confirmed_direct_fit',n:'The Float Life listing names the Onewheel Pint X. The Float Life description: "compatible with the Onewheel Pint and Pint X". Pint X Flared front footpad needs light sanding (seller note). Lowest option (No Shield / Black Oxide) list $89.95 (checked Dec 1, 2026)',u:['https://thefloatlife.com/products/pint-flightfender-for-onewheel-standard-x-s']},
+  'thefloatlife-gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve|onewheel-gt':{s:'confirmed_direct_fit',n:'The Float Life listing names the Onewheel GT. Title names GT, GTS and XRC. Trim is not compatible with bent/curved GT rails (seller note). Lowest option (Black / None / None) list $139.95 (checked Dec 1, 2026)',u:['https://thefloatlife.com/products/gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve']},
+  'thefloatlife-gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve|onewheel-gt-s-series':{s:'confirmed_direct_fit',n:'The Float Life listing names the Onewheel GT S-Series. Title names GT, GTS and XRC. Trim is not compatible with bent/curved GT rails (seller note). Lowest option (Black / None / None) list $139.95 (checked Dec 1, 2026)',u:['https://thefloatlife.com/products/gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve']},
+  'thefloatlife-gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve|onewheel-xr-classic':{s:'confirmed_direct_fit',n:'The Float Life listing names the Onewheel XR Classic. Title names GT, GTS and XRC. Trim is not compatible with bent/curved GT rails (seller note). Lowest option (Black / None / None) list $139.95 (checked Dec 1, 2026)',u:['https://thefloatlife.com/products/gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve']},
 });
