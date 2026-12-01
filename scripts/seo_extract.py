@@ -10,7 +10,7 @@ JS=r"""()=>{
    CATEGORIES.forEach(c=>c.options.forEach(o=>{ if(!o.pid||o.hidden) return; const f=checkFit(b.id,o); if(f.status!=='confirmed'&&f.status!=='requires_mod') return;
      const bp=best(o); parts.push({cat:c.id,pid:o.pid,name:o.name,status:f.status,note:(f.reasons||[''])[0],img:o.img||'',stock:o.stock||'',
        price:bp?Object.assign({v:bp.v,p:bp.p,url:bp.url,aff:!!bp.aff,chk:bp.chk||''},bp.was!=null?{was:bp.was,wasChk:bp.wasChk||''}:{}):null}); }));
-   out.bikes.push({id:b.id,name:b.name,price:b.price,src:b.src,msrp:b.msrp||null,srcUrl:b.srcUrl||'',srcChk:b.srcChk||'',weight:b.weight,kw:b.kw,size:b.size,sparse:!!b.sparse,parts});
+   out.bikes.push({id:b.id,name:b.name,price:b.price,src:b.src,msrp:b.msrp||null,srcUrl:b.srcUrl||'',srcChk:b.srcChk||'',weight:b.weight,kw:b.kw,size:b.size,top:b.top||'',range:b.range||'',feat:b.feat||'',sparse:!!b.sparse,parts});
  });
  GUIDES.forEach(g=>{const r=resolveGuide(g); if(r.issues.length) return;
    out.guides.push({bike:g.bike,tier:g.tier,name:g.name,blurb:g.blurb,pros:g.pros,cons:g.cons,power:g.power||null,
