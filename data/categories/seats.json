@@ -1825,6 +1825,31 @@
         }
       ],
       "image": "img/parts/lithiumpowersports-surron-storm-bee-oem-seat-standard.webp"
+    },
+    {
+      "id": "anticbikes-antic-seat",
+      "name": "Antic Seat",
+      "brand": "Antic",
+      "category": "seats",
+      "price_usd": 65.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/antic-seat",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/antic-seat"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-antic-seat.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 65.0,
+          "buy_url": "https://anticbikes.com/products/antic-seat"
+        }
+      ]
     }
   ],
   "compatibility": [
@@ -2626,6 +2651,36 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-seat-standard"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-seat",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-seat"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Price is the Stock seat; the Antic x Thrill Seekers seat is $135 (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-seat",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-seat"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Price is the Stock seat; the Antic x Thrill Seekers seat is $135 (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-seat",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-seat"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Price is the Stock seat; the Antic x Thrill Seekers seat is $135 (checked Dec 1, 2026)"
     }
   ]
 }

@@ -2022,6 +2022,306 @@
         }
       ],
       "image": "img/parts/lithiumpowersports-surron-storm-bee-oem-splash-protector.webp"
+    },
+    {
+      "id": "onewheelcom-bumpers-pint",
+      "name": "Bumpers Pint",
+      "brand": "Onewheel",
+      "category": "guards",
+      "price_usd": 45.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/bumpers-pint",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/bumpers-pint"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-bumpers-pint.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 45.0,
+          "buy_url": "https://onewheel.com/products/bumpers-pint"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-pint-rail-guards",
+      "name": "Rail Guards Pint",
+      "brand": "Onewheel",
+      "category": "guards",
+      "price_usd": 25.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/pint-rail-guards",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/pint-rail-guards"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-pint-rail-guards.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 25.0,
+          "buy_url": "https://onewheel.com/products/pint-rail-guards"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-pint-x-bumper",
+      "name": "Pint X Bumper",
+      "brand": "Onewheel",
+      "category": "guards",
+      "price_usd": 45.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/pint-x-bumper",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/pint-x-bumper"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-pint-x-bumper.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 45.0,
+          "buy_url": "https://onewheel.com/products/pint-x-bumper"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-pint-x-rail-guards",
+      "name": "Pint X Rail Guards",
+      "brand": "Onewheel",
+      "category": "guards",
+      "price_usd": 25.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/pint-x-rail-guards",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/pint-x-rail-guards"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-pint-x-rail-guards.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 25.0,
+          "buy_url": "https://onewheel.com/products/pint-x-rail-guards"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-pint-x-freeride-bumpers",
+      "name": "Pint X Freeride Bumpers",
+      "brand": "Onewheel",
+      "category": "guards",
+      "price_usd": 125.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/pint-x-freeride-bumpers",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/pint-x-freeride-bumpers"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-pint-x-freeride-bumpers.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 125.0,
+          "buy_url": "https://onewheel.com/products/pint-x-freeride-bumpers"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-xr-classic-bumpers",
+      "name": "XR Classic Bumpers",
+      "brand": "Onewheel",
+      "category": "guards",
+      "price_usd": 55.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/xr-classic-bumpers",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/xr-classic-bumpers"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-xr-classic-bumpers.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 55.0,
+          "buy_url": "https://onewheel.com/products/xr-classic-bumpers"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-xr-classic-freeride-bumpers",
+      "name": "XR Classic Freeride Bumpers",
+      "brand": "Onewheel",
+      "category": "guards",
+      "price_usd": 125.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/xr-classic-freeride-bumpers",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/xr-classic-freeride-bumpers"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-xr-classic-freeride-bumpers.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 125.0,
+          "buy_url": "https://onewheel.com/products/xr-classic-freeride-bumpers"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-xr-classic-rail-guards",
+      "name": "XR Classic Rail Guards",
+      "brand": "Onewheel",
+      "category": "guards",
+      "price_usd": 45.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/xr-classic-rail-guards",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/xr-classic-rail-guards"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-xr-classic-rail-guards.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 45.0,
+          "buy_url": "https://onewheel.com/products/xr-classic-rail-guards"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-gt-bumpers",
+      "name": "GT Bumpers",
+      "brand": "Onewheel",
+      "category": "guards",
+      "price_usd": 55.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/gt-bumpers",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/gt-bumpers"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-gt-bumpers.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 55.0,
+          "buy_url": "https://onewheel.com/products/gt-bumpers"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-gt-freeride-bumpers",
+      "name": "GT Freeride Bumpers",
+      "brand": "Onewheel",
+      "category": "guards",
+      "price_usd": 125.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/gt-freeride-bumpers",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/gt-freeride-bumpers"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-gt-freeride-bumpers.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 125.0,
+          "buy_url": "https://onewheel.com/products/gt-freeride-bumpers"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-gt-rail-guards",
+      "name": "GT Rail Guards",
+      "brand": "Onewheel",
+      "category": "guards",
+      "price_usd": 35.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/gt-rail-guards",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/gt-rail-guards"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-gt-rail-guards.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 35.0,
+          "buy_url": "https://onewheel.com/products/gt-rail-guards"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-gt-s-series-rally-xl-rail-guards",
+      "name": "GT S-Series Rally XL Rail Guards",
+      "brand": "Onewheel",
+      "category": "guards",
+      "price_usd": 50.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/gt-s-series-rally-xl-rail-guards",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/gt-s-series-rally-xl-rail-guards"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-gt-s-series-rally-xl-rail-guards.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 50.0,
+          "buy_url": "https://onewheel.com/products/gt-s-series-rally-xl-rail-guards"
+        }
+      ]
     }
   ],
   "compatibility": [
@@ -3192,6 +3492,166 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-splash-protector"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-bumpers-pint",
+      "bike_id": "onewheel-pint",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/bumpers-pint"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-rail-guards",
+      "bike_id": "onewheel-pint",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-rail-guards"
+      ],
+      "notes": "Future Motion sells it in the Onewheel Pint accessory bundle on the Onewheel Pint product page. Title names the Pint; offered in the Pint bundle (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-x-bumper",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-x-bumper"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-x-rail-guards",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-x-rail-guards"
+      ],
+      "notes": "Product title names the Onewheel Pint X. Title names the Pint X; offered in the Pint X bundle (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-x-freeride-bumpers",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-x-freeride-bumpers"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-xr-classic-bumpers",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/xr-classic-bumpers"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-xr-classic-freeride-bumpers",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/xr-classic-freeride-bumpers"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-xr-classic-rail-guards",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/xr-classic-rail-guards"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel XR Classic. Straight rails only (seller: not compatible with recurve rails) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-bumpers",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-bumpers"
+      ],
+      "notes": "Future Motion sells it in the Onewheel GT accessory bundle on the Onewheel GT product page. Offered in both the GT and GT S-Series bundles (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-bumpers",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-bumpers"
+      ],
+      "notes": "Future Motion sells it in the Onewheel GT S-Series accessory bundle on the Onewheel GT S-Series product page. Offered in both the GT and GT S-Series bundles (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-freeride-bumpers",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-freeride-bumpers"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT. Compatibility list: \"Onewheel GT\", \"Onewheel GT S-Series (ALL)\" (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-freeride-bumpers",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-freeride-bumpers"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series. Compatibility list: \"Onewheel GT\", \"Onewheel GT S-Series (ALL)\" (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-freeride-bumpers",
+      "bike_id": "onewheel-gt-s-rally-xl",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-freeride-bumpers"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series Rally XL. Compatibility list: \"Onewheel GT\", \"Onewheel GT S-Series (ALL)\" (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-rail-guards",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-rail-guards"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-rail-guards",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-rail-guards"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-s-series-rally-xl-rail-guards",
+      "bike_id": "onewheel-gt-s-rally-xl",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-s-series-rally-xl-rail-guards"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series Rally XL (checked Dec 1, 2026)"
     }
   ]
 }

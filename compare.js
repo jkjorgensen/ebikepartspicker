@@ -18,6 +18,8 @@ function sizeLabel(b){
   if(b.size==='light') return 'Lightweight';
   if(b.size==='mid') return 'Mid-size';
   if(b.size==='full') return 'Full-size';
+  if(b.size==='onewheel') return 'Onewheel';
+  if(b.size==='antic') return 'Antic';
   return 'Unlisted';
 }
 function estRange(bike){

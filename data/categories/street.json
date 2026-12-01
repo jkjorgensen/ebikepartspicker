@@ -1176,6 +1176,56 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-headlight-rubber-absorber"
         }
       ]
+    },
+    {
+      "id": "anticbikes-tail-light-kit",
+      "name": "Antic Tail Light Kit",
+      "brand": "Antic",
+      "category": "street",
+      "price_usd": 65.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/tail-light-kit",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/tail-light-kit"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-tail-light-kit.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 65.0,
+          "buy_url": "https://anticbikes.com/products/tail-light-kit"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-tail-light-y-splitter-copy",
+      "name": "Antic Headlight",
+      "brand": "Antic",
+      "category": "street",
+      "price_usd": 35.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/tail-light-y-splitter-copy",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/tail-light-y-splitter-copy"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-tail-light-y-splitter-copy.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 35.0,
+          "buy_url": "https://anticbikes.com/products/tail-light-y-splitter-copy"
+        }
+      ]
     }
   ],
   "compatibility": [
@@ -1770,6 +1820,66 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-headlight-rubber-absorber"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "anticbikes-tail-light-kit",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/tail-light-kit"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-tail-light-kit",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/tail-light-kit"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-tail-light-kit",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/tail-light-kit"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-tail-light-y-splitter-copy",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/tail-light-y-splitter-copy"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic headlight replacement (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-tail-light-y-splitter-copy",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/tail-light-y-splitter-copy"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic headlight replacement (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-tail-light-y-splitter-copy",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/tail-light-y-splitter-copy"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic headlight replacement (checked Dec 1, 2026)"
     }
   ]
 }

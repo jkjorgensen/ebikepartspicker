@@ -46,6 +46,16 @@ var BUY_URLS = {
   "segway-x160": null,
   "segway-x260": null,
   "talaria-xxx": null,
+  "onewheel-pint": {"url":"https://onewheel.com/products/pint","source":"Onewheel (Future Motion)"},
+  "onewheel-pint-x": {"url":"https://onewheel.com/products/onewheel-pint-x","source":"Onewheel (Future Motion)"},
+  "onewheel-pint-s": {"url":"https://onewheel.com/products/onewheel-pint-s","source":"Onewheel (Future Motion)"},
+  "onewheel-xr-classic": {"url":"https://onewheel.com/products/onewheel-xr-classic","source":"Onewheel (Future Motion)"},
+  "onewheel-gt": {"url":"https://onewheel.com/products/onewheel-gt","source":"Onewheel (Future Motion)"},
+  "onewheel-gt-s-series": {"url":"https://onewheel.com/products/onewheel-gt-s-series","source":"Onewheel (Future Motion)"},
+  "onewheel-gt-s-rally-xl": {"url":"https://onewheel.com/products/onewheel-gt-s-series","source":"Onewheel (Future Motion)"},
+  "antic-base": {"url":"https://anticbikes.com/products/antic-bike","source":"Antic Bikes"},
+  "antic-long-range": {"url":"https://anticbikes.com/products/antic-bike","source":"Antic Bikes"},
+  "antic-long-range-plus": {"url":"https://anticbikes.com/products/antic-bike","source":"Antic Bikes"},
 };
 
 /* Shared "Buy this bike" button block: primary (Voro affiliate where available) + "Also at" alternate. */
