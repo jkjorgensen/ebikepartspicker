@@ -125,6 +125,10 @@ for bid in UP:
   s=s.replace('<p class="seo-fine">','<h2>Compare</h2><ul>'+''.join(f'<li><a href="/compare/{a}-vs-{c}/">{e(BK[a]["name"])} vs {e(BK[c]["name"])}</a></li>' for a,c in cs)+'</ul><p class="seo-fine">',1)
   open(f,'w').write(s)
 sm=open(R+'/sitemap.xml').read()
-add=''.join(f'<url><loc>{BASE}{p}</loc></url>\n' for p in pages if BASE+p not in sm)
+# Only append URLs the sitemap does not already list (build_seo.py lists compare/upgrades pages already on disk), so a
+# re-run never duplicates. Run build_seo.py FIRST: it rewrites sitemap.xml from scratch.
+import re as _re
+_lm=_re.search(r'<lastmod>([^<]+)</lastmod>',sm); _lm=f'<lastmod>{_lm.group(1)}</lastmod>' if _lm else ''
+add=''.join(f'  <url><loc>{BASE}{p}</loc>{_lm}</url>\n' for p in pages if f'<loc>{BASE}{p}</loc>' not in sm)
 open(R+'/sitemap.xml','w').write(sm.replace('</urlset>',add+'</urlset>'))
 print(len(pages),'pages')

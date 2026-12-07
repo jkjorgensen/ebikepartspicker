@@ -1,5 +1,5 @@
 """Generate static crawlable pages from the app data. Run: python scripts/seo_extract.py /tmp/seo.json && python scripts/build_seo.py /tmp/seo.json"""
-import json,sys,os,html,shutil,urllib.parse,re
+import json,sys,os,html,shutil,urllib.parse,re,glob as _glob
 D=json.load(open(sys.argv[1])); ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE='https://ebikepartspicker.net'; V='4.17.39'; IMGV='4.5.0'; TODAY='2026-12-12'; STOCK_CHECKED='Dec 12, 2026'
 # PWA service-worker registration snippet (plain string, NOT an f-string:
@@ -9,6 +9,10 @@ SWREG="<script>if('serviceWorker' in navigator){window.addEventListener('load',f
 # service worker so it can come back later. preventDefault stops the browser
 # native mini-infobar; do not call prompt(). Plain string, not an f-string.
 NOPROMPT="<script>window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();});</script>"
+def uq(path):
+  """Percent-encode non-ASCII (and unsafe) characters in a URL path, so the sitemap <loc>, canonical and og:url are
+  byte-identical, valid URLs (a few part slugs contain the Greek letter phi)."""
+  return urllib.parse.quote(path,safe="/:#?&=%-._~!$'()*+,;@")
 e=lambda s: html.escape(str(s if s is not None else ''),quote=True)
 money=lambda p: '${:,.0f}'.format(p) if p is not None else ''
 
@@ -63,6 +67,27 @@ def _last_stock_check():
   d=datetime.strptime(ds[-1],'%Y-%m-%d'); return d
 _lsc=_last_stock_check()
 if _lsc: STOCK_CHECKED=_lsc.strftime('%b ')+str(_lsc.day)+_lsc.strftime(', %Y')
+# Near-duplicate part pages. Google reports "Duplicate, Google chose different canonical" when two pages of the
+# same site render the same content but each declares itself canonical (the catalog has several listings of one
+# product, e.g. Lithium Powersports Storm Bee fasteners listed 2-9 times as pid, pid-1, pid-2 ...). Group by what a
+# visitor/crawler actually sees (category, name, brand, prices, stock, fit table, spec, image); the first pid in
+# sort order (shortest, then alphabetical) is the primary. Other pages declare the primary as canonical, stay out
+# of the sitemap, and every internal link points at the primary.
+def _dupsig(c,o):
+  return json.dumps([c['id'],o['name'].strip().lower(),o.get('badge'),o.get('img'),o.get('stock'),
+    sorted((x.get('v'),x.get('p'),x.get('chk')) for x in o['prices']),
+    sorted(o['fit'].items()),sorted((o.get('why') or {}).items()),sorted((o.get('spec') or {}).items())],default=str)
+_grp={}
+for _c in SNAP['cats']:
+  for _o in _c['opts']: _grp.setdefault(_dupsig(_c,_o),[]).append((_c['id'],_o['pid']))
+CANONPID={}   # duplicate pid -> primary pid
+DUPPATH={}    # duplicate path -> primary path
+for _g in _grp.values():
+  if len(_g)<2: continue
+  _g=sorted(_g,key=lambda t:(len(t[1]),t[1]))
+  for _cid,_pid in _g[1:]:
+    CANONPID[_pid]=_g[0][1]; DUPPATH[f'/parts/{_cid}/{_pid}/']=f'/parts/{_g[0][0]}/{_g[0][1]}/'
+def ppath(cat,pid): return f'/parts/{cat}/{CANONPID.get(pid,pid)}/'
 def fitattrs(pid):
   f=FIT.get(pid,{}); g=lambda st:' '.join(k for k,v in f.items() if v==st)
   return f' data-pid="{e(pid)}" data-fit="{g("confirmed")}" data-mod="{g("requires_mod")}" data-no="{g("no_fit")}"'
@@ -101,10 +126,10 @@ def builder(bid,sel=None):
   h={'b':bid}; 
   if sel: h['s']=sel
   return '/#'+urllib.parse.quote(json.dumps(h,separators=(',',':')),safe='{}":,')
-def page(path,title,desc,body,crumbs,img=None,ld_extra=None,preload='',robots=None):
+def page(path,title,desc,body,crumbs,img=None,ld_extra=None,preload='',robots=None,canonical=None):
   title=fit_title(title); desc=fit_desc(desc)
-  url=BASE+path; img=img or BASE+'/img/bikes/og-ventus-plus.jpg'
-  bl={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":BASE+u} for i,(n,u) in enumerate(crumbs)]}
+  url=BASE+uq(canonical or path); img=img or BASE+'/img/bikes/og-ventus-plus.jpg'
+  bl={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"item":BASE+uq(u)} for i,(n,u) in enumerate(crumbs)]}
   lds=[bl]+(ld_extra or [])
   cr=' <span>/</span> '.join(f'<a href="{e(u)}">{e(n)}</a>' for n,u in crumbs[:-1])+f' <span>/</span> {e(crumbs[-1][0])}'
   nav=''.join(f'<a href="/{s}">{t}</a>' for s,t in [x for x in [('about','About'),('fitment-methodology','Fitment methodology'),('affiliate-disclosure','Affiliate disclosure'),('privacy','Privacy'),('terms','Terms'),('contact','Contact')] if os.path.exists(os.path.join(ROOT,x[0]+'.html'))])
@@ -138,7 +163,7 @@ def page(path,title,desc,body,crumbs,img=None,ld_extra=None,preload='',robots=No
 </body></html>
 """
   d=os.path.join(ROOT,path.strip('/')); os.makedirs(d,exist_ok=True); open(os.path.join(d,'index.html'),'w').write(out)
-  return url
+  return BASE+uq(path)
 # Owner ride reports (data/bikes.json "owner_reports"): shown verbatim as owner data points, never as specs.
 _BJ=json.load(open(os.path.join(ROOT,'data','bikes.json')))
 OWNER_REPORTS={b['id']:b.get('owner_reports') or [] for b in (_BJ['bikes'] if isinstance(_BJ,dict) else _BJ)}
@@ -149,6 +174,7 @@ def owner_reports_html(bid):
   return f'<section class="seo-owner"><h2>Owner range reports</h2><ul>{li}</ul><p class="sp-chk">Owner-reported, not a manufacturer spec or a lab test.</p></section>\n'
 urls=[]
 NOINDEX=set()
+DUPS=set()  # near-duplicate part pages: canonical -> primary, kept out of the sitemap
 THIN=10  # fewer confirmed+mod parts than this: noindex, omit from /bikes/ and the sitemap
 def bike_price(b):
   if b['price'] is None: return 'Price not yet verified'
@@ -158,7 +184,7 @@ def partrow(p,bid):
   pr=p['price']; img=img96(p["img"], f'{p["name"]} for the {BK[bid]["name"]}') if p['img'] else '<span class="sp-noimg"></span>'
   st='<span class="sp-mod">Requires modification</span>' if p['status']!='confirmed' else ('<span class="sp-uni">Universal fit</span>' if 'universal' in p.get('note','').lower() else '')
   price=f'<span class="sp-price">{money(pr["p"])}</span><span class="sp-chk">{e(pr.get("v") or "")}{(", checked "+e(pr["chk"])) if pr.get("chk") else ""}</span>' if pr and pr.get('p') is not None else '<span class="sp-chk">Price not listed</span>'
-  return f'<li class="sp-row">{img}<div class="sp-info"><strong><a class="sp-pl" href="/parts/{e(p["cat"])}/{e(p["pid"])}/">{e(p["name"])}</a></strong>{st}<div>{price}</div></div><div class="sp-act">{buy(pr)}<a class="sp-open" href="{e(builder(bid,{p["cat"]:p["pid"]}))}">Add to build</a></div></li>'
+  return f'<li class="sp-row">{img}<div class="sp-info"><strong><a class="sp-pl" href="{e(ppath(p["cat"],p["pid"]))}">{e(p["name"])}</a></strong>{st}<div>{price}</div></div><div class="sp-act">{buy(pr)}<a class="sp-open" href="{e(builder(bid,{p["cat"]:p["pid"]}))}">Add to build</a></div></li>'
 guides_by_bike={}
 for g in D['guides']: guides_by_bike.setdefault(g['bike'],[]).append(g)
 power_bikes={pw['bike'] for pw in D['power']}
@@ -247,7 +273,7 @@ for cid in [c['id'] for c in D['cats']]:
   others=sorted([o for o in (snapc['opts'] if snapc else []) if o['pid'] not in seen],key=lambda o:o['name'].lower())
   if len(seen)<3 and not others: continue
   items=sorted(seen.values(),key=lambda x:x[0]['name'])
-  li=''.join(f'<li class="sp-row" id="{e(p["pid"])}"{fitattrs(p["pid"])}>'+(img96(p["img"], p["name"]) if p['img'] else '<span class="sp-noimg"></span>')+f'<div class="sp-info"><strong><a class="sp-pl" href="/parts/{cid}/{e(p["pid"])}/">{e(p["name"])}</a></strong><div class="sp-chk">Confirmed for: '+', '.join(f'<a href="/bikes/{bb["id"]}/">{e(bb["name"])}</a>' if bb in seo_bikes else e(bb['name']) for bb in bs[:8])+(' and more' if len(bs)>8 else '')+'</div>'+(f'<div><span class="sp-price">{money(p["price"]["p"])}</span><span class="sp-chk">{e(p["price"].get("v") or "")}{", checked "+e(p["price"]["chk"]) if p["price"].get("chk") else ""}</span></div>' if p['price'] and p['price'].get('p') is not None else '')+f'</div><div class="sp-act">{buy(p["price"])}</div></li>' for p,bs in items)
+  li=''.join(f'<li class="sp-row" id="{e(p["pid"])}"{fitattrs(p["pid"])}>'+(img96(p["img"], p["name"]) if p['img'] else '<span class="sp-noimg"></span>')+f'<div class="sp-info"><strong><a class="sp-pl" href="{e(ppath(cid,p["pid"]))}">{e(p["name"])}</a></strong><div class="sp-chk">Confirmed for: '+', '.join(f'<a href="/bikes/{bb["id"]}/">{e(bb["name"])}</a>' if bb in seo_bikes else e(bb['name']) for bb in bs[:8])+(' and more' if len(bs)>8 else '')+'</div>'+(f'<div><span class="sp-price">{money(p["price"]["p"])}</span><span class="sp-chk">{e(p["price"].get("v") or "")}{", checked "+e(p["price"]["chk"]) if p["price"].get("chk") else ""}</span></div>' if p['price'] and p['price'].get('p') is not None else '')+f'</div><div class="sp-act">{buy(p["price"])}</div></li>' for p,bs in items)
   urls.append(page(f'/parts/{cid}/',f"E-Moto {c['name']} Upgrades: Which Bikes They Fit | eBikePartsPicker",
     f"{len(items)+len(others)} aftermarket {c['name'].lower()} options for Sur-Ron, Talaria, E Ride Pro and more, with the bikes each seller confirms, and retailer prices, stock last checked {STOCK_CHECKED}.",
     f'<h1>{e(c["name"])} upgrades</h1><p class="seo-lede">{e(c["blurb"])}</p>'+(f'<ul class="sp-list" data-ux-fitlist>{li}</ul>' if li else '')+(f'<h2 id="more">More {e(c["name"].lower())} listings</h2><p class="sp-chk">Fit not confirmed for a specific bike yet. Open a part to see store prices and the fit status for each bike.</p><ul class="seo-links seo-az">'+''.join(f'<li><a href="/parts/{cid}/{e(o["pid"])}/">{e(o["name"])}</a></li>' for o in others)+'</ul>' if others else ''),[('Home','/'),('Parts','/parts/'),(c['name'],f'/parts/{cid}/')]))
@@ -289,17 +315,17 @@ def product_ld(o,path,desc):
   if not prs: return None
   lo=min(x['p'] for x in prs); hi=max(x['p'] for x in prs)
   num=lambda v: int(v) if float(v).is_integer() else round(float(v),2)
-  agg={"@type":"AggregateOffer","priceCurrency":"USD","lowPrice":num(lo),"highPrice":num(hi),"offerCount":len(prs),"url":BASE+path}
+  agg={"@type":"AggregateOffer","priceCurrency":"USD","lowPrice":num(lo),"highPrice":num(hi),"offerCount":len(prs),"url":BASE+uq(path)}
   av=SCHEMA_AVAIL.get(effective_stock(o))
   if av: agg["availability"]=av
-  pr={"@context":"https://schema.org","@type":"Product","name":o['name'],"description":fit_desc(desc),"sku":o['pid'],"url":BASE+path,"offers":agg}
+  pr={"@context":"https://schema.org","@type":"Product","name":o['name'],"description":fit_desc(desc),"sku":o['pid'],"url":BASE+uq(path),"offers":agg}
   if o.get('img'): pr["image"]=BASE+'/'+o['img']
   # no brand: the catalog badge field mixes brands, model names and category words, so it is not a reliable brand
   return [pr]
 PARTURL={}
 for c in SNAP['cats']:
   for o in c['opts']:
-    path=f'/parts/{c["id"]}/{o["pid"]}/'; PARTURL[o['pid']]=path
+    path=f'/parts/{c["id"]}/{o["pid"]}/'; PARTURL[o['pid']]=ppath(c['id'],o['pid'])
     fit=o['fit']; why=o.get('why',{})
     sp=o.get('spec',{})
     known=[o['pid'] and (lab,fmt(sp[k])) for k,lab,fmt in SPECL if sp.get(k) is not None]
@@ -324,7 +350,8 @@ for c in SNAP['cats']:
       f'<h2>Store prices</h2>{pt}<h2>Which bikes it fits</h2>{ftab}</article>')
     nfit=len(firstfit)
     desc=f"{o['name']}: {('confirmed to fit '+str(nfit)+' bike'+('s' if nfit!=1 else '')) if nfit else 'fitment not verified'}"+(f", from {money(lo['p'])} at {lo['v']} (checked {lo.get('chk') or SNAP.get('checked','')})" if lo else '')+'. Specs and store prices from seller listings.'
-    urls.append(page(path,f"{o['name']} \u2014 Fitment, Specs & Prices | eBikePartsPicker",desc,body,[('Home','/'),('Parts','/parts/')]+([(c['name'],f'/parts/{c["id"]}/')] if BASE+f'/parts/{c["id"]}/' in urls else [])+[(o['name'],path)],(BASE+'/'+o['img']) if o['img'] else None,ld_extra=product_ld(o,path,desc)))
+    urls.append(page(path,f"{o['name']} \u2014 Fitment, Specs & Prices | eBikePartsPicker",desc,body,[('Home','/'),('Parts','/parts/')]+([(c['name'],f'/parts/{c["id"]}/')] if BASE+f'/parts/{c["id"]}/' in urls else [])+[(o['name'],path)],(BASE+'/'+o['img']) if o['img'] else None,ld_extra=product_ld(o,DUPPATH.get(path,path),desc),canonical=DUPPATH.get(path)))
+    if path in DUPPATH: DUPS.add(BASE+uq(path))
 # search index for ux.js instant search (local JSON, real catalog data only)
 catpage={u.replace(BASE,'').strip('/').split('/')[-1] for u in cats_done}
 oncat={}
@@ -351,10 +378,28 @@ for c in SNAP['cats']:
     SI['p'].append([o['pid'],o['name'],c['id'],u,o['img'],fits,pr])
 open(os.path.join(ROOT,'search-index.json'),'w').write(json.dumps(SI,separators=(',',':'),ensure_ascii=False))
 static=['/','/about.html','/fitment-methodology.html','/affiliate-disclosure.html','/contact.html','/privacy.html','/terms.html','/report-a-part.html','/submission-guidelines.html','/submit-build.html']
-allu=[BASE+(s[:-5] if s.endswith('.html') else s) for s in static if os.path.exists(os.path.join(ROOT,s.strip('/') or 'index.html'))]+[u for u in urls if u not in NOINDEX]
+# Static hand-written pages had no canonical tag, so Google picked one itself (and /about vs /about.html vs /about/
+# are all reachable). Stamp a self-canonical that equals the sitemap URL exactly (extensionless, as Cloudflare Pages serves it).
+for _s_ in static:
+  _fp=os.path.join(ROOT,_s_.strip('/') or 'index.html')
+  if _s_=='/' or not os.path.exists(_fp): continue
+  _t=open(_fp).read()
+  if 'rel="canonical"' not in _t:
+    _t=_t.replace('<link rel="icon"','<link rel="canonical" href="'+BASE+_s_[:-5]+'">\n<link rel="icon"',1)
+    open(_fp,'w').write(_t); print('canonical stamped on',_s_)
+# compare/ and upgrades/ are written by scripts/build_upgrades_vs.py, which must run AFTER this script (this script
+# rewrites sitemap.xml from scratch). Listing the pages already on disk here means the sitemap keeps them even if the
+# order is ever wrong; build_upgrades_vs.py only appends URLs that are missing, so there are no duplicates.
+def _ondisk(sec):
+  out=[]
+  for _f in sorted(_glob.glob(os.path.join(ROOT,sec,'**','index.html'),recursive=True)):
+    if 'name="robots"' in open(_f).read(): continue
+    out.append(BASE+uq('/'+os.path.relpath(os.path.dirname(_f),ROOT)+'/'))
+  return out
+allu=[BASE+(s[:-5] if s.endswith('.html') else s) for s in static if os.path.exists(os.path.join(ROOT,s.strip('/') or 'index.html'))]+[u for u in urls if u not in NOINDEX and u not in DUPS]+[u for u in _ondisk('compare')+_ondisk('upgrades') if u not in urls]
 open(os.path.join(ROOT,'sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in allu)+'</urlset>\n')
 open(os.path.join(ROOT,'robots.txt'),'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
-print(len(allu),'urls',len(NOINDEX),'thin bike pages noindex')
+print(len(allu),'urls',len(NOINDEX),'thin bike pages noindex',len(DUPS),'duplicate part pages canonicalised to a primary')
 # keep site-wide additions on generated pages: click tracking + upgrades-by-goal link
 import glob as _g
 for _f in _g.glob(os.path.join(ROOT,'bikes','**','index.html'),recursive=True)+_g.glob(os.path.join(ROOT,'guides','*','index.html'))+_g.glob(os.path.join(ROOT,'parts','**','index.html'),recursive=True)+[os.path.join(ROOT,'power','index.html')]:
