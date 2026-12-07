@@ -1263,7 +1263,7 @@ function loadHash(){
 
 $('btnStart').addEventListener('click', function(){
   /* No bike picked yet: open the bike list instead of loading the default bike. */
-  if(!bikeChosen){ var si = $('startBikeInput'); if(si){ si.focus(); if(si._renderItems) si._renderItems(true); } return; }
+  if(!bikeChosen){ var si = $('startBikeInput'); if(si){ setTimeout(function(){ si.focus(); if(si._renderItems) si._renderItems(true); }, 0); } return; }
   $('start').hidden = true; $('app').hidden = false;
   state.step = 0;
   render(); saveHash(); window.scrollTo(0,0);
