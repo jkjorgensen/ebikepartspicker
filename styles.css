@@ -936,7 +936,8 @@ html{scroll-padding-top:90px}
   .topbar .logo .wordmark{display:none}
   .start{padding-top:86px}
 }
-@media(max-width:420px){ .ux-tools{min-width:0;flex-shrink:1} .ux-bike{max-width:140px;min-width:0} }
+@media(max-width:420px){ .ux-tools{min-width:0;flex-shrink:1} .ux-bike{max-width:140px;min-width:0}
+  .ux-bike:not(.set) .ux-bike-ic{display:none} /* 'Pick your bike' fits at 390px instead of 'Pick you…' */ }
 @media(max-width:380px){ .ux-strip .wordmark{display:none} }
 @media(hover:none){ .ux-sbtn kbd{display:none} }
 
