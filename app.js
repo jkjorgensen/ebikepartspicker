@@ -4,6 +4,15 @@
 "use strict";
 var HP_PER_KW = 1.341;
 var state = { bike: 'ventus-plus', sel: {}, step: 0 };
+/* true once the visitor picked a bike (or opened a link/saved bike). Until then the home search box stays empty
+   instead of showing the Ventus default, so "Start building" never drops someone into a bike they don't own. */
+var bikeChosen = false;
+/* Remember the picked bike for the site-wide "Your bike" chip and skip the "What do you ride?" card: they just told us. */
+function rememberBike(id){
+  bikeChosen = true;
+  try{ localStorage.setItem('ebpp.bike', JSON.stringify(id)); localStorage.setItem('ebpp.pickDone', '1'); }catch(e){}
+  if(window.__ux && window.__ux.paint) window.__ux.paint();
+}
 function totalSteps(){ return GROUPS.length + 1; } /* parts + review */
 /* Builder steps, grouped so there are 7 pages instead of 22. Little parts live in Extras at the end. */
 var GROUPS = [
@@ -369,7 +378,7 @@ function syncBikeInputs(){
   var b = bike();
   ['startBikeInput','bikeSelectInput'].forEach(function(id){
     var el = $(id);
-    if(el && document.activeElement!==el) el.value = b.name;
+    if(el && document.activeElement!==el) el.value = (id==='startBikeInput' && !bikeChosen) ? '' : b.name;
   });
   var ab = $('alBike'); if(ab) ab.value = state.bike || ''; /* price-drop alert signups are per bike */
 }
@@ -805,6 +814,7 @@ function copyBuild(bikeId, parts){
    selected and NO parts selected */
 window.openBikeInBuilder = function(bikeId){
   if(!bikeById(bikeId)) return;
+  rememberBike(bikeId);
   $('start').hidden = true; $('app').hidden = false;
   state.bike = bikeId; state.sel = {}; state.step = 0;
   showTab('builder'); render(); saveHash(); window.scrollTo(0,0);
@@ -1240,7 +1250,7 @@ function loadHash(){
   try{
     if(location.hash){
       var h = JSON.parse(decodeURIComponent(location.hash.slice(1)));
-      if(h.b && bikeById(h.b)) state.bike = h.b;
+      if(h.b && bikeById(h.b)){ state.bike = h.b; bikeChosen = true; }
       state.keep = {}; state.keepBike = state.bike;
       if(h.s) CATEGORIES.forEach(function(c){
         var v = h.s[c.id], i = v;
@@ -1252,6 +1262,8 @@ function loadHash(){
 }
 
 $('btnStart').addEventListener('click', function(){
+  /* No bike picked yet: open the bike list instead of loading the default bike. */
+  if(!bikeChosen){ var si = $('startBikeInput'); if(si){ si.focus(); if(si._renderItems) si._renderItems(true); } return; }
   $('start').hidden = true; $('app').hidden = false;
   state.step = 0;
   render(); saveHash(); window.scrollTo(0,0);
@@ -1322,7 +1334,7 @@ function doExport(){
   setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
 }
 
-try{ var mb = JSON.parse(localStorage.getItem('ebpp.bike')||'null'); if(mb && bikeById(mb)) state.bike = mb; }catch(e){}
+try{ var mb = JSON.parse(localStorage.getItem('ebpp.bike')||'null'); if(mb && bikeById(mb)){ state.bike = mb; bikeChosen = true; } }catch(e){}
 loadHash();
 /* one global handler: clicking outside any open part dropdown closes it */
 document.addEventListener('click', function(e){
@@ -1333,11 +1345,11 @@ document.addEventListener('click', function(e){
   }
 });
 initBikePicker('startBikeInput', 'startBikeList', function(id){
-  state.bike = id; syncBikeInputs();
-  var hero = $('heroImg'), b = bikeById(id);
-  if(hero && b){ setResponsiveBikePhoto(hero, bikeImgSrc(b.id), {eager:true, sizes:'(max-width: 900px) 100vw, 900px', alt:b.name+' electric dirt bike'}); }
+  /* Picking from the home search goes straight into the builder (was: pick, then tap Start building). */
+  window.openBikeInBuilder(id);
 });
 initBikePicker('bikeSelectInput', 'bikeSelectList', function(id){
+  rememberBike(id);
   state.bike = id; state.step = 0; syncBikeInputs(); render(); saveHash();
 });
 initSizeChips('startSizeChips');
