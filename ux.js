@@ -380,8 +380,9 @@ function updateBar(){
   var st = A.state, n = 0;
   CATEGORIES.forEach(function(c){ if(st.sel[c.id]) n++; });
   var t = A.totals(), b = A.bikeById(st.bike);
-  $('.ux-mbar-n', mbar).textContent = n ? n+' part'+(n>1?'s':'')+' \u00b7 '+shortName(b?b.name:'') : 'No parts yet \u00b7 '+shortName(b?b.name:'');
-  $('.ux-mbar-t', mbar).textContent = t.tbd ? 'Total not verified' : A.money(t.price);
+  /* Parts-first: big number is the parts subtotal; the line above shows the total with the bike. */
+  $('.ux-mbar-n', mbar).textContent = t.partsN ? t.partsN+' part'+(t.partsN>1?'s':'')+' \u00b7 with bike '+(t.tbd?'not verified':A.money(t.price)) : 'No parts yet \u00b7 '+shortName(b?b.name:'');
+  $('.ux-mbar-t', mbar).textContent = t.partsN ? A.money(t.parts) : (t.tbd ? 'Bike price not verified' : A.money(t.price));
   var onReview = st.step >= A.groups.length;
   $('.ux-mbar-b', mbar).hidden = onReview;
 }

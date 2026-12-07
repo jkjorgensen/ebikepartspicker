@@ -156,6 +156,16 @@ select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px #b6e61
   text-transform:uppercase;letter-spacing:1.4px;margin-bottom:4px}
 .metric strong{font:700 clamp(19px,2.2vw,25px)/1 var(--display);letter-spacing:-.8px}
 #mTotal{color:var(--accent)}
+.metric .msub{display:block;margin-top:5px;font-size:11px;color:var(--faint,#8a949f);line-height:1.25}
+.brow.brow-bike .n,.brow.brow-bike .p{font-weight:500;color:var(--muted)}
+.brow.brow-grand .p{font-size:15px}
+.bikebuy-fold{margin:14px 0;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.bikebuy-fold>summary{cursor:pointer;padding:12px 14px;font-weight:700;font-size:13.5px;color:var(--muted);list-style:none}
+.bikebuy-fold>summary::-webkit-details-marker{display:none}
+.bikebuy-fold>summary::after{content:' \25B8';color:var(--accent)}
+.bikebuy-fold[open]>summary::after{content:' \25BE'}
+.bikebuy-fold .buybox{margin:0;padding:0 14px 14px}
+.bikebuy-fold .review-buy{margin:0}
 .sharebtn{width:100%;margin:10px 0 2px;padding:12px 16px;font-size:14px}
 
 /* ---------- notify signup (start page) ---------- */
@@ -362,7 +372,12 @@ details.more[open]{padding-bottom:14px}
   .start-cta-row .cta{width:100%}
 }
 @media(max-width:640px){
-  .metrics{grid-template-columns:repeat(2,1fr)}
+  /* slim sticky stats on phones: one row of four instead of a 2x2 block (~190px -> ~64px) */
+  .metrics{grid-template-columns:1.25fr 1fr 1fr 1fr;gap:6px;padding:6px 0 8px}
+  .metric{padding:7px 8px 8px;border-radius:10px}
+  .metric small{font-size:9.5px;letter-spacing:.9px;margin-bottom:3px}
+  .metric strong{font-size:15px;letter-spacing:-.4px}
+  .metric .geq,.metric .msub{display:none}
   .cards{grid-template-columns:1fr}
   .display{letter-spacing:-1.5px}
   .notify-row{flex-direction:column}
