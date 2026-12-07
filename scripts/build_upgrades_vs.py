@@ -31,6 +31,19 @@ VS=[('lightbee','mx4'),('ultrabee','mx5'),('lightbee','ss20'),('sr','ultrabee'),
 GOAL={'motor':'Power','controllers':'Power','controller':'Power','batteries':'Power','battery':'Power',
  'forks':'Suspension','fork':'Suspension','shocks':'Suspension','shock':'Suspension','linkage':'Suspension',
  'brakes':'Brakes','tires':'Wheels & tires','wheels':'Wheels & tires'}
+def _load_buy():
+  raw=open(f'{R}/buy.js').read()
+  m=re.search(r'var BUY_URLS\s*=\s*(\{.*?\});\s*\n',raw,re.S)
+  return json.loads(re.sub(r',\s*}','}',m.group(1),count=1))
+BUY=_load_buy()
+def bike_buy(bid,name):
+  """Same markup/rules as buy.js buyBikeEl: link only from the verified BUY_URLS list (Voro/Tuttio affiliate links carry rel=sponsored + disclosure); '' when none."""
+  b=BUY.get(bid)
+  if not b or not b.get('url'): return ''
+  aff=bool(b.get('aff')) or 'sjv.io' in b['url']
+  o=f'<div class="buybox"><a class="buybtn" href="{e(b["url"])}" target="_blank" rel="noopener{" sponsored" if aff else ""}">Buy the {e(name)} \u2014 {e(b.get("source") or "store")}</a>'
+  if aff: o+='<a class="buyalt" href="/affiliate-disclosure">Affiliate link \u2014 disclosure</a>'
+  return o+'</div>'
 def host(u): return urllib.parse.urlparse(u).netloc.replace('www.','')
 def fits(bid):
   out={}
@@ -61,7 +74,7 @@ def head(title,desc,path,img):
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"></noscript>
-</head><body class="tp">
+</head><body class="tp" id="top">
 <header class="tp-head"><a class="tp-brand" href="/">eBikePartsPicker</a><div class="ux-tools"><button type="button" class="ux-sbtn" data-ux-search aria-label="Search parts, bikes and categories"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ux-sbtn-t">Search</span><kbd>/</kbd></button><button type="button" class="ux-bike" data-ux-bike><span class="ux-bike-t">Pick your bike</span></button></div><a class="tp-back" href="/">← Back to the builder</a></header>
 <main class="tp-main">'''
 FOOT='''<p class="seo-fine">Prices were checked on the retailer’s page on the date shown and can change. Fit status comes from the seller or manufacturer listing; confirm fitment, price and stock before you buy. Some links on this site are affiliate links (<a href="/affiliate-disclosure">disclosure</a>).</p></main>
@@ -87,10 +100,12 @@ for bid in UP:
   d=f"{b['name']} upgrades grouped by goal — power, suspension, brakes, wheels and tires — with seller-confirmed fitment and prices checked on the retailer page."
   h=head(t,d,path,bid)+f'<h1>{e(b["name"])} upgrades</h1><img src="/img/bikes/{bid}-800.webp?v={IMGV}" alt="{e(b["name"])} electric dirt bike" width="800" height="500" style="width:100%;height:auto;border-radius:14px;background:#0d0f12">'
   h+=f'<p>{n} parts in our catalog have seller-confirmed fitment for the {e(b["name"])} (stock: {e(spec(bid)["Peak power"])}, {e(spec(bid)["Weight"])}). Grouped by what you want to improve. Parts marked “fits with mods” need the adapter or changes the seller lists.</p>'
-  h+=f'<p><a class="cta" href="/#{{%22b%22:%22{bid}%22}}">Open the {e(b["name"])} in the builder</a> · <a href="/bikes/{bid}/">All {e(b["name"])} parts</a></p>'
-  for goal in ['Power','Suspension','Brakes','Wheels & tires','Other upgrades']:
-    if goal not in g: continue
-    h+=f'<h2>{goal}</h2><ul>'
+  h+=f'<a class="cta" style="display:block;height:auto;line-height:1.3;padding:12px 14px;text-align:center" href="/#{{%22b%22:%22{bid}%22}}">Open the {e(b["name"])} in the builder</a><p><a href="/bikes/{bid}/">All {e(b["name"])} parts</a></p>'
+  goals=[x for x in ['Power','Suspension','Brakes','Wheels & tires','Other upgrades'] if x in g]
+  slug=lambda x: re.sub(r'[^a-z]+','-',x.lower()).strip('-')
+  if len(goals)>1: h+='<nav aria-label="Jump to a section" style="display:flex;flex-wrap:wrap;gap:8px;margin:14px 0">'+''.join(f'<a class="cta" style="display:inline-block;height:auto;line-height:1.3;padding:8px 14px;font-size:14px" href="#{slug(x)}">{x} ({len(g[x])})</a>' for x in goals)+'</nav>'
+  for goal in goals:
+    h+=f'<h2 id="{slug(goal)}">{goal}</h2><p style="margin:0 0 6px"><a href="#top">Back to top</a></p><ul>'
     for cn,o,st,p in sorted(g[goal],key=lambda x:(x[0],x[3].get('p') or 9e9)):
       h+=f'<li><strong>{e(o["name"])}</strong> <small>({e(cn)}{", fits with mods" if st=="requires_mod" else ""})</small> — {money(p.get("p"))} at <a href="{e(p["url"])}" rel="noopener" target="_blank">{e(p.get("v") or host(p["url"]))}</a>{", checked "+e(p["chk"]) if p.get("chk") else ""}</li>'
     h+='</ul>'
@@ -105,6 +120,10 @@ for a,c in VS:
   h+=f'<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;margin:16px 0"><tr><th style="text-align:left"></th><th style="text-align:left">{e(A["name"])}</th><th style="text-align:left">{e(C["name"])}</th></tr>'
   for k in sa: h+=f'<tr style="border-top:1px solid #2a2f37"><td style="padding:8px 6px">{k}</td><td>{e(sa[k])}</td><td>{e(sc[k])}</td></tr>'
   h+=f'<tr style="border-top:1px solid #2a2f37"><td style="padding:8px 6px">Fit-checked upgrade parts in our catalog</td><td>{fa}</td><td>{fc}</td></tr></table></div>'
+  def col(x):
+    bx=BK[x]; bb=bike_buy(x,bx['name'])
+    return f'<div><a class="cta" style="display:block;height:auto;line-height:1.3;padding:12px 14px;text-align:center;margin:0 0 8px" href="/#{{%22b%22:%22{x}%22}}">Build my {e(bx["name"])}</a>{bb or "<p><small>No verified store link for this bike yet.</small></p>"}</div>'
+  h+=f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:8px 0 18px">{col(a)}{col(c)}</div>'
   def diff(k,x,y,u,lo=False):
     if x is None or y is None: return ''
     if x==y: return f'<li>Same {k}: {x}{u}.</li>'
@@ -112,7 +131,7 @@ for a,c in VS:
     amt=('${:,.0f}'.format(v) if u==' USD' else f'{round(v,1):g}{u}'); return f'<li>The {e(hi["name"])} has {"lower" if lo else "higher"} {k} by {amt}.</li>'
   h+='<h2>Key differences</h2><ul>'+diff('peak power',A.get('kw'),C.get('kw'),' kW')+diff('weight',A.get('weight'),C.get('weight'),' lb',True)+diff('price',A.get('price'),C.get('price'),' USD',True)+'</ul>'
   h+=f'<p>Specs are from manufacturer or retailer listings; ride feel, range and reliability aren’t compared here because we don’t have verified data for them.</p>'
-  h+=f'<p><a class="cta" href="/upgrades/{a}/">{e(A["name"])} upgrades</a> <a class="cta" href="/upgrades/{c}/">{e(C["name"])} upgrades</a></p>' if a in UP and c in UP else '<p>'+' · '.join(f'<a href="/{d}/{x}/">{e(BK[x]["name"])} {"upgrades" if d=="upgrades" else "parts"}</a>' for x in (a,c) for d in [('upgrades' if x in UP else 'bikes')] if os.path.exists(f'{R}/{d}/{x}/index.html'))+'</p>'
+  h+=f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><a class="cta" style="display:block;height:auto;line-height:1.3;padding:12px 14px;text-align:center;margin:0 0 8px" href="/upgrades/{a}/">{e(A["name"])} upgrades</a><a class="cta" style="display:block;height:auto;line-height:1.3;padding:12px 14px;text-align:center;margin:0 0 8px" href="/upgrades/{c}/">{e(C["name"])} upgrades</a></div>' if a in UP and c in UP else '<p>'+' · '.join(f'<a href="/{d}/{x}/">{e(BK[x]["name"])} {"upgrades" if d=="upgrades" else "parts"}</a>' for x in (a,c) for d in [('upgrades' if x in UP else 'bikes')] if os.path.exists(f'{R}/{d}/{x}/index.html'))+'</p>'
   os.makedirs(R+path,exist_ok=True); open(R+path+'index.html','w').write(h+FOOT); pages.append(path)
 # compare index + links from upgrades pages
 li=''.join(f'<li><a href="/compare/{a}-vs-{c}/">{e(BK[a]["name"])} vs {e(BK[c]["name"])}</a></li>' for a,c in VS)
