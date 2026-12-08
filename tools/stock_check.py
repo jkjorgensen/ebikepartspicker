@@ -49,7 +49,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date
 from html import unescape
 from typing import Optional
-from urllib.parse import urlparse, urlunparse
+from urllib.parse import parse_qs, unquote, urlparse, urlunparse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_JS = os.path.join(ROOT, "data.js")
@@ -170,6 +170,14 @@ def product_js_url(url: str) -> Optional[str]:
         p = urlparse(url)
     except Exception:
         return None
+    # TB Electric Moto affiliate links: tbelectricmoto.com/discount/<CODE>?redirect=/products/<handle>
+    if (p.netloc or "").lower().removeprefix("www.") == "tbelectricmoto.com" and (p.path or "").startswith("/discount/"):
+        red = parse_qs(p.query or "").get("redirect", [""])[0]
+        red = unquote(red)
+        rm = re.match(r"^/products/([^/?#]+?)/?$", red)
+        if not rm:
+            return None
+        return urlunparse((p.scheme or "https", p.netloc, f"/products/{rm.group(1)}.js", "", "", ""))
     m = re.match(r"^/products/([^/]+?)/?$", p.path or "")
     if not m:
         # some stores use /products/handle/ and query strings; also /collections/.../products/handle
