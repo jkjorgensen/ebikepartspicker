@@ -107,7 +107,7 @@
       "category": "chargers",
       "price_usd": 295.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/ventus-one-charger-ventus-oem",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-one-charger-ventus-oem",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -128,7 +128,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 295.0,
-          "buy_url": "https://tbelectricmoto.com/products/ventus-one-charger-ventus-oem"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-one-charger-ventus-oem"
         }
       ],
       "weight_delta_kg": null,
@@ -175,7 +175,7 @@
       "category": "chargers",
       "price_usd": 33.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/warp-9-surron-light-bee-charger-extension-cord",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-surron-light-bee-charger-extension-cord",
       "tier": "budget",
       "is_upgrade": true,
       "stock_status": "out_of_stock",
@@ -196,7 +196,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 33.0,
-          "buy_url": "https://tbelectricmoto.com/products/warp-9-surron-light-bee-charger-extension-cord"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-surron-light-bee-charger-extension-cord"
         }
       ],
       "weight_delta_kg": null,
@@ -209,7 +209,7 @@
       "category": "chargers",
       "price_usd": 36.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/warp-9",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9",
       "tier": "budget",
       "is_upgrade": true,
       "stock_status": "out_of_stock",
@@ -230,7 +230,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 36.0,
-          "buy_url": "https://tbelectricmoto.com/products/warp-9"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9"
         }
       ],
       "weight_delta_kg": null,
@@ -243,7 +243,7 @@
       "category": "chargers",
       "price_usd": 49.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/warp-9-surron-light-bee-ultra-bee-wall-charger-mount",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-surron-light-bee-ultra-bee-wall-charger-mount",
       "tier": "budget",
       "is_upgrade": true,
       "stock_status": "out_of_stock",
@@ -266,7 +266,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 49.0,
-          "buy_url": "https://tbelectricmoto.com/products/warp-9-surron-light-bee-ultra-bee-wall-charger-mount"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-surron-light-bee-ultra-bee-wall-charger-mount"
         }
       ],
       "weight_delta_kg": null,

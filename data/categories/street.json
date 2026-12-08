@@ -42,7 +42,7 @@
       "tier": "midrange",
       "price_usd": 169.99,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/tusk-plug-and-play-turn-signal-kit",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tusk-plug-and-play-turn-signal-kit",
       "stock_status": "in_stock",
       "weight_kg": null,
       "power_change_kw": null,
@@ -57,7 +57,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 169.99,
-          "buy_url": "https://tbelectricmoto.com/products/tusk-plug-and-play-turn-signal-kit"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tusk-plug-and-play-turn-signal-kit"
         },
         {
           "buy_url": "https://gritshift.com/products/ebike-turn-signal-kit",
@@ -77,7 +77,7 @@
       "tier": "midrange",
       "price_usd": 195.95,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/project-9-talaria-sting-mx4-5-turn-signal-kit",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/project-9-talaria-sting-mx4-5-turn-signal-kit",
       "stock_status": "in_stock",
       "weight_kg": null,
       "power_change_kw": null,
@@ -91,7 +91,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 195.95,
-          "buy_url": "https://tbelectricmoto.com/products/project-9-talaria-sting-mx4-5-turn-signal-kit"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/project-9-talaria-sting-mx4-5-turn-signal-kit"
         }
       ],
       "weight_delta_kg": null,
@@ -188,7 +188,7 @@
       "category": "street",
       "price_usd": 9.99,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/headlight-adapter-yozma-in10-to-surron-light-bee-light",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/headlight-adapter-yozma-in10-to-surron-light-bee-light",
       "tier": "budget",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -209,7 +209,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 9.99,
-          "buy_url": "https://tbelectricmoto.com/products/headlight-adapter-yozma-in10-to-surron-light-bee-light"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/headlight-adapter-yozma-in10-to-surron-light-bee-light"
         }
       ],
       "weight_delta_kg": null,
@@ -222,7 +222,7 @@
       "category": "street",
       "price_usd": 9.99,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/headlight-adapter-talaria-sting-mx4-to-surron-light-bee",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/headlight-adapter-talaria-sting-mx4-to-surron-light-bee",
       "tier": "budget",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -245,7 +245,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 9.99,
-          "buy_url": "https://tbelectricmoto.com/products/headlight-adapter-talaria-sting-mx4-to-surron-light-bee"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/headlight-adapter-talaria-sting-mx4-to-surron-light-bee"
         }
       ],
       "weight_delta_kg": null,
@@ -330,7 +330,7 @@
       "category": "street",
       "price_usd": 19.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/gritshift-blazer-led-headlight-for-talaria-mx4-talaria-sting-mx4-r-only",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/gritshift-blazer-led-headlight-for-talaria-mx4-talaria-sting-mx4-r-only",
       "tier": "budget",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -354,7 +354,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 19.0,
-          "buy_url": "https://tbelectricmoto.com/products/gritshift-blazer-led-headlight-for-talaria-mx4-talaria-sting-mx4-r-only"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/gritshift-blazer-led-headlight-for-talaria-mx4-talaria-sting-mx4-r-only"
         },
         {
           "buy_url": "https://gritshift.com/products/gritshift-blazer-led-headlight-for-talaria-mx4",
@@ -456,7 +456,7 @@
       "category": "street",
       "price_usd": 59.95,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/project-9-cyber-tail-light-for-talaria-sting-mx4",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/project-9-cyber-tail-light-for-talaria-sting-mx4",
       "tier": "mid",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -479,7 +479,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 59.95,
-          "buy_url": "https://tbelectricmoto.com/products/project-9-cyber-tail-light-for-talaria-sting-mx4"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/project-9-cyber-tail-light-for-talaria-sting-mx4"
         }
       ],
       "weight_delta_kg": null,

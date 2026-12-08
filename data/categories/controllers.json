@@ -2429,7 +2429,7 @@
       "category": "controller",
       "price_usd": 60.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/ventus-aetos-harness-kits",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-aetos-harness-kits",
       "tier": "accessory",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -2444,7 +2444,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 60.0,
-          "buy_url": "https://tbelectricmoto.com/products/ventus-aetos-harness-kits"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-aetos-harness-kits"
         }
       ],
       "weight_delta_kg": null,
