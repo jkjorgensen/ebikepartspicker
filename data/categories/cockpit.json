@@ -132,7 +132,7 @@
       "category": "cockpit",
       "price_usd": 6.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/surron-ultra-bee-cnc-brake-lever-clamp",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/surron-ultra-bee-cnc-brake-lever-clamp",
       "tier": "budget",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -153,7 +153,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 6.0,
-          "buy_url": "https://tbelectricmoto.com/products/surron-ultra-bee-cnc-brake-lever-clamp"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/surron-ultra-bee-cnc-brake-lever-clamp"
         }
       ],
       "weight_delta_kg": null,
@@ -304,7 +304,7 @@
       "category": "cockpit",
       "price_usd": 18.99,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/talaria-komodo-oem-handlebar-upper-clamp-no-headlight-mount",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-handlebar-upper-clamp-no-headlight-mount",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -325,7 +325,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 18.99,
-          "buy_url": "https://tbelectricmoto.com/products/talaria-komodo-oem-handlebar-upper-clamp-no-headlight-mount"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-handlebar-upper-clamp-no-headlight-mount"
         }
       ],
       "weight_delta_kg": null,
@@ -3383,7 +3383,7 @@
       "category": "cockpit",
       "price_usd": 35.99,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/tuttio-soleil01-replacement-throttle",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-throttle",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -3404,7 +3404,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 35.99,
-          "buy_url": "https://tbelectricmoto.com/products/tuttio-soleil01-replacement-throttle"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-throttle"
         }
       ]
     },
@@ -3415,7 +3415,7 @@
       "category": "cockpit",
       "price_usd": 9.99,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/upgraded-handlebar-grips",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/upgraded-handlebar-grips",
       "tier": "budget",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -3436,7 +3436,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 9.99,
-          "buy_url": "https://tbelectricmoto.com/products/upgraded-handlebar-grips"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/upgraded-handlebar-grips"
         }
       ]
     },

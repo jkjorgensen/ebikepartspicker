@@ -2035,7 +2035,7 @@
           "category": "batteries",
           "price_usd": 42.99,
           "vendor": "TB Electric Moto",
-          "buy_url": "https://tbelectricmoto.com/products/upgraded-headlight-baja-light-battery-powered",
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/upgraded-headlight-baja-light-battery-powered",
           "tier": "budget",
           "is_upgrade": true,
           "stock_status": "in_stock",
@@ -2056,7 +2056,7 @@
                 {
                       "vendor": "TB Electric Moto",
                       "price_usd": 42.99,
-                      "buy_url": "https://tbelectricmoto.com/products/upgraded-headlight-baja-light-battery-powered"
+                      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/upgraded-headlight-baja-light-battery-powered"
                 }
           ]
     }
