@@ -101,7 +101,7 @@ for a,c in VS:
   t=f"{A['name']} vs {C['name']}: Specs, Price & Upgrade Options | eBikePartsPicker"
   d=f"{A['name']} vs {C['name']} side by side: price, peak power, weight, wheel sizes and how many fit-checked upgrade parts each has."
   h=head(t,d,path,a)+f'<h1>{e(A["name"])} vs {e(C["name"])}</h1>'
-  h+=f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><img src="/img/bikes/{a}-800.webp?v={IMGV}" alt="{e(A["name"])}" width="800" height="500" style="width:100%;height:auto;border-radius:12px"><img src="/img/bikes/{c}-800.webp?v={IMGV}" alt="{e(C["name"])}" width="800" height="500" style="width:100%;height:auto;border-radius:12px"></div>'
+  h+=f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><img src="/img/bikes/{a}-800.webp?v={IMGV}" alt="{e(A["name"])} electric dirt bike" width="800" height="500" style="width:100%;height:auto;border-radius:12px"><img src="/img/bikes/{c}-800.webp?v={IMGV}" alt="{e(C["name"])} electric dirt bike" width="800" height="500" style="width:100%;height:auto;border-radius:12px"></div>'
   h+=f'<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;margin:16px 0"><tr><th style="text-align:left"></th><th style="text-align:left">{e(A["name"])}</th><th style="text-align:left">{e(C["name"])}</th></tr>'
   for k in sa: h+=f'<tr style="border-top:1px solid #2a2f37"><td style="padding:8px 6px">{k}</td><td>{e(sa[k])}</td><td>{e(sc[k])}</td></tr>'
   h+=f'<tr style="border-top:1px solid #2a2f37"><td style="padding:8px 6px">Fit-checked upgrade parts in our catalog</td><td>{fa}</td><td>{fc}</td></tr></table></div>'
