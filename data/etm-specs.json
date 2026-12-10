@@ -1,0 +1,35 @@
+{
+ "_note": "Manufacturer specs copied from the Electro & Company product pages. Shown on bike pages as sourced specs. Do not add anything not on the source page.",
+ "rtr-lite-2-0": {
+  "source": "https://electroandcompany.com/products/etm-rtr-lite-2-0", "checked": "2026-12-10",
+  "specs": [
+   ["Motor", "E&C ETM 70H IPM brushless"], ["Chain", "420"], ["Top speed", "45+ mph"],
+   ["Ride modes", "Three selectable power levels"], ["Battery", "60V 20Ah, hot swappable without tools"],
+   ["Tires", "MX 60/100-14 front, 80/100-12 rear"], ["Wheelbase", "1130 mm (44.5 in)"], ["Seat height", "760 mm (30 in)"],
+   ["Suspension", "48 mm E&C-tuned forks, pit-bike-grade rear shock"], ["Brakes", "Pit-bike disc brakes, front and rear"],
+   ["Display", "Bar-mounted LCD"]
+  ]
+ },
+ "rtr-xl": {
+  "source": "https://electroandcompany.com/products/etm-rtr-xl-bigger-faster-stronger", "checked": "2026-12-10",
+  "specs": [
+   ["Weight", "145 lb"], ["Peak power", "16,000 W max (modes 8 kW / 12 kW, hole shot 16 kW)"], ["Top speed", "65+ mph"],
+   ["Motor", "E&C Revolver Alpha 70H IPM brushless (180c)"], ["Chain", "High-strength 420"],
+   ["Battery", "72V 35Ah Samsung, hot swappable, expandable up to 72V 45Ah"], ["Charger", "4.5 A included, 12 A fast-charge ready"],
+   ["Tires", "70/100-17 front, 90/100-14 rear"], ["Wheelbase", "1180 mm (46.5 in)"], ["Seat height", "810 mm (32 in)"],
+   ["Suspension", "48 mm E&C-tuned extended fully adjustable forks (firm), E&C-tuned DNM adjustable rear shock (firm)"],
+   ["Brakes", "4-piston disc, front and rear"], ["Display", "Bar-mounted LCD"]
+  ]
+ },
+ "rtr-xl-alpha": {
+  "source": "https://electroandcompany.com/products/etm-rtr-xl-alpha-the-biggest-the-fastest-the-strongest", "checked": "2026-12-10",
+  "specs": [
+   ["Weight", "145 lb"], ["Peak power", "18,000 W max"], ["Top speed", "70+ mph"],
+   ["Motor", "E&C Revolver Alpha 70H IPM brushless (180c)"], ["Chain", "High-strength 420"],
+   ["Battery", "81V 30Ah, 92.4V max charge, hot swappable"], ["Charger", "4.5 A included, 12 A fast-charge ready"],
+   ["Tires", "Kenda 70/100-17 front, 90/100-14 rear"], ["Wheelbase", "1180 mm (46.5 in)"], ["Seat height", "810 mm (32 in)"],
+   ["Suspension", "48 mm custom E&C-tuned KKE extended fully adjustable forks (stiff), custom E&C-tuned KKE reservoir rear shock (stiff)"],
+   ["Brakes", "4-piston disc, front and rear"], ["Hardware", "CNC 6061 triple clamps, bar clamps and peg mount; CNC aluminum hubs"]
+  ]
+ }
+}
