@@ -354,7 +354,7 @@ details.more[open]{padding-bottom:14px}
   .builder-grid{grid-template-columns:minmax(0,1fr)}
   /* flatten the left column so the metrics bar can stick for the whole scroll */
   .bcol-left{display:contents}
-  .metrics{position:sticky;top:0;z-index:40;background:var(--bg);padding:10px 0 12px;margin:0}
+  .metrics{position:sticky;top:0;z-index:40;background:var(--bg);padding:10px 0 12px;margin:0;box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax)} /* full-bleed opaque strip so the sticky header no longer shows at the sides */
   .stage img{max-height:34vh}
   .wrap{padding-top:16px}
   .start{padding-top:56px}
