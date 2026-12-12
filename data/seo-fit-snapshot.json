@@ -186894,7 +186894,7 @@
       "yozma-in10": "Not compatible with this bike.",
       "yozma-in10-pro": "Not compatible with this bike.",
       "tuttio-soleil01": "Not compatible with this bike.",
-      "stark-vargex": "Stark lists more than one stock rear tire (XC 120/100-18, enduro 140/80-18) - verify before buying (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists stock tires 90/90-21 front and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); compare this tire's size with yours before buying - verify (checked 2026-11-28)",
       "ultrabee-21kw": "Full size 100/90-18 exactly matches the stock rear tire on the ultrabee-21kw (spec: https://go4emobility.com/products/sur-ron-ultrabee-2025) (checked 2026-11-12)",
       "yvolt-surge-v": "Full size 100/90-18 exactly matches the stock rear tire on the yvolt-surge-v (spec: https://electricrideco.com/products/y-volt-surge-v-electric-dirt-bike) (checked 2026-11-12)",
       "supermach-sm01": "Not compatible with this bike.",
@@ -187461,7 +187461,7 @@
       "yozma-in10": "CCW offers 3.50x18, 4.00x18, 2.75x21 and 3.00x21 only; no 14in or 12in size for the IN10 (stock 14in/12in wheels). The old diameter-match confirm was wrong. (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k270-dual-sport-40-dirt-60-road",
       "yozma-in10-pro": "CCW offers 3.50x18, 4.00x18, 2.75x21 and 3.00x21 only; no 17in or 14in size for the IN10 Pro (stock 17in/14in wheels). Page text: requires 18/21 wheel upgrade. The old diameter-match confirm was wrong. (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k270-dual-sport-40-dirt-60-road",
       "tuttio-soleil01": "Only the 14\" diameter matches; tire sizes 180/80-14 vs stock front 60/100-14 - verify before buying (checked 2026-11-12)",
-      "stark-vargex": "Only the 21\" diameter matches; tire sizes 2.75-21, 3.00-21, 3.25-21 vs stock front 80/100-21 - verify before buying (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists stock tires 90/90-21 front and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); compare this tire's size with yours before buying - verify (checked 2026-11-28)",
       "altis-sigma": "K270 has no 19-inch variant at CCW (18/21 only); cannot match stock 19/19 wheels - verify (checked 2026-11-11)",
       "ultrabee-21kw": "Rear only: Kenda lists the K270 in 100/90-18 REAR (part 042701805C1), the exact stock rear size, and RevZilla sells it. The CCW inch sizes (3.00x21, 3.50x18, 4.00x18) are not metric stock sizes and do not count (checked 2026-11-26).",
       "yvolt-surge-v": "Rear only: Kenda lists the K270 in 100/90-18 REAR (part 042701805C1), the exact stock rear size, and RevZilla sells it. The CCW inch sizes (3.00x21, 3.50x18, 4.00x18) are not metric stock sizes and do not count (checked 2026-11-26).",
@@ -187580,7 +187580,7 @@
       "yozma-in10": "Not compatible with this bike.",
       "yozma-in10-pro": "Front 90/90-21 only; rears 120/90-18, 130/90-17, 130/90-18, 140/80-18 - no 70/100-17 front or 90/100-14 rear for the IN10 Pro (stock 17in/14in wheels). The old diameter-match confirm was wrong. (checked 2026-11-11). Live URL https://www.rockymountainatvmc.com/tires-and-wheels/tusk-dsport%C2%AE-adventure-tire-p?v=18238",
       "tuttio-soleil01": "Not compatible with this bike.",
-      "stark-vargex": "Only the 21\" diameter matches; tire sizes 90/90-21 vs stock front 80/100-21 - verify before buying (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists 90/90-21 front and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex). This tire's 90/90-21 matches that front size, but our Nov 12 source listed an 80/100-21 front, so the stock size is in conflict - verify your bike's tire before buying (checked 2026-11-28)",
       "altis-sigma": "Not compatible with this bike.",
       "ultrabee-21kw": "Only the 18\" diameter matches; tire sizes 120/90-18, 130/90-18, 140/80-18 vs stock rear 100/90-18 - verify before buying (checked 2026-11-12)",
       "yvolt-surge-v": "Only the 18\" diameter matches; tire sizes 120/90-18, 130/90-18, 140/80-18 vs stock rear 100/90-18 - verify before buying (checked 2026-11-12)",
@@ -187637,7 +187637,7 @@
       "yozma-in10": "no_fit",
       "yozma-in10-pro": "no_fit",
       "tuttio-soleil01": "confirmed",
-      "stark-vargex": "confirmed",
+      "stark-vargex": "likely_verify",
       "altis-sigma": "confirmed",
       "ultrabee-21kw": "likely_verify",
       "ultrabee-hd": "unknown",
@@ -187700,7 +187700,7 @@
       "yozma-in10": "Single-size 70/100-19 front tire; no 14in or 12in size for the IN10 (stock 14in/12in wheels). The old diameter-match confirm was wrong. (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k785-millville-ii-front-tire",
       "yozma-in10-pro": "Single-size 70/100-19 front tire; no 17in or 14in size for the IN10 Pro (stock 17in/14in wheels). The old diameter-match confirm was wrong. (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k785-millville-ii-front-tire",
       "tuttio-soleil01": "Full size 60/100-14 exactly matches the stock front tire on the tuttio-soleil01 (spec: https://tuttiosport.com/products/tuttio-soleil01-with-headlight-electric-bike) (checked 2026-11-12)",
-      "stark-vargex": "Full size 80/100-21 exactly matches the stock front tire on the stark-vargex (spec: https://www.starkfuture.com/en-us/varg-ex) (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists a 90/90-21 stock front tire and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); this tire's 80/100-21 front size is not an exact stock match, so it is no longer listed as a confirmed fit. Verify your bike's tire size before buying (checked 2026-11-28)",
       "altis-sigma": "Full size 70/100-19 exactly matches the stock front tire on the altis-sigma (spec: https://www.altispowersports.com/products/altis-sigma) (checked 2026-11-12)",
       "ultrabee-21kw": "No variant in stock size (80/100-19 F, 100/90-18 R); diameter-only match not accepted. (checked Nov 11, 2026)",
       "yvolt-surge-v": "Only the 19\" diameter matches; tire sizes 100/90-19, 110/90-19, 120/80-19, 70/100-19 vs stock front 80/100-19 - verify before buying (checked 2026-11-12)",
@@ -187887,7 +187887,7 @@
       "yozma-in10": "confirmed",
       "yozma-in10-pro": "confirmed",
       "tuttio-soleil01": "confirmed",
-      "stark-vargex": "confirmed",
+      "stark-vargex": "likely_verify",
       "altis-sigma": "confirmed",
       "ultrabee-21kw": "likely_verify",
       "ultrabee-hd": "unknown",
@@ -187934,7 +187934,7 @@
       "komodo": "Talaria lists two tire setups (70/100-21 / 90/100-18 and 80/100-21 / 110/90-18) - verify before buying (checked 2026-11-12)",
       "bonnell-805rx": "CCW lists 80/100-21, 100/100-18 and 110/100-18 (stock sizes) for the Bonnell 805 RX (checked Nov 5, 2026)",
       "storm-bee": "Full size 80/100-21 exactly matches the stock front tire on the storm-bee (spec: https://surron.ca/fr/pages/storm-bee) (checked 2026-11-12)",
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "rawrr-mantis-72v": "Full size 70/100-19 exactly matches the stock front tire on the rawrr-mantis-72v (spec: https://rawrrmantis.com/products/rawrr-mantis-72v) (checked 2026-11-12)",
       "rawrr-mantis-x-pro": "Full size 70/100-19 exactly matches the stock front tire on the rawrr-mantis-x-pro (spec: https://rawrrmantis.com/products/rawrr-mantis-electric-motorcycle-mantis-x-pro) (checked 2026-11-12)",
@@ -187950,7 +187950,7 @@
       "yozma-in10": "CCW search-by-bike (YZI10 tag) lists this part for the Yozma IN10; offers 60/100-14 front and 80/100-12 rear, both IN10 stock sizes. (checked 2026-11-11)",
       "yozma-in10-pro": "CCW search-by-bike (YZI10P tag) lists this part for the Yozma IN10 Pro; offers 70/100-17 and 90/100-14, both IN10 Pro stock sizes. (checked 2026-11-11)",
       "tuttio-soleil01": "Full size 60/100-14 exactly matches the stock front tire on the tuttio-soleil01 (spec: https://tuttiosport.com/products/tuttio-soleil01-with-headlight-electric-bike) (checked 2026-11-12)",
-      "stark-vargex": "Full size 80/100-21 exactly matches the stock front tire on the stark-vargex (spec: https://www.starkfuture.com/en-us/varg-ex) (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists a 90/90-21 stock front tire and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); this tire's 80/100-21 front size is not an exact stock match, so it is no longer listed as a confirmed fit. Verify your bike's tire size before buying (checked 2026-11-28)",
       "altis-sigma": "Full size 70/100-19 exactly matches the stock front tire on the altis-sigma (spec: https://www.altispowersports.com/products/altis-sigma) (checked 2026-11-12)",
       "ultrabee-21kw": "No variant in stock size (80/100-19 F, 100/90-18 R); diameter-only match not accepted. (checked Nov 11, 2026)",
       "yvolt-surge-v": "Only the 19\" diameter matches; tire sizes 100/90-19, 110/90-19, 120/80-19, 120/90-19, 70/100-19 vs stock front 80/100-19 - verify before buying (checked 2026-11-12)",
@@ -188008,7 +188008,7 @@
       "yozma-in10": "unknown",
       "yozma-in10-pro": "unknown",
       "tuttio-soleil01": "unknown",
-      "stark-vargex": "confirmed",
+      "stark-vargex": "likely_verify",
       "altis-sigma": "likely_verify",
       "ultrabee-21kw": "likely_verify",
       "ultrabee-hd": "unknown",
@@ -188062,7 +188062,7 @@
       "rawrr-mantis-x": "Only the 19\" diameter matches; tire sizes 100/90-19, 110/90-19, 120/80-19 vs stock front 70/100-19 - verify before buying (checked 2026-11-12)",
       "falcon-pro": "Only the 19\" diameter matches; tire sizes 100/90-19, 110/90-19, 120/80-19 vs stock front 70/100-19 - verify before buying (checked 2026-11-12)",
       "falcon-gt": "Only the 19\" diameter matches; tire sizes 100/90-19, 110/90-19, 120/80-19 vs stock front 70/100-19 - verify before buying (checked 2026-11-12)",
-      "stark-vargex": "Full size 80/100-21 exactly matches the stock front tire on the stark-vargex (spec: https://www.starkfuture.com/en-us/varg-ex) (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists a 90/90-21 stock front tire and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); this tire's 80/100-21 front size is not an exact stock match, so it is no longer listed as a confirmed fit. Verify your bike's tire size before buying (checked 2026-11-28)",
       "altis-sigma": "Only the 19\" diameter matches; tire sizes 100/90-19, 110/90-19, 120/80-19 vs stock front 70/100-19 - verify before buying (checked 2026-11-12)",
       "ultrabee-21kw": "Only the 19\" diameter matches; tire sizes 100/90-19, 110/90-19, 120/80-19 vs stock front 80/100-19 - verify before buying (checked 2026-11-12)",
       "yvolt-surge-v": "Only the 19\" diameter matches; tire sizes 100/90-19, 110/90-19, 120/80-19 vs stock front 80/100-19 - verify before buying (checked 2026-11-12)",
@@ -188113,7 +188113,7 @@
       "yozma-in10": "confirmed",
       "yozma-in10-pro": "confirmed",
       "tuttio-soleil01": "confirmed",
-      "stark-vargex": "confirmed",
+      "stark-vargex": "likely_verify",
       "altis-sigma": "confirmed",
       "ultrabee-21kw": "likely_verify",
       "ultrabee-hd": "unknown",
@@ -188176,7 +188176,7 @@
       "yozma-in10": "Offers Front 60/100-14 and Rear 80/100-12, both Yozma IN10 stock sizes (stock 14in/12in wheels). (checked 2026-11-11)",
       "yozma-in10-pro": "Offers Front 70/100-17 and Rear 90/100-14, both Yozma IN10 Pro stock sizes (stock 17in/14in wheels). (checked 2026-11-11)",
       "tuttio-soleil01": "Full size 60/100-14 exactly matches the stock front tire on the tuttio-soleil01 (spec: https://tuttiosport.com/products/tuttio-soleil01-with-headlight-electric-bike) (checked 2026-11-12)",
-      "stark-vargex": "Full size 80/100-21 exactly matches the stock front tire on the stark-vargex (spec: https://www.starkfuture.com/en-us/varg-ex) (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists a 90/90-21 stock front tire and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); this tire's 80/100-21 front size is not an exact stock match, so it is no longer listed as a confirmed fit. Verify your bike's tire size before buying (checked 2026-11-28)",
       "altis-sigma": "Full size 70/100-19 exactly matches the stock front tire on the altis-sigma (spec: https://www.altispowersports.com/products/altis-sigma) (checked 2026-11-12)",
       "ultrabee-21kw": "Only the 19\" diameter matches; tire sizes 100/90-19, 110/85-19, 110/90-19, 120/80-19, 120/90-19, 70/100-19 vs stock front 80/100-19 - verify before buying (checked 2026-11-12)",
       "yvolt-surge-v": "Only the 19\" diameter matches; tire sizes 100/90-19, 110/85-19, 110/90-19, 120/80-19, 120/90-19, 70/100-19 vs stock front 80/100-19 - verify before buying (checked 2026-11-12)",
@@ -188233,7 +188233,7 @@
       "yozma-in10": "likely_verify",
       "yozma-in10-pro": "likely_verify",
       "tuttio-soleil01": "confirmed",
-      "stark-vargex": "confirmed",
+      "stark-vargex": "likely_verify",
       "altis-sigma": "confirmed",
       "ultrabee-21kw": "likely_verify",
       "ultrabee-hd": "unknown",
@@ -188296,7 +188296,7 @@
       "yozma-in10": "No published full tire sizes for the IN10 on file (14in front / 12in rear only). The K760 does come in 60/100-14 and 80/100-12 (RevZilla), so the wheel diameters match - verify the exact size before buying. Replaces the old \"no 14in or 12in size\" not_compatible, which only looked at CCW (checked 2026-11-26).",
       "yozma-in10-pro": "No published full tire sizes for the IN10 Pro on file (17in front / 14in rear only). The K760 comes in 70/100-17 front and 90/100-14 rear sizes, so the wheel diameters match - verify the exact size before buying (checked 2026-11-26).",
       "tuttio-soleil01": "Rear: Kenda lists the K760 in 80/100-12 REAR, the exact stock rear size (stock 60/100-14 front / 80/100-12 rear), sold by RevZilla. Kenda also lists a 60/100-14 FRONT, but RevZilla labels that size \"Rear\", so use this listing for the rear tire (checked 2026-11-26).",
-      "stark-vargex": "Full size 80/100-21 exactly matches the stock front tire on the stark-vargex (spec: https://www.starkfuture.com/en-us/varg-ex) (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists a 90/90-21 stock front tire and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); this tire's 80/100-21 front size is not an exact stock match, so it is no longer listed as a confirmed fit. Verify your bike's tire size before buying (checked 2026-11-28)",
       "altis-sigma": "Full size 70/100-19 exactly matches the stock front tire on the altis-sigma (spec: https://www.altispowersports.com/products/altis-sigma) (checked 2026-11-12)",
       "ultrabee-21kw": "No variant in stock size (80/100-19 F, 100/90-18 R); diameter-only match not accepted. (checked Nov 11, 2026)",
       "yvolt-surge-v": "Only the 19\" diameter matches; tire sizes 100/90-19, 110/90-19, 120/90-19, 70/100-19 vs stock front 80/100-19 - verify before buying (checked 2026-11-12)",
@@ -188359,7 +188359,7 @@
       "yozma-in10": "no_fit",
       "yozma-in10-pro": "no_fit",
       "tuttio-soleil01": "no_fit",
-      "stark-vargex": "confirmed",
+      "stark-vargex": "likely_verify",
       "altis-sigma": "no_fit",
       "ultrabee-21kw": "likely_verify",
       "ultrabee-hd": "unknown",
@@ -188422,7 +188422,7 @@
       "yozma-in10": "Not compatible with this bike.",
       "yozma-in10-pro": "Not compatible with this bike.",
       "tuttio-soleil01": "Not compatible with this bike.",
-      "stark-vargex": "Full size 80/100-21 exactly matches the stock front tire on the stark-vargex (spec: https://www.starkfuture.com/en-us/varg-ex) (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists a 90/90-21 stock front tire and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); this tire's 80/100-21 front size is not an exact stock match, so it is no longer listed as a confirmed fit. Verify your bike's tire size before buying (checked 2026-11-28)",
       "altis-sigma": "CCW carries this tire but does not list it for the Altis Sigma, and it is not the exact stock front size (70/100-19). Wheel-diameter match alone removed (checked 2026-11-12)",
       "ultrabee-21kw": "No variant in stock size (80/100-19 F, 100/90-18 R); diameter-only match not accepted. (checked Nov 11, 2026)",
       "yvolt-surge-v": "Only the 19\" diameter matches; tire sizes 100/90-19, 110/90-19, 120/80-19 vs stock front 80/100-19 - verify before buying (checked 2026-11-12)",
@@ -188484,7 +188484,7 @@
       "yozma-in10": "no_fit",
       "yozma-in10-pro": "confirmed",
       "tuttio-soleil01": "likely_verify",
-      "stark-vargex": "confirmed",
+      "stark-vargex": "likely_verify",
       "altis-sigma": "likely_verify",
       "ultrabee-21kw": "likely_verify",
       "ultrabee-hd": "unknown",
@@ -188547,7 +188547,7 @@
       "yozma-in10": "No 14in front or 12in rear size offered (Front 80/100-21, 70/100-17; Rear 110/100-18, 110/90-19, 120/80-19, 90/100-14); nothing fits the IN10 stock 14in/12in wheels. The old diameter-match confirm was wrong. (checked 2026-11-11). Live URL https://www.revzilla.com/motorcycle/maxxis-maxxcross-mx-si-tires?facet_ids[]=1010",
       "yozma-in10-pro": "Offers Front 70/100-17 and Rear 90/100-14, both Yozma IN10 Pro stock sizes (stock 17in/14in wheels). (checked 2026-11-11)",
       "tuttio-soleil01": "Only the 14\" diameter matches; tire sizes 90/100-14 vs stock front 60/100-14 - verify before buying (checked 2026-11-12)",
-      "stark-vargex": "Full size 80/100-21 exactly matches the stock front tire on the stark-vargex (spec: https://www.starkfuture.com/en-us/varg-ex) (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists a 90/90-21 stock front tire and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); this tire's 80/100-21 front size is not an exact stock match, so it is no longer listed as a confirmed fit. Verify your bike's tire size before buying (checked 2026-11-28)",
       "altis-sigma": "The 70/100-19 is sold as a REAR size (CCW \"Maxxcross Intermediate Rear Tire\"; RevZilla lists 70/100-19 under rear), so it does not match the Sigma 70/100-19 FRONT by position; no 90/100-18 rear size (Altis: 70/100-19 front, 90/100-18 rear) - verify (checked 2026-11-26).",
       "ultrabee-21kw": "No variant in stock size (80/100-19 F, 100/90-18 R); diameter-only match not accepted. (checked Nov 11, 2026)",
       "yvolt-surge-v": "Only the 19\" diameter matches; tire sizes 110/90-19, 120/80-19, 70/100-19 vs stock front 80/100-19 - verify before buying (checked 2026-11-12)",
@@ -188672,7 +188672,7 @@
       "yozma-in10": "Not compatible with this bike.",
       "yozma-in10-pro": "Not compatible with this bike.",
       "tuttio-soleil01": "Not compatible with this bike.",
-      "stark-vargex": "Stark lists more than one stock rear tire (XC 120/100-18, enduro 140/80-18) - verify before buying (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists stock tires 90/90-21 front and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); compare this tire's size with yours before buying - verify (checked 2026-11-28)",
       "altis-sigma": "CCW carries this tire but does not list it for the Altis Sigma, and it is not the exact stock rear size. Wheel-diameter match alone removed (checked 2026-11-12)",
       "ultrabee-21kw": "No variant in stock size (80/100-19 F, 100/90-18 R); diameter-only match not accepted. (checked Nov 11, 2026)",
       "yvolt-surge-v": "Only the 18\" diameter matches; tire sizes 110/80-18, 120/80-18, 130/80-18, 140/80-18 vs stock rear 100/90-18 - verify before buying (checked 2026-11-12)",
@@ -189234,7 +189234,7 @@
       "komodo": "Talaria lists two tire setups (70/100-21 / 90/100-18 and 80/100-21 / 110/90-18) - verify before buying (checked 2026-11-12)",
       "bonnell-805rx": "CCW lists the 80/100-21 variant (stock front size) for the Bonnell 805 RX (checked Nov 5, 2026). All variants currently unavailable.",
       "storm-bee": "Only the 18\" diameter matches; tire sizes 90/100-18 vs stock rear 100/90-18 - verify before buying (checked 2026-11-12)",
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "rawrr-mantis-72v": "Full size 70/100-19 exactly matches the stock front tire on the rawrr-mantis-72v (spec: https://rawrrmantis.com/products/rawrr-mantis-72v) (checked 2026-11-12)",
       "rawrr-mantis-x-pro": "Full size 70/100-19 exactly matches the stock front tire on the rawrr-mantis-x-pro (spec: https://rawrrmantis.com/products/rawrr-mantis-electric-motorcycle-mantis-x-pro) (checked 2026-11-12)",
@@ -189250,7 +189250,7 @@
       "yozma-in10": "Not compatible with this bike.",
       "yozma-in10-pro": "Not compatible with this bike.",
       "tuttio-soleil01": "Not compatible with this bike.",
-      "stark-vargex": "Stark lists more than one stock rear tire (XC 120/100-18, enduro 140/80-18) - verify before buying (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists stock tires 90/90-21 front and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); compare this tire's size with yours before buying - verify (checked 2026-11-28)",
       "altis-sigma": "Full size 70/100-19 exactly matches the stock front tire on the altis-sigma (spec: https://www.altispowersports.com/products/altis-sigma) (checked 2026-11-12)",
       "ultrabee-21kw": "No variant in stock size (80/100-19 F, 100/90-18 R); diameter-only match not accepted. (checked Nov 11, 2026)",
       "yvolt-surge-v": "Only the 19\" diameter matches; tire sizes 70/100-19 vs stock front 80/100-19 - verify before buying (checked 2026-11-12)",
@@ -189490,7 +189490,7 @@
       "yozma-in10": "Not compatible with this bike.",
       "yozma-in10-pro": "Not compatible with this bike.",
       "tuttio-soleil01": "Not compatible with this bike.",
-      "stark-vargex": "Stark lists more than one stock rear tire (XC 120/100-18, enduro 140/80-18) - verify before buying (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists stock tires 90/90-21 front and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); compare this tire's size with yours before buying - verify (checked 2026-11-28)",
       "altis-sigma": "Not compatible with this bike.",
       "ultrabee-21kw": "No variant in stock size (80/100-19 F, 100/90-18 R); diameter-only match not accepted. (checked Nov 11, 2026)",
       "yvolt-surge-v": "Only the 18\" diameter matches; tire sizes 100/100-18 vs stock rear 100/90-18 - verify before buying (checked 2026-11-12)",
@@ -189590,7 +189590,7 @@
       "komodo": "Not compatible with this bike.",
       "bonnell-805rx": "Not compatible with this bike.",
       "storm-bee": "Not compatible with this bike.",
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "rawrr-mantis-72v": "Full size 70/100-19 exactly matches the stock front tire on the rawrr-mantis-72v (spec: https://rawrrmantis.com/products/rawrr-mantis-72v) (checked 2026-11-12)",
       "rawrr-mantis-x-pro": "Full size 70/100-19 exactly matches the stock front tire on the rawrr-mantis-x-pro (spec: https://rawrrmantis.com/products/rawrr-mantis-electric-motorcycle-mantis-x-pro) (checked 2026-11-12)",
@@ -189660,7 +189660,7 @@
       "yozma-in10": "confirmed",
       "yozma-in10-pro": "confirmed",
       "tuttio-soleil01": "confirmed",
-      "stark-vargex": "confirmed",
+      "stark-vargex": "likely_verify",
       "altis-sigma": "confirmed",
       "ultrabee-21kw": "likely_verify",
       "ultrabee-hd": "unknown",
@@ -189707,7 +189707,7 @@
       "komodo": "Talaria lists two tire setups (70/100-21 / 90/100-18 and 80/100-21 / 110/90-18) - verify before buying (checked 2026-11-12)",
       "bonnell-805rx": "CCW lists the 80/100-21 variant (stock front size) for the Bonnell 805 RX (checked Nov 5, 2026)",
       "storm-bee": "Full size 80/100-21 exactly matches the stock front tire on the storm-bee (spec: https://surron.ca/fr/pages/storm-bee) (checked 2026-11-12)",
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "rawrr-mantis-72v": "Full size 70/100-19 exactly matches the stock front tire on the rawrr-mantis-72v (spec: https://rawrrmantis.com/products/rawrr-mantis-72v) (checked 2026-11-12)",
       "rawrr-mantis-x-pro": "Full size 70/100-19 exactly matches the stock front tire on the rawrr-mantis-x-pro (spec: https://rawrrmantis.com/products/rawrr-mantis-electric-motorcycle-mantis-x-pro) (checked 2026-11-12)",
@@ -189723,7 +189723,7 @@
       "yozma-in10": "CCW offers 60/100-14, the Yozma IN10 stock front size (stock 14in/12in wheels, 60/100-14 front / 80/100-12 rear). (checked 2026-11-11)",
       "yozma-in10-pro": "CCW offers 70/100-17, the Yozma IN10 Pro stock front size (stock 17in/14in wheels, 70/100-17 front / 90/100-14 rear). Front tire. (checked 2026-11-11)",
       "tuttio-soleil01": "Full size 60/100-14 exactly matches the stock front tire on the tuttio-soleil01 (spec: https://tuttiosport.com/products/tuttio-soleil01-with-headlight-electric-bike) (checked 2026-11-12)",
-      "stark-vargex": "Full size 80/100-21 exactly matches the stock front tire on the stark-vargex (spec: https://www.starkfuture.com/en-us/varg-ex) (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists a 90/90-21 stock front tire and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); this tire's 80/100-21 front size is not an exact stock match, so it is no longer listed as a confirmed fit. Verify your bike's tire size before buying (checked 2026-11-28)",
       "altis-sigma": "Full size 70/100-19 exactly matches the stock front tire on the altis-sigma (spec: https://www.altispowersports.com/products/altis-sigma) (checked 2026-11-12)",
       "ultrabee-21kw": "No variant in stock size (80/100-19 F, 100/90-18 R); diameter-only match not accepted. (checked Nov 11, 2026)",
       "yvolt-surge-v": "Only the 19\" diameter matches; tire sizes 70/100-19 vs stock front 80/100-19 - verify before buying (checked 2026-11-12)",
@@ -190587,7 +190587,7 @@
       "yozma-in10": "no_fit",
       "yozma-in10-pro": "no_fit",
       "tuttio-soleil01": "no_fit",
-      "stark-vargex": "confirmed",
+      "stark-vargex": "likely_verify",
       "altis-sigma": "confirmed",
       "ultrabee-21kw": "likely_verify",
       "ultrabee-hd": "unknown",
@@ -190634,7 +190634,7 @@
       "komodo": "Talaria lists two tire setups (70/100-21 / 90/100-18 and 80/100-21 / 110/90-18) - verify before buying (checked 2026-11-12)",
       "bonnell-805rx": "CCW lists the 80/100-21 variant (stock front size) for the Bonnell 805 RX (checked Nov 5, 2026)",
       "storm-bee": "Full size 80/100-21 exactly matches the stock front tire on the storm-bee (spec: https://surron.ca/fr/pages/storm-bee) (checked 2026-11-12)",
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "rawrr-mantis-72v": "Full size 70/100-19 exactly matches the stock front tire on the rawrr-mantis-72v (spec: https://rawrrmantis.com/products/rawrr-mantis-72v) (checked 2026-11-12)",
       "rawrr-mantis-x-pro": "Full size 70/100-19 exactly matches the stock front tire on the rawrr-mantis-x-pro (spec: https://rawrrmantis.com/products/rawrr-mantis-electric-motorcycle-mantis-x-pro) (checked 2026-11-12)",
@@ -190650,7 +190650,7 @@
       "yozma-in10": "Not compatible with this bike.",
       "yozma-in10-pro": "Not compatible with this bike.",
       "tuttio-soleil01": "Not compatible with this bike.",
-      "stark-vargex": "Full size 80/100-21 exactly matches the stock front tire on the stark-vargex (spec: https://www.starkfuture.com/en-us/varg-ex) (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists a 90/90-21 stock front tire and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); this tire's 80/100-21 front size is not an exact stock match, so it is no longer listed as a confirmed fit. Verify your bike's tire size before buying (checked 2026-11-28)",
       "altis-sigma": "Full size 70/100-19 exactly matches the stock front tire on the altis-sigma (spec: https://www.altispowersports.com/products/altis-sigma) (checked 2026-11-12)",
       "ultrabee-21kw": "No variant in stock size (80/100-19 F, 100/90-18 R); diameter-only match not accepted. (checked Nov 11, 2026)",
       "yvolt-surge-v": "Only the 19\" diameter matches; tire sizes 100/90-19, 70/100-19 vs stock front 80/100-19 - verify before buying (checked 2026-11-12)",
@@ -190771,7 +190771,7 @@
       "yozma-in10": "CCW search-by-bike (YZI10 tag) lists this part for the Yozma IN10; offers 2.75x14 front and 3.00x12 rear for the stock 14in/12in wheels. (checked 2026-11-11)",
       "yozma-in10-pro": "CCW search-by-bike (YZI10P tag) lists this part for the Yozma IN10 Pro; front-or-rear trials tire, offers 2.75x17 (= 70/100-17 stock front) and 2.75x14. (checked 2026-11-11)",
       "tuttio-soleil01": "Only the 14\" diameter matches; tire sizes 2.75-14 vs stock front 60/100-14 - verify before buying (checked 2026-11-12)",
-      "stark-vargex": "Only the 21\" diameter matches; tire sizes 2.75-21, 3.00-21 vs stock front 80/100-21 - verify before buying (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists stock tires 90/90-21 front and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); compare this tire's size with yours before buying - verify (checked 2026-11-28)",
       "altis-sigma": "Only the 19\" diameter matches; tire sizes 2.75-19, 3.50-19 vs stock front 70/100-19 - verify before buying (checked 2026-11-12)",
       "ultrabee-21kw": "No variant in stock size (80/100-19 F, 100/90-18 R); diameter-only match not accepted. (checked Nov 11, 2026)",
       "yvolt-surge-v": "Only the 19\" diameter matches; tire sizes 2.75-19, 3.50-19 vs stock front 80/100-19 - verify before buying (checked 2026-11-12)",
@@ -190890,7 +190890,7 @@
       "yozma-in10": "Not compatible with this bike.",
       "yozma-in10-pro": "Not compatible with this bike.",
       "tuttio-soleil01": "Not compatible with this bike.",
-      "stark-vargex": "Stark lists more than one stock rear tire (XC 120/100-18, enduro 140/80-18) - verify before buying (checked 2026-11-12)",
+      "stark-vargex": "Stark's current Varg EX page lists stock tires 90/90-21 front and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); compare this tire's size with yours before buying - verify (checked 2026-11-28)",
       "altis-sigma": "Not compatible with this bike.",
       "ultrabee-21kw": "No variant in stock size (80/100-19 F, 100/90-18 R); diameter-only match not accepted. (checked Nov 11, 2026)",
       "yvolt-surge-v": "Only the 18\" diameter matches; tire sizes 110/100-18 vs stock rear 100/90-18 - verify before buying (checked 2026-11-12)",
@@ -192352,7 +192352,7 @@
      },
      "why": {
       "bonnell-805rx": "Seller listing names the Bonnell 805 RX (checked Nov 5, 2026). Stock-size variant(s): 80/100-21.",
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "supermach-sm01": "WEAK: SM01 spec sheet lists 80/100-19 for both front and rear - confirm rear size — Exact stock front size 80/100-19 (stock spec: https://www.supermach.com/products/sm01-6000-electric-off-road-vehicle). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
@@ -192561,7 +192561,7 @@
       "yozma-in10": "confirmed",
       "yozma-in10-pro": "confirmed",
       "tuttio-soleil01": "unknown",
-      "stark-vargex": "confirmed",
+      "stark-vargex": "likely_verify",
       "altis-sigma": "likely_verify",
       "ultrabee-21kw": "likely_verify",
       "ultrabee-hd": "unknown",
@@ -192596,7 +192596,7 @@
      },
      "why": {
       "bonnell-805rx": "Seller listing names the Bonnell 805 RX (checked Nov 5, 2026). Stock-size variant(s): 80/100-21.",
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "rawrr-mantis-72v": "CCW search-by-bike (Rawrr Mantis collection) lists this part for the Rawrr Mantis; offers 70/100-19, the exact stock front size (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/dunlop-mx54-geomax-soft-int-terrain-tires",
       "rawrr-mantis-x-pro": "CCW search-by-bike (Mantis X Pro tag) lists this part for the Rawrr Mantis X Pro (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/dunlop-mx54-geomax-soft-int-terrain-tires Stock-size variant(s): 70/100-19, 70/100-17.",
@@ -192607,7 +192607,7 @@
       "rtr-alpha": "CCW search-by-bike (ETM RTR ALPHA tag) lists this part for the ETM RTR Alpha; offers the stock sizes 60/100-14 ($51.99) and 80/100-12 ($52.99), both in stock (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/dunlop-mx54-geomax-soft-int-terrain-tires",
       "yozma-in10": "CCW search-by-bike (YZI10 tag) lists this part for the Yozma IN10 (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/dunlop-mx54-geomax-soft-int-terrain-tires. Stock-size variant(s): 60/100-14 and 80/100-12.",
       "yozma-in10-pro": "CCW search-by-bike (YZI10P tag) lists this part for the Yozma IN10 Pro; offers 70/100-17 and 90/100-14, both IN10 Pro stock sizes (stock 17in/14in wheels, 70/100-17 front / 90/100-14 rear). (checked 2026-11-11)",
-      "stark-vargex": "CCW search-by-bike (Varg EX tag) lists this part for the Stark Varg EX; offers the stock 80/100-21 front size and a 120/90-18 rear (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/dunlop-mx54-geomax-soft-int-terrain-tires",
+      "stark-vargex": "Stark's current Varg EX page lists a 90/90-21 stock front tire and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); this tire's 80/100-21 front size is not an exact stock match, so it is no longer listed as a confirmed fit. CCW tags it for the Varg EX, but tags cover the Varg MX too. Verify your bike's tire size before buying (checked 2026-11-28)",
       "altis-sigma": "Altis Sigma wheels are 19in front with an 18in (Standard) or 16in (MX) rear per Altis; CCW does not name the Sigma - verify the tire size before buying (checked 2026-11-16).",
       "ultrabee-21kw": "No variant in stock size (80/100-19 F, 100/90-18 R); diameter-only match not accepted. (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock front size 70/100-19 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
@@ -192841,7 +192841,7 @@
       "yozma-in10": "unknown",
       "yozma-in10-pro": "unknown",
       "tuttio-soleil01": "unknown",
-      "stark-vargex": "confirmed",
+      "stark-vargex": "likely_verify",
       "altis-sigma": "likely_verify",
       "ultrabee-21kw": "likely_verify",
       "ultrabee-hd": "unknown",
@@ -192877,7 +192877,7 @@
      "why": {
       "bonnell-805rx": "Seller listing names the Bonnell 805 RX (checked Nov 5, 2026). Stock-size variant(s): 80/100-21.",
       "storm-bee": "CCW search-by-bike (SURST tag) lists this part for the Sur-Ron Storm Bee F; 80/100-21 is the exact stock front size (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k775-washougal-ii-front-tire",
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "rawrr-mantis-72v": "CCW search-by-bike (Rawrr Mantis collection) lists this part for the Rawrr Mantis; offers 70/100-19, the exact stock front size (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k775-washougal-ii-front-tire",
       "rawrr-mantis-x-pro": "CCW search-by-bike (Mantis X Pro tag) lists this part for the Rawrr Mantis X Pro (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k775-washougal-ii-front-tire Stock-size variant(s): 70/100-19.",
@@ -192886,7 +192886,7 @@
       "rtr-lite": "CCW search-by-bike (ETM RTR LITE tag) lists this part for the ETM RTR Lite, but no stock-size variant is sold - verify fit/size before buying (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k775-washougal-ii-front-tire. Tire sizes 16/19/21 only; no 14in/12in variant.",
       "rtr-sport": "No 14\"/12\" sizes; stock wheels are 14\"/12\" (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k775-washougal-ii-front-tire",
       "rtr-alpha": "No 14\"/12\" sizes; stock wheels are 14\"/12\" (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k775-washougal-ii-front-tire",
-      "stark-vargex": "CCW search-by-bike (Varg EX tag) lists this part for the Stark Varg EX; offers the stock 80/100-21 front size (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k775-washougal-ii-front-tire",
+      "stark-vargex": "Stark's current Varg EX page lists a 90/90-21 stock front tire and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); this tire's 80/100-21 front size is not an exact stock match, so it is no longer listed as a confirmed fit. CCW tags it for the Varg EX, but tags cover the Varg MX too. Verify your bike's tire size before buying (checked 2026-11-28)",
       "altis-sigma": "70/100-19 and 100/90-19 variants available (stock 19-inch front wheel); CCW does not name the Altis Sigma - verify (checked 2026-11-11)",
       "ultrabee-21kw": "No variant in stock size (80/100-19 F, 100/90-18 R); diameter-only match not accepted. (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock front size 70/100-19 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
@@ -193356,7 +193356,7 @@
      },
      "why": {
       "bonnell-805rx": "Seller listing names the Bonnell 805 RX (checked Nov 5, 2026). Stock-size variant(s): 110/100-18, 80/100-21.",
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -193522,7 +193522,7 @@
      },
      "why": {
       "bonnell-805rx": "Seller listing names the Bonnell 805 RX (checked Nov 5, 2026)",
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -194004,7 +194004,7 @@
       "yozma-in10": "unknown",
       "yozma-in10-pro": "unknown",
       "tuttio-soleil01": "unknown",
-      "stark-vargex": "confirmed",
+      "stark-vargex": "likely_verify",
       "altis-sigma": "unknown",
       "ultrabee-21kw": "likely_verify",
       "ultrabee-hd": "unknown",
@@ -194040,7 +194040,7 @@
      "why": {
       "bonnell-805rx": "Seller listing names the Bonnell 805 RX (checked Nov 5, 2026). Stock-size variant(s): 80/100-21.",
       "storm-bee": "CCW search-by-bike (SURST tag) lists this part for the Sur-Ron Storm Bee F; 80/100-21 is the exact stock front size (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k774-ibex-hybrid-sticky-front-tire",
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "rawrr-mantis-72v": "No 19\" sizes (variants are 80/100-21, 90/100-16, 90/100-14 only); stock wheels are 19\"/19\" (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k774-ibex-hybrid-sticky-front-tire",
       "rawrr-mantis-x-pro": "CCW search-by-bike (Mantis X Pro tag) lists this part, but no variant matches the stock tire sizes (70/100-19 front, 2.75-17 rear) - verify before buying (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k774-ibex-hybrid-sticky-front-tire",
@@ -194048,7 +194048,7 @@
       "rtr-lite": "CCW search-by-bike (ETM RTR LITE tag) lists this part for the ETM RTR Lite, but no stock-size variant is sold - verify fit/size before buying (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k774-ibex-hybrid-sticky-front-tire. 90/100-14 is a front-diameter match only (stock front 60/100-14); no exact stock size.",
       "rtr-sport": "CCW search-by-bike (ETM RTR SPORT tag) lists this part for the ETM RTR Sport; the 90/100-14 variant fits the stock 14\" front wheel (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k774-ibex-hybrid-sticky-front-tire",
       "rtr-alpha": "CCW search-by-bike (ETM RTR ALPHA tag) lists this part for the ETM RTR Alpha; the 90/100-14 variant fits the stock 14\" front wheel but is not the stock 60/100-14 size - verify width/clearance before buying (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k774-ibex-hybrid-sticky-front-tire",
-      "stark-vargex": "CCW search-by-bike (Varg EX tag) lists this part for the Stark Varg EX; offers the stock 80/100-21 front size (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k774-ibex-hybrid-sticky-front-tire",
+      "stark-vargex": "Stark's current Varg EX page lists a 90/90-21 stock front tire and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); this tire's 80/100-21 front size is not an exact stock match, so it is no longer listed as a confirmed fit. CCW tags it for the Varg EX, but tags cover the Varg MX too. Verify your bike's tire size before buying (checked 2026-11-28)",
       "ultrabee-21kw": "No variant in stock size (80/100-19 F, 100/90-18 R); diameter-only match not accepted. (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock rear size 90/100-16 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
       "zero-xe": "CCW tags it ZXE; 80/100-21 front fits the stock 21in front wheel but is wider than the stock 70/100-21 (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/kenda-k774-ibex-hybrid-sticky-front-tire",
@@ -195213,7 +195213,7 @@
       "yozma-in10": "unknown",
       "yozma-in10-pro": "unknown",
       "tuttio-soleil01": "unknown",
-      "stark-vargex": "confirmed",
+      "stark-vargex": "likely_verify",
       "altis-sigma": "unknown",
       "ultrabee-21kw": "unknown",
       "ultrabee-hd": "unknown",
@@ -195247,9 +195247,9 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
-      "stark-vargex": "CCW description: Perfect for the Stark Varg; offers the stock 80/100-21 front size and a 120/90-18 rear (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/michelin-starcross-6-medium-hard-terrain-tire",
+      "stark-vargex": "Stark's current Varg EX page lists a 90/90-21 stock front tire and 140/80-18 rear (https://starkfuture.com/products/stark-varg-ex); this tire's 80/100-21 front size is not an exact stock match, so it is no longer listed as a confirmed fit. CCW tags it for the Varg EX, but tags cover the Varg MX too. Verify your bike's tire size before buying (checked 2026-11-28)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
     },
@@ -195572,7 +195572,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -195734,7 +195734,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -195896,7 +195896,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)"
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)"
      }
     },
     {
@@ -196057,7 +196057,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock front size 70/100-19 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
@@ -196622,7 +196622,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -196704,7 +196704,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -196872,7 +196872,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -197275,7 +197275,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -197677,7 +197677,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -197919,7 +197919,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -198001,7 +198001,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -198243,7 +198243,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)"
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)"
      }
     },
     {
@@ -198549,7 +198549,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -198704,7 +198704,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -199028,7 +199028,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -199110,7 +199110,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -199192,7 +199192,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)"
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)"
      }
     },
     {
@@ -199272,7 +199272,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "supermach-sm62": "Exact stock rear size 90/100-16 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)"
      }
     },
@@ -199353,7 +199353,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock front size 70/100-19 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
@@ -199436,7 +199436,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -199518,7 +199518,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "supermach-sm62": "Exact stock rear size 90/100-16 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)"
      }
     },
@@ -199599,7 +199599,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock rear size 90/100-16 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)",
@@ -199843,7 +199843,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock front size 70/100-19 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)",
@@ -200008,7 +200008,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)"
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)"
      }
     },
     {
@@ -200088,7 +200088,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -200250,7 +200250,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -200332,7 +200332,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -200574,7 +200574,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -200656,7 +200656,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)"
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)"
      }
     },
     {
@@ -200736,7 +200736,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -200818,7 +200818,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)"
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)"
      }
     },
     {
@@ -200898,7 +200898,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)"
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)"
      }
     },
     {
@@ -201139,7 +201139,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)"
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)"
      }
     },
     {
@@ -201460,7 +201460,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -201623,7 +201623,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)"
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)"
      }
     },
     {
@@ -201865,7 +201865,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock front size 70/100-19 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)",
@@ -202189,7 +202189,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -202271,7 +202271,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -202353,7 +202353,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -202516,7 +202516,7 @@
      },
      "why": {
       "storm-bee": "Lithium Powersports lists it as the Sur-Ron Storm Bee OEM front tire; exact stock front size for the Storm Bee F (80/100-21 front, 100/90-18 rear) (checked Nov 28, 2026)",
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -202599,7 +202599,7 @@
      },
      "why": {
       "storm-bee": "Lithium Powersports lists it as the Sur-Ron Storm Bee OEM front tire; exact stock front size for the Storm Bee F (80/100-21 front, 100/90-18 rear) (checked Nov 28, 2026)",
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -203911,7 +203911,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock front size 70/100-19 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)",
@@ -203995,7 +203995,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock front size 70/100-19 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)",
@@ -204721,7 +204721,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)"
      }
@@ -205927,7 +205927,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock front size 70/100-19 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)",
@@ -206011,7 +206011,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock front size 70/100-19 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)",
@@ -206095,7 +206095,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock front size 70/100-19 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)",
@@ -206580,7 +206580,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock front size 70/100-19 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)",
@@ -206664,7 +206664,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock front size 80/100-21 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock front size 70/100-19 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)",
@@ -207071,7 +207071,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)"
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)"
      }
     },
     {
@@ -207151,7 +207151,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)"
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)"
      }
     },
     {
@@ -207231,7 +207231,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock front size 70/100-19 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)",
@@ -207395,7 +207395,7 @@
       "battMaxKw": null
      },
      "why": {
-      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/xd-pro). (checked Nov 11, 2026)",
+      "arctic-xd": "Exact stock rear size 120/90-18 (stock spec: https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro). (checked Nov 28, 2026)",
       "rerode-rx": "Exact stock front size 80/100-21 (stock spec: https://pinnedelectric.com/pages/rx). (checked Nov 11, 2026)",
       "supermach-sm62": "Exact stock front size 70/100-19 (stock spec: https://www.supermach.com/products/sm62-electric-dirt-bike). (checked Nov 11, 2026)",
       "altis-omega": "Exact stock front size 80/100-21 (stock spec: https://www.altispowersports.com/products/altis-omega). (checked Nov 11, 2026)",
