@@ -2635,6 +2635,456 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-return-spring-footpeg-right"
         }
       ]
+    },
+    {
+      "id": "onewheelcom-footpad-pint",
+      "name": "Footpads Pint",
+      "brand": "Onewheel",
+      "category": "pegs",
+      "price_usd": 120.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/footpad-pint",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/footpad-pint"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-footpad-pint.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 120.0,
+          "buy_url": "https://onewheel.com/products/footpad-pint"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-pint-x-front-flared-footpad",
+      "name": "Pint (X) Front Flared Footpad",
+      "brand": "Onewheel",
+      "category": "pegs",
+      "price_usd": 100.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/pint-x-front-flared-footpad",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/pint-x-front-flared-footpad"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-pint-x-front-flared-footpad.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 100.0,
+          "buy_url": "https://onewheel.com/products/pint-x-front-flared-footpad"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-pint-x-flared-footpad",
+      "name": "Pint (X) Rear Flared Footpad",
+      "brand": "Onewheel",
+      "category": "pegs",
+      "price_usd": 90.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/pint-x-flared-footpad",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/pint-x-flared-footpad"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-pint-x-flared-footpad.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 90.0,
+          "buy_url": "https://onewheel.com/products/pint-x-flared-footpad"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-pint-high-kick-footpad",
+      "name": "Pint (X) High Kick Footpad",
+      "brand": "Onewheel",
+      "category": "pegs",
+      "price_usd": 90.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/pint-high-kick-footpad",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/pint-high-kick-footpad"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-pint-high-kick-footpad.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 90.0,
+          "buy_url": "https://onewheel.com/products/pint-high-kick-footpad"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-wood-footpads-pint",
+      "name": "Surestance Pint",
+      "brand": "Onewheel",
+      "category": "pegs",
+      "price_usd": 140.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/wood-footpads-pint",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/wood-footpads-pint"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-wood-footpads-pint.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 140.0,
+          "buy_url": "https://onewheel.com/products/wood-footpads-pint"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-pint-fst-system-base-kit",
+      "name": "Pint FST System Base Kit",
+      "brand": "Onewheel",
+      "category": "pegs",
+      "price_usd": 300.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/pint-fst-system-base-kit",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/pint-fst-system-base-kit"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-pint-fst-system-base-kit.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 300.0,
+          "buy_url": "https://onewheel.com/products/pint-fst-system-base-kit"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-xr-classic-surestance-footpad",
+      "name": "XR Classic Surestance Footpad",
+      "brand": "Onewheel",
+      "category": "pegs",
+      "price_usd": 175.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/xr-classic-surestance-footpad",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/xr-classic-surestance-footpad"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-xr-classic-surestance-footpad.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 175.0,
+          "buy_url": "https://onewheel.com/products/xr-classic-surestance-footpad"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-lowboy-footpads",
+      "name": "GT Lowboy Footpads",
+      "brand": "Onewheel",
+      "category": "pegs",
+      "price_usd": 175.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/lowboy-footpads",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/lowboy-footpads"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-lowboy-footpads.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 175.0,
+          "buy_url": "https://onewheel.com/products/lowboy-footpads"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-gt-lowboy-flared-footpads",
+      "name": "GT Lowboy Flared Footpads",
+      "brand": "Onewheel",
+      "category": "pegs",
+      "price_usd": 185.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/gt-lowboy-flared-footpads",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/gt-lowboy-flared-footpads"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-gt-lowboy-flared-footpads.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 185.0,
+          "buy_url": "https://onewheel.com/products/gt-lowboy-flared-footpads"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-lowboy-wood-flared-footpads",
+      "name": "Lowboy Wood Flared Footpads",
+      "brand": "Onewheel",
+      "category": "pegs",
+      "price_usd": 225.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/lowboy-wood-flared-footpads",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/lowboy-wood-flared-footpads"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-lowboy-wood-flared-footpads.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 225.0,
+          "buy_url": "https://onewheel.com/products/lowboy-wood-flared-footpads"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-gt-flat-kick-footpads",
+      "name": "GT Flat Kick Footpads",
+      "brand": "Onewheel",
+      "category": "pegs",
+      "price_usd": 150.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/gt-flat-kick-footpads",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/gt-flat-kick-footpads"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-gt-flat-kick-footpads.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 150.0,
+          "buy_url": "https://onewheel.com/products/gt-flat-kick-footpads"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-gt-rear-footpad",
+      "name": "GT Rear Footpad",
+      "brand": "Onewheel",
+      "category": "pegs",
+      "price_usd": 100.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/gt-rear-footpad",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/gt-rear-footpad"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-gt-rear-footpad.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 100.0,
+          "buy_url": "https://onewheel.com/products/gt-rear-footpad"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-fst-system-footpads",
+      "name": "FST System Footpads",
+      "brand": "Onewheel",
+      "category": "pegs",
+      "price_usd": 250.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/fst-system-footpads",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/fst-system-footpads"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-fst-system-footpads.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 250.0,
+          "buy_url": "https://onewheel.com/products/fst-system-footpads"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-fst-system-base-kit",
+      "name": "FST System Base Kit",
+      "brand": "Onewheel",
+      "category": "pegs",
+      "price_usd": 300.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/fst-system-base-kit",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/fst-system-base-kit"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-fst-system-base-kit.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 300.0,
+          "buy_url": "https://onewheel.com/products/fst-system-base-kit"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-antic-footpegs",
+      "name": "Antic Footpegs",
+      "brand": "Antic",
+      "category": "pegs",
+      "price_usd": 50.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/antic-footpegs",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/antic-footpegs"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-antic-footpegs.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 50.0,
+          "buy_url": "https://anticbikes.com/products/antic-footpegs"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-antic-spiked-footpegs",
+      "name": "Antic Spiked Footpegs",
+      "brand": "Antic",
+      "category": "pegs",
+      "price_usd": 60.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/antic-spiked-footpegs",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/antic-spiked-footpegs"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-antic-spiked-footpegs.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 60.0,
+          "buy_url": "https://anticbikes.com/products/antic-spiked-footpegs"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-rear-pegs",
+      "name": "Antic Rear Pegs",
+      "brand": "Antic",
+      "category": "pegs",
+      "price_usd": 25.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/rear-pegs",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/rear-pegs"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-rear-pegs.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 25.0,
+          "buy_url": "https://anticbikes.com/products/rear-pegs"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-slider-pegs",
+      "name": "Antic Slider Pegs",
+      "brand": "Antic",
+      "category": "pegs",
+      "price_usd": 70.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/slider-pegs",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/slider-pegs"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-slider-pegs.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 70.0,
+          "buy_url": "https://anticbikes.com/products/slider-pegs"
+        }
+      ]
     }
   ],
   "compatibility": [
@@ -4226,6 +4676,496 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-return-spring-footpeg-right"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-footpad-pint",
+      "bike_id": "onewheel-pint",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/footpad-pint"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-footpad-pint",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/footpad-pint"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-x-front-flared-footpad",
+      "bike_id": "onewheel-pint",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-x-front-flared-footpad"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-x-front-flared-footpad",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-x-front-flared-footpad"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-x-flared-footpad",
+      "bike_id": "onewheel-pint",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-x-flared-footpad"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-x-flared-footpad",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-x-flared-footpad"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-high-kick-footpad",
+      "bike_id": "onewheel-pint",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-high-kick-footpad"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-high-kick-footpad",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-high-kick-footpad"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-wood-footpads-pint",
+      "bike_id": "onewheel-pint",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/wood-footpads-pint"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-wood-footpads-pint",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/wood-footpads-pint"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-fst-system-base-kit",
+      "bike_id": "onewheel-pint",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-fst-system-base-kit"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint. Compatibility list: \"Onewheel Pint X/S\", \"Onewheel Pint\" (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-fst-system-base-kit",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-fst-system-base-kit"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint X. Compatibility list: \"Onewheel Pint X/S\", \"Onewheel Pint\" (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-fst-system-base-kit",
+      "bike_id": "onewheel-pint-s",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-fst-system-base-kit"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint S. Compatibility list: \"Onewheel Pint X/S\", \"Onewheel Pint\" (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-xr-classic-surestance-footpad",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/xr-classic-surestance-footpad"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-xr-classic-surestance-footpad",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/xr-classic-surestance-footpad"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-xr-classic-surestance-footpad",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/xr-classic-surestance-footpad"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-lowboy-footpads",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/lowboy-footpads"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-lowboy-footpads",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/lowboy-footpads"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-lowboy-footpads",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/lowboy-footpads"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-lowboy-flared-footpads",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-lowboy-flared-footpads"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-lowboy-flared-footpads",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-lowboy-flared-footpads"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-lowboy-flared-footpads",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-lowboy-flared-footpads"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-lowboy-wood-flared-footpads",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/lowboy-wood-flared-footpads"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-lowboy-wood-flared-footpads",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/lowboy-wood-flared-footpads"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-lowboy-wood-flared-footpads",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/lowboy-wood-flared-footpads"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-flat-kick-footpads",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-flat-kick-footpads"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-flat-kick-footpads",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-flat-kick-footpads"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-flat-kick-footpads",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-flat-kick-footpads"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-rear-footpad",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-rear-footpad"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-rear-footpad",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-rear-footpad"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-rear-footpad",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-rear-footpad"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-fst-system-footpads",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/fst-system-footpads"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-fst-system-footpads",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/fst-system-footpads"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-fst-system-footpads",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/fst-system-footpads"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-fst-system-base-kit",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/fst-system-base-kit"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-fst-system-base-kit",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/fst-system-base-kit"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-fst-system-base-kit",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/fst-system-base-kit"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel XR Classic (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-footpegs",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-footpegs"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-footpegs",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-footpegs"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-footpegs",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-footpegs"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-spiked-footpegs",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-spiked-footpegs"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-spiked-footpegs",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-spiked-footpegs"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-spiked-footpegs",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-spiked-footpegs"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-rear-pegs",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/rear-pegs"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-rear-pegs",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/rear-pegs"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-rear-pegs",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/rear-pegs"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-slider-pegs",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/slider-pegs"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-slider-pegs",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/slider-pegs"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-slider-pegs",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/slider-pegs"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
     }
   ]
 }

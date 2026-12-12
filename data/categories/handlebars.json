@@ -2020,6 +2020,126 @@
         "https://lithiumpowersports.com/products/surron-ultra-storm-bee-oem-throttle-w-grip"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-bar-pad",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-bar-pad"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-bar-pad",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-bar-pad"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-bar-pad",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-bar-pad"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-handlebar",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-handlebar"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-handlebar",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-handlebar"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-handlebar",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-handlebar"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-bar-clamp-top",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/bar-clamp-top"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-bar-clamp-top",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/bar-clamp-top"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-bar-clamp-top",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/bar-clamp-top"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-bar-clamp-bottom",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/bar-clamp-bottom"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-bar-clamp-bottom",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/bar-clamp-bottom"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-bar-clamp-bottom",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/bar-clamp-bottom"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
     }
   ],
   "products": [
@@ -5018,6 +5138,106 @@
           "vendor": "Lithium Powersports",
           "price_usd": 95.99,
           "buy_url": "https://lithiumpowersports.com/products/surron-ultra-storm-bee-oem-throttle-w-grip"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-antic-bar-pad",
+      "name": "Antic Bar Pad",
+      "brand": "Antic",
+      "category": "handlebar",
+      "price_usd": 35.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/antic-bar-pad",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/antic-bar-pad"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-antic-bar-pad.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 35.0,
+          "buy_url": "https://anticbikes.com/products/antic-bar-pad"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-antic-handlebar",
+      "name": "Antic Handlebar",
+      "brand": "Antic",
+      "category": "handlebar",
+      "price_usd": 55.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/antic-handlebar",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/antic-handlebar"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-antic-handlebar.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 55.0,
+          "buy_url": "https://anticbikes.com/products/antic-handlebar"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-bar-clamp-top",
+      "name": "Antic Bar Clamp Top",
+      "brand": "Antic",
+      "category": "handlebar",
+      "price_usd": 24.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/bar-clamp-top",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/bar-clamp-top"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-bar-clamp-top.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 24.0,
+          "buy_url": "https://anticbikes.com/products/bar-clamp-top"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-bar-clamp-bottom",
+      "name": "Antic Bar Clamp Bottom",
+      "brand": "Antic",
+      "category": "handlebar",
+      "price_usd": 28.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/bar-clamp-bottom",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/bar-clamp-bottom"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-bar-clamp-bottom.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 28.0,
+          "buy_url": "https://anticbikes.com/products/bar-clamp-bottom"
         }
       ]
     }

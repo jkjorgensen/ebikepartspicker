@@ -1,0 +1,32 @@
+/* eBikePartsPicker scroll polish v1 (2026-11-29). Scroll-driven only: every effect follows the scroll
+   position, nothing autoplays or loops. Transform/opacity only (no layout, no CLS).
+   - Browsers with CSS scroll-driven animations (animation-timeline: view()) run it all in CSS, off the main thread.
+   - Others get an IntersectionObserver fallback from scroll-polish.js (reveals only, no parallax).
+   - prefers-reduced-motion: nothing here runs at all.
+   It never touches what motion.js / polish.js already own (hero stage, Popular cards, stats, volt band,
+   section titles, guide/upcoming/power grids); it only covers the parts of the page they leave static. */
+@media (prefers-reduced-motion:no-preference){
+  @supports (animation-timeline:view()){
+    /* staggered rise-in: each item's range starts a little later (--sp-i, set by scroll-polish.js) */
+    .sp-rv{animation:sp-rise linear both;animation-timeline:view();
+      animation-range:entry calc(var(--sp-i,0) * 7%) entry calc(65% + var(--sp-i,0) * 7%)}
+    @keyframes sp-rise{from{opacity:0;transform:translate3d(0,34px,0) scale(.985)}to{opacity:1;transform:none}}
+
+    /* depth: bike photos drift a few px against the card as it crosses the screen (card clips them) */
+    .sp-px{animation:sp-drift linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
+    @keyframes sp-drift{from{transform:translate3d(0,9px,0) scale(1.045)}to{transform:translate3d(0,-9px,0) scale(1.045)}}
+
+    /* phones: the builder's bike photo settles back as you scroll down into the parts */
+    @media (max-width:900px){
+      #builderPane .stage img{animation:sp-settle linear both;animation-timeline:view();animation-range:exit 0% exit 90%;transform-origin:50% 100%}
+      @keyframes sp-settle{to{transform:translate3d(0,18px,0) scale(.93);opacity:.55}}
+    }
+
+    /* FAQ rows: a hairline that draws in as each row arrives */
+    .home-faq details.sp-rv{position:relative}
+  }
+  /* IntersectionObserver fallback (html.sp-io): only items that start below the fold are hidden first */
+  html.sp-io .sp-pre{opacity:0;transform:translate3d(0,28px,0)}
+  html.sp-io .sp-pre.sp-in{opacity:1;transform:none;
+    transition:opacity .7s cubic-bezier(.2,.7,.2,1) calc(var(--sp-i,0) * 70ms),transform .8s cubic-bezier(.2,.7,.2,1) calc(var(--sp-i,0) * 70ms)}
+}

@@ -1370,6 +1370,116 @@
         "https://ebmx.com.au/product/apx80-surron-ultra-bee-motor/"
       ],
       "notes": "Not confirmed per variant: CCW, Darwin EV, GritShift and EBMX list the AP_X80 for the \"Sur-Ron Ultra Bee (2023 to current)\" without naming the HD model. Needs the EBMX X-9000 controller (EBMX: will not work with the OEM controller). The OEM battery is not powerful enough; an aftermarket battery is required (EBMX: 44-50 kW on 22S, 55-60 kW on 24S, up to 70 kW on 26S). Pre-order, ships early December. Prices: CCW $1,149 pre-order; Darwin EV $1,149 is a launch price ending Nov 30, 2026, regular $1,249; GritShift $1,249 (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-onewheel-pint-x-motor",
+      "bike_id": "onewheel-pint",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/onewheel-pint-x-motor"
+      ],
+      "notes": "Product title names the Onewheel Pint. Title: \"Onewheel Pint (X) Motor\" (replacement motor) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-onewheel-pint-x-motor",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/onewheel-pint-x-motor"
+      ],
+      "notes": "Product title names the Onewheel Pint X. Title: \"Onewheel Pint (X) Motor\" (replacement motor) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-onewheel-xr-classic-motor",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/onewheel-xr-classic-motor"
+      ],
+      "notes": "Product title names the Onewheel XR Classic. Title names the XR Classic (replacement motor) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-onewheel-gt-motor",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/onewheel-gt-motor"
+      ],
+      "notes": "Product title names the Onewheel GT. Title names the GT (replacement motor) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-onewheel-gt-s-series-motor",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/onewheel-gt-s-series-motor"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series. Price is the Stock option; 6in options cost more (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-onewheel-gt-s-series-motor",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/onewheel-gt-s-series-motor"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT. Price is the Stock option; 6in options cost more (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-onewheel-gt-s-series-motor",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/onewheel-gt-s-series-motor"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel XR Classic. Price is the Stock option; 6in options cost more (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-onewheel-gt-motor",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/onewheel-gt-motor"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic Motor (stock replacement) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-onewheel-gt-motor",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/onewheel-gt-motor"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic Motor (stock replacement) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-onewheel-gt-motor",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/onewheel-gt-motor"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Antic Motor (stock replacement) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-onewheel-gt-s-series-motor",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/onewheel-gt-s-series-motor"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires). Seller: upgrades a standard Antic for more low-end torque; top speed drops below 35 mph. Price is the Stock option (checked Dec 1, 2026)"
     }
   ],
   "products": [
@@ -2940,6 +3050,156 @@
         }
       ],
       "image": "img/parts/ebmx-ap-x80-ultrabee.webp"
+    },
+    {
+      "id": "onewheelcom-onewheel-pint-x-motor",
+      "name": "Onewheel Pint (X) Motor",
+      "brand": "Onewheel",
+      "category": "motor",
+      "price_usd": 450.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/onewheel-pint-x-motor",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/onewheel-pint-x-motor"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-onewheel-pint-x-motor.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 450.0,
+          "buy_url": "https://onewheel.com/products/onewheel-pint-x-motor"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-onewheel-xr-classic-motor",
+      "name": "Onewheel XR Classic Motor",
+      "brand": "Onewheel",
+      "category": "motor",
+      "price_usd": 600.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/onewheel-xr-classic-motor",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/onewheel-xr-classic-motor"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-onewheel-xr-classic-motor.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 600.0,
+          "buy_url": "https://onewheel.com/products/onewheel-xr-classic-motor"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-onewheel-gt-motor",
+      "name": "Onewheel GT Motor",
+      "brand": "Onewheel",
+      "category": "motor",
+      "price_usd": 600.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/onewheel-gt-motor",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/onewheel-gt-motor"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-onewheel-gt-motor.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 600.0,
+          "buy_url": "https://onewheel.com/products/onewheel-gt-motor"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-onewheel-gt-s-series-motor",
+      "name": "Onewheel GT S-Series Motor",
+      "brand": "Onewheel",
+      "category": "motor",
+      "price_usd": 800.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/onewheel-gt-s-series-motor",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/onewheel-gt-s-series-motor"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-onewheel-gt-s-series-motor.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 800.0,
+          "buy_url": "https://onewheel.com/products/onewheel-gt-s-series-motor"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-onewheel-gt-motor",
+      "name": "Antic Motor",
+      "brand": "Antic",
+      "category": "motor",
+      "price_usd": 600.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/onewheel-gt-motor",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/onewheel-gt-motor"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-onewheel-gt-motor.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 600.0,
+          "buy_url": "https://anticbikes.com/products/onewheel-gt-motor"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-onewheel-gt-s-series-motor",
+      "name": "Antic S-Series Motor",
+      "brand": "Antic",
+      "category": "motor",
+      "price_usd": 800.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/onewheel-gt-s-series-motor",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/onewheel-gt-s-series-motor"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-onewheel-gt-s-series-motor.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 800.0,
+          "buy_url": "https://anticbikes.com/products/onewheel-gt-s-series-motor"
+        }
+      ]
     }
   ]
 }

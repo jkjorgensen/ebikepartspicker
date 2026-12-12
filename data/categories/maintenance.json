@@ -9271,6 +9271,81 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-washer-b4013-d10"
         }
       ]
+    },
+    {
+      "id": "onewheelcom-gt-stand",
+      "name": "GT Stand",
+      "brand": "Onewheel",
+      "category": "maintenance",
+      "price_usd": 95.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/gt-stand",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/gt-stand"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-gt-stand.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 95.0,
+          "buy_url": "https://onewheel.com/products/gt-stand"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-kickstand",
+      "name": "Antic Kickstand",
+      "brand": "Antic",
+      "category": "maintenance",
+      "price_usd": 30.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/kickstand",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/kickstand"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-kickstand.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 30.0,
+          "buy_url": "https://anticbikes.com/products/kickstand"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-antic-wheel-bearings",
+      "name": "Antic Wheel Bearings",
+      "brand": "Antic",
+      "category": "maintenance",
+      "price_usd": 20.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/antic-wheel-bearings",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/antic-wheel-bearings"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-antic-wheel-bearings.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 20.0,
+          "buy_url": "https://anticbikes.com/products/antic-wheel-bearings"
+        }
+      ]
     }
   ],
   "compatibility": [
@@ -13763,6 +13838,116 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-washer-b4013-d10"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-stand",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-stand"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT. Compatibility list includes \"Pint S/X\" (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-stand",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-stand"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series. Compatibility list includes \"Pint S/X\" (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-stand",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-stand"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel XR Classic. Compatibility list includes \"Pint S/X\" (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-stand",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-stand"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint X. Compatibility list includes \"Pint S/X\" (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-stand",
+      "bike_id": "onewheel-pint-s",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-stand"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint S. Compatibility list includes \"Pint S/X\" (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-kickstand",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/kickstand"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-kickstand",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/kickstand"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-kickstand",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/kickstand"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-wheel-bearings",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-wheel-bearings"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-wheel-bearings",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-wheel-bearings"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-antic-wheel-bearings",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/antic-wheel-bearings"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
     }
   ]
 }
