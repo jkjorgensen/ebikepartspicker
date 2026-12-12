@@ -223,12 +223,16 @@ function maybeFirstVisit(){
   function cleanup(){ if(io) io.disconnect(); if(mo) mo.disconnect(); clearTimeout(idle); window.removeEventListener('scroll', onScroll); }
   function onHome(){ return start && !start.hidden && start.offsetParent !== null; }
   function past(){ var r = pop.getBoundingClientRect(); return r.top < window.innerHeight * 0.7; }
-  function onScroll(){ if(!onHome()) return go(); if(past()) go(); }
+  /* Phones (Dec 7 conversion audit): the hero already asks for the bike and Popular bikes is one tap, so the card
+     never auto-opens on the home page there (it covered ~45% of the screen right over the Popular bikes grid).
+     It can still open when the visitor leaves home for the builder without picking a bike. */
+  var phone = !!(window.matchMedia && window.matchMedia('(max-width: 600px)').matches);
+  function onScroll(){ if(!onHome()) return go(); if(!phone && past()) go(); }
   if(!pop || !$('.hero-pin', start) || !onHome()) return go();
-  if('IntersectionObserver' in window){ io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting && past()) go(); }); }, { threshold: [0, .1, .3, .6] }); io.observe(pop); }
+  if('IntersectionObserver' in window){ io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(!phone && e.isIntersecting && past()) go(); }); }, { threshold: [0, .1, .3, .6] }); io.observe(pop); }
   window.addEventListener('scroll', onScroll, { passive: true });
   mo = new MutationObserver(function(){ if(!onHome()) go(); }); mo.observe(start, { attributes: true, attributeFilter: ['hidden'] });
-  (function wait(){ idle = setTimeout(function(){ if((window.scrollY || 0) < 40) go(); else wait(); }, 20000); })();
+  (function wait(){ idle = setTimeout(function(){ if(!phone && (window.scrollY || 0) < 40) go(); else if(!phone) wait(); }, 20000); })();
 }
 
 /* ---------- static pages: "Fits your bike" from generator data only ---------- */
@@ -509,7 +513,7 @@ function wire(){
   }
 }
 window.__ux = {
-  myBike: myBike, changed: changed, rendered: function(){ updateBar(); }, openSearch: openSearch, openPicker: function(){ openPicker(true); }
+  myBike: myBike, paint: paintBikeChips, changed: changed, rendered: function(){ updateBar(); }, openSearch: openSearch, openPicker: function(){ openPicker(true); }
 };
 function init(){ A = window.__app || null; wire(); }
 /* with deferred scripts app.js runs after this file: wait for it on the builder page */
