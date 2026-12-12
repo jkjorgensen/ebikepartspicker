@@ -55,7 +55,7 @@ def head(title,desc,path,img):
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="eBikePartsPicker">
-<link rel="stylesheet" href="/styles.css?v=4.17.39">
+<link rel="stylesheet" href="/styles.css?v=4.17.45">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap">
@@ -68,7 +68,7 @@ FOOT='''<p class="seo-fine">Prices were checked on the retailer’s page on the 
 <footer class="sitefoot tp-foot"><nav class="tp-nav"><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms of use</a><a href="/affiliate-disclosure">Affiliate disclosure</a><a href="/fitment-methodology">Fitment methodology</a><a href="/report-a-part">Report a part</a></nav></footer>
 <script src="/track.js?v=1" defer></script>
 <script src="/view.js?v=1" defer></script>
-<script src="/ux.js?v=4.17.39" defer></script>
+<script src="/ux.js?v=4.17.45" defer></script>
 <!-- PWA install banner off for now (Josh, Nov 17). Manifest + service worker stay so it can come back later. Suppress the browser native prompt; do not call prompt(). -->
 <script>window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();});</script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>
@@ -125,6 +125,10 @@ for bid in UP:
   s=s.replace('<p class="seo-fine">','<h2>Compare</h2><ul>'+''.join(f'<li><a href="/compare/{a}-vs-{c}/">{e(BK[a]["name"])} vs {e(BK[c]["name"])}</a></li>' for a,c in cs)+'</ul><p class="seo-fine">',1)
   open(f,'w').write(s)
 sm=open(R+'/sitemap.xml').read()
-add=''.join(f'<url><loc>{BASE}{p}</loc></url>\n' for p in pages if BASE+p not in sm)
+# Only append URLs the sitemap does not already list (build_seo.py lists compare/upgrades pages already on disk), so a
+# re-run never duplicates. Run build_seo.py FIRST: it rewrites sitemap.xml from scratch.
+import re as _re
+_lm=_re.search(r'<lastmod>([^<]+)</lastmod>',sm); _lm=f'<lastmod>{_lm.group(1)}</lastmod>' if _lm else ''
+add=''.join(f'  <url><loc>{BASE}{p}</loc>{_lm}</url>\n' for p in pages if f'<loc>{BASE}{p}</loc>' not in sm)
 open(R+'/sitemap.xml','w').write(sm.replace('</urlset>',add+'</urlset>'))
 print(len(pages),'pages')
