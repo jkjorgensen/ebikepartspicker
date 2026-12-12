@@ -1,7 +1,7 @@
 """Generate static crawlable pages from the app data. Run: python scripts/seo_extract.py /tmp/seo.json && python scripts/build_seo.py /tmp/seo.json"""
 import json,sys,os,html,shutil,urllib.parse,re
 D=json.load(open(sys.argv[1])); ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE='https://ebikepartspicker.net'; V='4.17.39'; IMGV='4.5.0'; TODAY='2026-12-12'; STOCK_CHECKED='Dec 12, 2026'
+BASE='https://ebikepartspicker.net'; V='4.17.50'; IMGV='4.5.0'; TODAY='2026-12-12'; STOCK_CHECKED='Dec 12, 2026'
 # PWA service-worker registration snippet (plain string, NOT an f-string:
 # its braces would break the page() f-string below).
 SWREG="<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>"
@@ -147,6 +147,13 @@ def owner_reports_html(bid):
   if not rs: return ''
   li=''.join(f'<li>{e(r["text"])}</li>' for r in rs)
   return f'<section class="seo-owner"><h2>Owner range reports</h2><ul>{li}</ul><p class="sp-chk">Owner-reported, not a manufacturer spec or a lab test.</p></section>\n'
+# Manufacturer specs (data/etm-specs.json): copied from the maker's product page, shown with its source link.
+_ES=json.load(open(os.path.join(ROOT,'data','etm-specs.json')))
+def mfr_specs_html(bid,name):
+  s=_ES.get(bid)
+  if not s: return ''
+  dl=''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in s['specs'])
+  return f'<section class="seo-owner"><h2>{e(name)} manufacturer specs</h2><dl class="seo-specs">{dl}</dl><p class="sp-chk">From the <a href="{e(s["source"])}" rel="noopener" target="_blank">Electro &amp; Company product page</a>, checked {e(s["checked"])}. Specs can change without notice; confirm with the seller before you buy.</p></section>\n'
 urls=[]
 NOINDEX=set()
 THIN=10  # fewer confirmed+mod parts than this: noindex, omit from /bikes/ and the sitemap
@@ -190,7 +197,7 @@ for b in seo_bikes:
 <p class="seo-lede">{lede}</p>
 <figure class="seo-hero" data-ux-pagebike="{e(bid)}" data-name="{e(b['name'])}"><img src="/img/bikes/{pimg}-800.webp?v={IMGV}" srcset="/img/bikes/{pimg}-800.webp?v={IMGV} 800w, /img/bikes/{pimg}.webp?v={IMGV} 1600w" sizes="(max-width: 900px) 100vw, 720px" fetchpriority="high" decoding="async" alt="{e(b['name'])} electric dirt bike" width="1600" height="1000"></figure>
 <dl class="seo-specs">{specs}</dl>
-{owner_reports_html(bid)}{bikebuy}
+{owner_reports_html(bid)}{mfr_specs_html(bid,b['name'])}{bikebuy}
 <p class="seo-cta"><a class="cta" href="{e(builder(bid))}">Build your {e(b['name'])}</a></p>
 {extra}<nav class="seo-toc">{toc}</nav>{secs}
 <p>{FM}<a href="/bikes/">All bikes</a></p>"""
@@ -317,7 +324,7 @@ for c in SNAP['cats']:
     nv=len([1 for v in fit.values() if v not in STL])
     ftab=(f'<table class="pp-tab pp-fit"><thead><tr><th>Bike</th><th>Fit</th><th>Why (from our data)</th></tr></thead><tbody>{ft}</tbody></table>' if ft else '')+(f'<p class="sp-chk">Not verified for {nv} other bike{"s" if nv!=1 else ""} in the catalog.</p>' if nv else '')
     pf=json.dumps({k:v for k,v in fit.items() if v in ('confirmed','requires_mod','no_fit')},separators=(',',':'))
-    img=(f'<a class="pp-zoom" href="/{e(o["img"])}" data-ux-zoom><img src="/{e(o["img"])}" alt="{e(o["name"])}" width="560" height="560" fetchpriority="high"><span class="pp-zh" aria-hidden="true">Tap to zoom</span></a>') if o['img'] else '<div class="pp-noimg">No photo on file</div>'
+    img=(f'<a class="pp-zoom" href="/{e(o["img"])}" data-ux-zoom><img src="/{e(o["img"])}" alt="{e(o["name"])} ({e(c["name"])})" width="560" height="560" fetchpriority="high"><span class="pp-zh" aria-hidden="true">Tap to zoom</span></a>') if o['img'] else '<div class="pp-noimg">No photo on file</div>'
     firstfit=[k for k,v in fit.items() if v=='confirmed']
     cta=f'<a class="pp-cta" href="{builder(firstfit[0],{c["id"]:o["pid"]})}">Add to a build \u2192</a>' if firstfit else ''
     body=(f'<article class="pp" data-ux-part="{e(o["pid"])}" data-name="{e(o["name"])}" data-img="{e(o["img"])}" data-url="{path}"><div class="pp-top"><figure class="pp-fig">{img}</figure><div class="pp-head"><span class="sp-cat">{e(c["name"])}</span><h1>{e(o["name"])}</h1><div data-ux-partfit=\'{pf}\' hidden></div><dl class="pp-specs">{dl}</dl>{cta}</div></div>'

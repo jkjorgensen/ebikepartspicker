@@ -55,7 +55,7 @@ def head(title,desc,path,img):
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="eBikePartsPicker">
-<link rel="stylesheet" href="/styles.css?v=4.17.39">
+<link rel="stylesheet" href="/styles.css?v=4.17.50">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap">
@@ -68,7 +68,7 @@ FOOT='''<p class="seo-fine">Prices were checked on the retailer’s page on the 
 <footer class="sitefoot tp-foot"><nav class="tp-nav"><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms of use</a><a href="/affiliate-disclosure">Affiliate disclosure</a><a href="/fitment-methodology">Fitment methodology</a><a href="/report-a-part">Report a part</a></nav></footer>
 <script src="/track.js?v=1" defer></script>
 <script src="/view.js?v=1" defer></script>
-<script src="/ux.js?v=4.17.39" defer></script>
+<script src="/ux.js?v=4.17.50" defer></script>
 <!-- PWA install banner off for now (Josh, Nov 17). Manifest + service worker stay so it can come back later. Suppress the browser native prompt; do not call prompt(). -->
 <script>window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();});</script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>
@@ -101,7 +101,7 @@ for a,c in VS:
   t=f"{A['name']} vs {C['name']}: Specs, Price & Upgrade Options | eBikePartsPicker"
   d=f"{A['name']} vs {C['name']} side by side: price, peak power, weight, wheel sizes and how many fit-checked upgrade parts each has."
   h=head(t,d,path,a)+f'<h1>{e(A["name"])} vs {e(C["name"])}</h1>'
-  h+=f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><img src="/img/bikes/{a}-800.webp?v={IMGV}" alt="{e(A["name"])}" width="800" height="500" style="width:100%;height:auto;border-radius:12px"><img src="/img/bikes/{c}-800.webp?v={IMGV}" alt="{e(C["name"])}" width="800" height="500" style="width:100%;height:auto;border-radius:12px"></div>'
+  h+=f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><img src="/img/bikes/{a}-800.webp?v={IMGV}" alt="{e(A["name"])} electric dirt bike" width="800" height="500" style="width:100%;height:auto;border-radius:12px"><img src="/img/bikes/{c}-800.webp?v={IMGV}" alt="{e(C["name"])} electric dirt bike" width="800" height="500" style="width:100%;height:auto;border-radius:12px"></div>'
   h+=f'<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;margin:16px 0"><tr><th style="text-align:left"></th><th style="text-align:left">{e(A["name"])}</th><th style="text-align:left">{e(C["name"])}</th></tr>'
   for k in sa: h+=f'<tr style="border-top:1px solid #2a2f37"><td style="padding:8px 6px">{k}</td><td>{e(sa[k])}</td><td>{e(sc[k])}</td></tr>'
   h+=f'<tr style="border-top:1px solid #2a2f37"><td style="padding:8px 6px">Fit-checked upgrade parts in our catalog</td><td>{fa}</td><td>{fc}</td></tr></table></div>'
