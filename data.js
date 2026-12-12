@@ -143,7 +143,7 @@ var CATEGORIES = [
     {name:'Stock motor', prices:[]},
     {name:'EBMX XLB-60 Motor', pid:'ebmx-xlb-60', tier:'premium',
      prices:[
-      {v:'TB Electric Moto', p:999.89, url:'https://tbelectricmoto.com/products/ebmx-xlb-60-core-motor', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:999.89, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebmx-xlb-60-core-motor', chk:'2026-12-12', stock:'out_of_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
       {v:'Electric Cycle Rider', p:999.89, url:'https://parts.electriccyclerider.com/products/ebmx-xlb-60-core-motor-kit', chk:'2026-12-12', stock:'out_of_stock'},
       /* AFFILIATE: replace with affiliate link */
@@ -155,7 +155,7 @@ var CATEGORIES = [
     },
     {name:'Sotion FW01 Motor', pid:'sotion-fw01', tier:'mid',
      prices:[
-      {v:'TB Electric Moto', p:739, url:'https://tbelectricmoto.com/products/sotion-motor-upgrade-for-surron-light-bee-e-moto', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:739, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/sotion-motor-upgrade-for-surron-light-bee-e-moto', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
       {v:'Darwin EV', p:789, url:'https://darwinev.com/products/sotion-motor-upgrade-sur-ron-electric-motorbikes', chk:'2026-12-12', stock:'in_stock'},
       /* AFFILIATE: replace with affiliate link */
@@ -167,7 +167,7 @@ var CATEGORIES = [
      prices:[
       {v:'Charged Cycle Works', p:999, url:'https://chargedcycleworks.com/products/ebmx-xta-60-talaria-motor-kit', chk:'2026-12-12', stock:'in_stock'},
       /* AFFILIATE: replace with affiliate link */
-      {v:'TB Electric Moto', p:1034.1, url:'https://tbelectricmoto.com/products/ebmx-xta-60-upgraded-talaria-motor', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:1034.1, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebmx-xta-60-upgraded-talaria-motor', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      
       {v:'GritShift', p:999.99, url:'https://gritshift.com/products/ebmx-talaria-sting-mx4-xlb-60-core-motor-upgrade', chk:'2026-12-12', stock:'in_stock'},
@@ -177,7 +177,7 @@ var CATEGORIES = [
     },
     {name:'Sotion FW02 Talaria Motor', pid:'sotion-fw02', tier:'mid',
      prices:[
-      {v:'TB Electric Moto', p:739, url:'https://tbelectricmoto.com/products/sotion-motor-upgrade-for-talaria-sting-e-moto-24kw-god-mode', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:739, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/sotion-motor-upgrade-for-talaria-sting-e-moto-24kw-god-mode', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:["mx4"], likely:[], no:[],
@@ -204,7 +204,7 @@ var CATEGORIES = [
      prices:[
       {v:'Charged Cycle Works', p:1399, url:'https://chargedcycleworks.com/products/ventus-ryuga-81kw-motor', chk:'2026-12-12', stock:'in_stock'},
       /* AFFILIATE: replace with affiliate link */
-      {v:'TB Electric Moto', p:1399, url:'https://tbelectricmoto.com/products/ventus-ryuga-81kw-ultra-bee', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:1399, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-ryuga-81kw-ultra-bee', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      
       {v:'GritShift', p:1399.99, url:'https://gritshift.com/products/ventus-vtb-ryuga-81kw-motor-upgrade', chk:'2026-12-12', stock:'in_stock'},
@@ -214,7 +214,7 @@ var CATEGORIES = [
     },
     {name:'Ventus Ryuga 52kW Motor', pid:'ventus-ryuga-52kw', tier:'premium',
      prices:[
-      {v:'TB Electric Moto', p:1199, url:'https://tbelectricmoto.com/products/ventus-ryuga-52kw-motor-1', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:1199, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-ryuga-52kw-motor-1', chk:'2026-12-12', stock:'in_stock', aff:true},
       {v:'GritShift', p:1199.99, url:'https://gritshift.com/products/ventus-vtb-ryuga-52kw-motor-upgrade', chk:'2026-12-12', stock:'in_stock'},
       {v:'Pinned Electric', p:1199, url:'https://pinnedelectric.com/products/ventus-vtb-motor-ryuga-52kw-for-surron-lightbee-79bike-or-eridepro-hairpin', chk:'2026-12-12', stock:'in_stock'},
       /* AFFILIATE: replace with affiliate link */
@@ -338,7 +338,7 @@ var CATEGORIES = [
     },
     {name:'E&Co High Speed Mod Motor', pid:'eco-rtr-high-speed-mod-motor', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:349, url:'https://tbelectricmoto.com/products/etm-rtr-high-speed-mod-motor', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:349, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/etm-rtr-high-speed-mod-motor', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['rtr-lite'], likely:[], no:[],
      badge:'High Speed Mod', motorKw:13, stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/eco-rtr-high-speed-mod-motor.webp'
@@ -445,7 +445,7 @@ var CATEGORIES = [
     },
     {name:'Tuttio Soleil01 Motor Cover', pid:'tbelectricmoto-tuttio-soleil01-moto-cover', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:35.0, url:'https://tbelectricmoto.com/products/tuttio-soleil01-moto-cover', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:35.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-moto-cover', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[],
      badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tuttio-soleil01-moto-cover.webp'
@@ -573,7 +573,7 @@ var CATEGORIES = [
     },
     {name:'VTB Aetos Gen.2 Bike-Specific Harness Kit', pid:'vtb-aetos-gen2-harness', hidden:1, /* moved to Electrical as vtb-aetos-gen2-harness-kit */ tier:'accessory',
      prices:[
-      {v:'TB Electric Moto', p:60, url:'https://tbelectricmoto.com/products/ventus-aetos-harness-kits', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:60, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-aetos-harness-kits', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:[], likely:[], no:[],
@@ -878,7 +878,7 @@ var CATEGORIES = [
      prices:[
       {v:'Charged Cycle Works', p:1599, url:'https://chargedcycleworks.com/products/ext-ferro-fork-for-surron-talaria', chk:'2026-12-12', stock:'in_stock'},
       /* AFFILIATE: replace with affiliate link */
-      {v:'TB Electric Moto', p:1599, url:'https://tbelectricmoto.com/products/ext-ferro', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:1599, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ext-ferro', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:['lightbee','mx4','mx5','komodo','ss20','ss30','ss40','sr','ventus-plus','ultrabee', 'talaria-xxx'], likely:['storm-bee','ventus-evo'], no:[],
@@ -912,7 +912,7 @@ var CATEGORIES = [
      prices:[
       {v:'REV Rides', p:699, url:'https://revrides.com/products/kke-35mm-upgraded-5-5-version-front-suspension-fork-fit-surron-light-bee-e-ride-pro-ss-talaria-sting-mx3-mx4-r', chk:'2026-12-12', stock:'in_stock'},
       {v:'Charged Cycle Works', p:699, url:'https://chargedcycleworks.com/products/kke-35mm-upgraded-5-5-version-front-suspension-fork-fit-surron-light-bee-e-ride-pro-ss-talaria-sting-mx3-mx4-r-collective', chk:'2026-12-12', stock:'in_stock'},
-      {v:'TB Electric Moto', p:699, url:'https://tbelectricmoto.com/products/kke-35mm-upgraded-5-5-version-front-suspension-fork-fit-surron-light-bee-e-ride-pro-ss-talaria-sting-mx3-mx4-r-collective', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:699, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/kke-35mm-upgraded-5-5-version-front-suspension-fork-fit-surron-light-bee-e-ride-pro-ss-talaria-sting-mx3-mx4-r-collective', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:['lightbee','ss20','mx4','sr','ss30','ventus-plus'], likely:[], no:[],
@@ -1046,7 +1046,7 @@ var CATEGORIES = [
     },
     {name:'Tech E39 Fork E-Ride Pro SS 3.0/SR Adapter', pid:'tbelectricmoto-tech-e39-fork-e-ride-pro-ss-3-0-sr-adapter', tier:'mid',
      prices:[
-      {v:'TB Electric Moto', p:65, url:'https://tbelectricmoto.com/products/tech-e39-fork-e-ride-pro-ss-3-0-sr-adapter', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:65, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tech-e39-fork-e-ride-pro-ss-3-0-sr-adapter', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["ss30"], likely:[], no:[],
      badge:'Fork', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tech-e39-fork-e-ride-pro-ss-3-0-sr-adapter.webp'
@@ -1420,7 +1420,7 @@ var CATEGORIES = [
     },
     {name:'Tuttio Soleil01 Carbon Fiber Effect Fork Guards', pid:'tbelectricmoto-tuttio-soleil01-carbon-fiber-effect-fork-guards', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:35.0, url:'https://tbelectricmoto.com/products/tuttio-soleil01-carbon-fiber-effect-fork-guards', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:35.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-carbon-fiber-effect-fork-guards', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[],
      badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tuttio-soleil01-carbon-fiber-effect-fork-guards.webp'
@@ -1709,7 +1709,7 @@ var CATEGORIES = [
      prices:[
       {v:'Charged Cycle Works', p:950, url:'https://chargedcycleworks.com/products/ext-arma-rear-shock-for-sur-ron', chk:'2026-12-12', stock:'in_stock'},
       /* AFFILIATE: replace with affiliate link */
-      {v:'TB Electric Moto', p:950, url:'https://tbelectricmoto.com/products/ext-arma', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:950, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ext-arma', chk:'2026-12-12', stock:'out_of_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:['lightbee','mx4','mx5','ss20','ss30','ventus-plus','arctic-leopard-xf','sr','altis-sigma','ss40', 'talaria-xxx'], likely:['ventus-evo','komodo'], no:[],
@@ -1755,7 +1755,7 @@ var CATEGORIES = [
     },
       {name:'KKE Rear Suspension Shock 650LBS Spring For Surron LBX, Segway', pid:'tbelectricmoto-kke-rear-absorber-suspension-shock-650ibs-spring-for-su', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:49.99, url:'https://tbelectricmoto.com/products/kke-rear-absorber-suspension-shock-650ibs-spring-for-surron-light-bee-x-segway-collective', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:49.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/kke-rear-absorber-suspension-shock-650ibs-spring-for-surron-light-bee-x-segway-collective', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["lightbee"], likely:[], no:[],
      badge:'Shock', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-kke-rear-absorber-suspension-shock-650ibs-spring-for-su.webp'
@@ -2191,7 +2191,7 @@ var CATEGORIES = [
     {name:'KKE Light Bee 16/19-Inch Wheel Rim Kit', pid:'wheels-kke-lightbee-16-19', tier:'midrange',
      prices:[
       {v:'Charged Cycle Works', p:569, url:'https://chargedcycleworks.com/products/kke-1-6-19-1-85-16-e-motor-wheels-fit-surron-light-bee-x-e-ride-pro-ss-collective', chk:'2026-12-12', stock:'in_stock'},
-      {v:'TB Electric Moto', p:569, url:'https://tbelectricmoto.com/products/kke-1-6-19-1-85-16-e-motor-wheels-fit-surron-light-bee-x-e-ride-pro-ss-collective', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:569, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/kke-1-6-19-1-85-16-e-motor-wheels-fit-surron-light-bee-x-e-ride-pro-ss-collective', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:["lightbee","ss20","ventus-plus"], likely:["storm-bee","ventus-evo","ss30","ss40","sr","mx4","mx5","komodo","bonnell-805rx","arctic-xd"], no:[],
@@ -2297,7 +2297,7 @@ var CATEGORIES = [
     },
     {name:'OEM Rear Wheel Fender Talaria Sting MX3 / MX4 / MX5', pid:'tbelectricmoto-oem-rear-wheel-fender-black-talaria-sting-mx3-mx4-mx5', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:14.99, url:'https://tbelectricmoto.com/products/oem-rear-wheel-fender-black-talaria-sting-mx3-mx4-mx5', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:14.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/oem-rear-wheel-fender-black-talaria-sting-mx3-mx4-mx5', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["mx5", "mx4"], likely:[], no:[],
      badge:'Wheel', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-oem-rear-wheel-fender-black-talaria-sting-mx3-mx4-mx5.webp'
@@ -2318,7 +2318,7 @@ var CATEGORIES = [
     },
     {name:'17in Premium Super Moto Wheel Set for Talaria Sting MX4 / XXX', pid:'tbelectricmoto-17in-premium-super-moto-wheel-set-for-talaria-sting-mx4', tier:'premium',
      prices:[
-      {v:'TB Electric Moto', p:569, url:'https://tbelectricmoto.com/products/17in-premium-super-moto-wheel-set-for-talaria-sting-mx4-xxx', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:569, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/17in-premium-super-moto-wheel-set-for-talaria-sting-mx4-xxx', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["mx4", 'talaria-xxx'], likely:[], no:[],
      badge:'Wheel', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-17in-premium-super-moto-wheel-set-for-talaria-sting-mx4.webp'
@@ -3165,7 +3165,7 @@ var CATEGORIES = [
     },
     {name:'Pivotrax Cyber Supermoto Tires (12in-19in Wheels)', pid:'tbelectricmoto-sm01-6000-electric-off-road-vehicle', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:89.0, url:'https://tbelectricmoto.com/products/pivotrax-cyber-supermoto-tires-12-14-17-18-19-inch-wheels', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:89.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/pivotrax-cyber-supermoto-tires-12-14-17-18-19-inch-wheels', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:[], likely:['supermach-sm01'], no:[],
      badge:'Pivotrax', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-sm01-6000-electric-off-road-vehicle.webp'
@@ -3368,7 +3368,7 @@ var CATEGORIES = [
     },
     {name:'Warp 9 Eride Pro 12.9 Cryo Steel Rear Axle (12mm)', pid:'tbelectricmoto-eride-12-9-cryo-steel-rear-axel-12mm', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:149, url:'https://tbelectricmoto.com/products/eride-12-9-cryo-steel-rear-axel-12mm', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:149, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/eride-12-9-cryo-steel-rear-axel-12mm', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['ss40'], likely:[], no:[],
      stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-eride-12-9-cryo-steel-rear-axel-12mm.webp'
@@ -3403,7 +3403,7 @@ var CATEGORIES = [
     },
     {name:'16in Rear Wheel for E-Ride Pro SS 3.0/SR/4.0', pid:'tbelectricmoto-16in-wheel-for-e-ride-pro-ss-3-0-sr', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:279, url:'https://tbelectricmoto.com/products/16in-wheel-for-e-ride-pro-ss-3-0-sr', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:279, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/16in-wheel-for-e-ride-pro-ss-3-0-sr', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['ss40'], likely:[], no:[],
      stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-16in-wheel-for-e-ride-pro-ss-3-0-sr.webp'
@@ -3770,7 +3770,7 @@ var CATEGORIES = [
      prices:[
       {v:'REV Rides', p:7.99, url:'https://revrides.com/products/titanium-surron-ultra-bee-brake-reservoir-cap-bolts', chk:'2026-12-12', stock:'in_stock'},
       {v:'GritShift', p:7.99, url:'https://gritshift.com/products/titanium-surron-brake-reservoir-cap-bolts-sur-ron-ultra-bee', chk:'2026-12-12', stock:'in_stock'},
-      {v:'TB Electric Moto', p:7.99, url:'https://tbelectricmoto.com/products/titanium-surron-ultra-bee-brake-reservoir-cap-bolts', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:7.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/titanium-surron-ultra-bee-brake-reservoir-cap-bolts', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['ultrabee'], likely:[], no:[],
      badge:'Brakes', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/revrides-titanium-surron-ultra-bee-brake-reservoir-cap-bolts.webp'
@@ -3826,35 +3826,35 @@ var CATEGORIES = [
     },
     {name:'EBIKE Garage Foot Brake Kit For Ventus One Plus / One Plus EVO', pid:'tbelectricmoto-ebike-garage-foot-brake-kit-for-ventus-one-plus', tier:'premium',
      prices:[
-      {v:'TB Electric Moto', p:308, url:'https://tbelectricmoto.com/products/ebike-garage-foot-brake-kit-for-ventus-one-plus', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:308, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebike-garage-foot-brake-kit-for-ventus-one-plus', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:["ventus-plus"], likely:[], no:[],
      badge:'Brakes', stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-ebike-garage-foot-brake-kit-for-ventus-one-plus.webp'
     },
     {name:'EBIKE Garage Foot Brake Kit For 79Bike / Ventus One // Formula Brake', pid:'tbelectricmoto-ebike-garage-foot-brake-kit-for-79bike-ventus-one-formu', tier:'premium',
      prices:[
-      {v:'TB Electric Moto', p:313, url:'https://tbelectricmoto.com/products/ebike-garage-foot-brake-kit-for-79bike-ventus-one-formula-brake', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:313, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebike-garage-foot-brake-kit-for-79bike-ventus-one-formula-brake', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:["ventus-plus"], likely:[], no:[],
      badge:'Brakes', stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-ebike-garage-foot-brake-kit-for-79bike-ventus-one-formu.webp'
     },
     {name:'EBIKE Garage Foot Brake Kit For 79Bike / Ventus One', pid:'tbelectricmoto-ebike-garage-foot-brake-kit-for-79bike-ventus-one', tier:'premium',
      prices:[
-      {v:'TB Electric Moto', p:308, url:'https://tbelectricmoto.com/products/ebike-garage-foot-brake-kit-for-79bike-ventus-one', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:308, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebike-garage-foot-brake-kit-for-79bike-ventus-one', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:[], likely:["ventus-plus"], no:[],
      badge:'Brakes', stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-ebike-garage-foot-brake-kit-for-79bike-ventus-one.webp'
     },
     {name:'Brake Pads for Ventus One and Rerode', pid:'tbelectricmoto-ventus-one-brake-pads', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:20, url:'https://tbelectricmoto.com/products/ventus-one-brake-pads', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:20, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-one-brake-pads', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:[], likely:["ventus-plus"], no:[],
      badge:'Brakes', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-ventus-one-brake-pads.webp'
     },
     {name:'E Ride Pro SR Regen Brake', pid:'tbelectricmoto-e-ride-pro-sr-regen-brake', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:25, url:'https://tbelectricmoto.com/products/e-ride-pro-sr-regen-brake', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:25, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/e-ride-pro-sr-regen-brake', chk:'2026-12-12', stock:'in_stock', aff:true},
       {v:'Charged Cycle Works', p:25, url:'https://chargedcycleworks.com/products/e-ride-pro-oem-regen', chk:'2026-12-12', stock:'out_of_stock'},
       {v:'Charged Cycle Works', p:25, url:'https://chargedcycleworks.com/products/e-ride-pro-oem-rengen-brake', chk:'2026-12-12', stock:'out_of_stock'},
      ],
@@ -4641,46 +4641,46 @@ var CATEGORIES = [
     },
     {name:'ASV F3-E Break Away Levers For Altis, Talaria MX5, Ultra Bee, E-Ride 3.0/SR-Type 2 Brakes', pid:'tbelectricmoto-asv-f3-e-break-away-levers-for-e-ride-pro-3-0-sr', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:150.0, url:'https://tbelectricmoto.com/products/asv-f3-e-break-away-levers-for-e-ride-pro-3-0-sr', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:150.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/asv-f3-e-break-away-levers-for-e-ride-pro-3-0-sr', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['altis-delta','ss40'], likely:[], no:[],
      badge:'Asv', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-asv-f3-e-break-away-levers-for-e-ride-pro-3-0-sr.webp'
     },
     {name:'ASV F4-E Break Away Levers For Ultra Bee, MX5, E-Ride 3.0/ SR', pid:'tbelectricmoto-asv-f4-e-break-away-levers-for-e-ride-pro-3-0-sr-talaria-sting-mx5-altis-sigma', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:175.0, url:'https://tbelectricmoto.com/products/asv-f4-e-break-away-levers-for-e-ride-pro-3-0-sr-talaria-sting-mx5-altis-sigma', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:175.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/asv-f4-e-break-away-levers-for-e-ride-pro-3-0-sr-talaria-sting-mx5-altis-sigma', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['altis-delta'], likely:[], no:[],
      badge:'Asv', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-asv-f4-e-break-away-levers-for-e-ride-pro-3-0-sr-talaria-sting-mx5-altis-sigma.webp'
     },
     {name:'Brake Rotors for Pitbikes Yozma, Heybike, Tuttio', pid:'tbelectricmoto-brake-rotors-for-pitbikes-yozma-heybike-tuttio', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:15.0, url:'https://tbelectricmoto.com/products/brake-rotors-for-pitbikes-yozma-heybike-tuttio', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:15.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/brake-rotors-for-pitbikes-yozma-heybike-tuttio', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[], stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-brake-rotors-for-pitbikes-yozma-heybike-tuttio.webp'
     },
     {name:'TB Brake Lever Replacement Parts', pid:'tbelectricmoto-tb-brake-lever-replacement-parts', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:20.0, url:'https://tbelectricmoto.com/products/tb-brake-lever-replacement-parts', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:20.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tb-brake-lever-replacement-parts', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['altis-delta','ss40'], likely:[], no:[], stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tb-brake-lever-replacement-parts.webp'
     },
     {name:'TB Brake Levers for Talaria Sting MX5, E-Ride 3.0/SR, Altis Sigma', pid:'tbelectricmoto-tb-brake-levers-for-talaria-mx5-e-ride-3-0-sr', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:55.0, url:'https://tbelectricmoto.com/products/tb-brake-levers-for-talaria-mx5-e-ride-3-0-sr', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:55.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tb-brake-levers-for-talaria-mx5-e-ride-3-0-sr', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['altis-delta','ss40'], likely:[], no:[], stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tb-brake-levers-for-talaria-mx5-e-ride-3-0-sr.webp'
     },
     {name:'Tuttio Soleil01 CNC Folding Brake Levers', pid:'tbelectricmoto-tuttio-soleil01-folding-brake-levers', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:30.0, url:'https://tbelectricmoto.com/products/tuttio-soleil01-folding-brake-levers', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:30.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-folding-brake-levers', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[],
      badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-12'
     },
     {name:'Tuttio Soleil01 Replacement Brake Pads', pid:'tbelectricmoto-tuttio-soleil01-replacement-brake-pads', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:15.0, url:'https://tbelectricmoto.com/products/tuttio-soleil01-replacement-brake-pads', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:15.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-brake-pads', chk:'2026-12-12', stock:'in_stock', aff:true},
       {v:'Tuttio', p:15.0, url:'https://tuttiosport.com/products/soleil01-brake-pads?ref=eejkbrkx', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[],
@@ -4688,13 +4688,13 @@ var CATEGORIES = [
     },
     {name:'Ultra Bee Brake Upgrade Kit for Yozma, Tuttio, Strike, Valtinsu, Tasaca, Villain', pid:'tbelectricmoto-ultra-bee-brake-upgrade-kit-for-yozma-tuttio-strike-shadow', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:179.0, url:'https://tbelectricmoto.com/products/ultra-bee-brake-upgrade-kit-for-yozma-tuttio-strike-shadow', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:179.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ultra-bee-brake-upgrade-kit-for-yozma-tuttio-strike-shadow', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[], stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-ultra-bee-brake-upgrade-kit-for-yozma-tuttio-strike-shadow.webp'
     },
     {name:'Warp 9 Folding Brake Levers for E-Ride 3.0/SR, Altis, MX5', pid:'tbelectricmoto-warp-9-folding-brake-levers', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:46.0, url:'https://tbelectricmoto.com/products/warp-9-folding-brake-levers', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:46.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-folding-brake-levers', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['altis-delta','ss40'], likely:[], no:[],
      badge:'Warp 9', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-warp-9-folding-brake-levers.webp'
@@ -4901,14 +4901,14 @@ var CATEGORIES = [
     },
     {name:'EBike Garage Moto Brake Conversion Kit (Ultra Bee brakes) - E-Ride Pro SS 3.0/SR/4.0', pid:'tbelectricmoto-ebike-garage-rear-single-caliper-moto-brake-conversion-kit-e-ride-pro-ss-3-0-sr', tier:'premium',
      prices:[
-      {v:'TB Electric Moto', p:444, url:'https://tbelectricmoto.com/products/ebike-garage-rear-single-caliper-moto-brake-conversion-kit-e-ride-pro-ss-3-0-sr', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:444, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebike-garage-rear-single-caliper-moto-brake-conversion-kit-e-ride-pro-ss-3-0-sr', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['ss40'], likely:[], no:[],
      stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-ebike-garage-rear-single-caliper-moto-brake-conversion-kit-e-ride-pro-ss-3-0-sr.webp'
     },
     {name:'EBike Garage Foot Brake Kit - E-Ride Pro SS 3.0/SR/4.0', pid:'tbelectricmoto-ebike-garage-foot-brake-kit-for-e-ride-pro-ss-3-0-sr', tier:'premium',
      prices:[
-      {v:'TB Electric Moto', p:308, url:'https://tbelectricmoto.com/products/ebike-garage-foot-brake-kit-for-e-ride-pro-ss-3-0-sr', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:308, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebike-garage-foot-brake-kit-for-e-ride-pro-ss-3-0-sr', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:['ss40'], likely:[], no:[],
      stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-ebike-garage-foot-brake-kit-for-e-ride-pro-ss-3-0-sr.webp'
@@ -5262,7 +5262,7 @@ var CATEGORIES = [
     {name:'Stock plastics', prices:[]},
     {name:'Guts Racing Seat Cover', pid:'guts-seat-cover', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:79.99, url:'https://tbelectricmoto.com/products/guts-custom-seat-cover', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:79.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-custom-seat-cover', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:['altis-delta','arctic-leopard-xe-pro-s','lightbee','mx4','mx5','sr','ss20','ss30','tuttio-soleil01','ultrabee','ventus-plus'], likely:['komodo','storm-bee','ventus-evo'], no:[],
@@ -5310,7 +5310,7 @@ var CATEGORIES = [
     },
     {name:'ECD Customs Ultra Bee Solid Color Frame Wrap', pid:'ecd-wrap-ultrabee-solid', tier:'mid',
      prices:[
-      {v:'TB Electric', p:110, url:'https://tbelectricmoto.com/products/surron-ultra-bee-solid-color-frame-wrap', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric', p:110, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/surron-ultra-bee-solid-color-frame-wrap', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:["ultrabee"], likely:[], no:[],
@@ -5318,7 +5318,7 @@ var CATEGORIES = [
     },
     {name:'ECD Customs Talaria Sting MX3/MX4 Solid Color Frame Wrap', pid:'ecd-wrap-talaria-solid', tier:'mid',
      prices:[
-      {v:'TB Electric', p:110, url:'https://tbelectricmoto.com/products/talaria-sting-solid-color-frame-wrap', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric', p:110, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-sting-solid-color-frame-wrap', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:["mx4"], likely:[], no:[],
@@ -5326,7 +5326,7 @@ var CATEGORIES = [
     },
     {name:'ECD Customs Surron LBX Solid Color Frame Wrap', pid:'ecd-wrap-lbx-solid', tier:'mid',
      prices:[
-      {v:'TB Electric', p:110, url:'https://tbelectricmoto.com/products/surron-lbx-solid-color-frame-wrap', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric', p:110, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/surron-lbx-solid-color-frame-wrap', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:["lightbee"], likely:[], no:[],
@@ -5334,7 +5334,7 @@ var CATEGORIES = [
     },
     {name:'ECD Customs 79Bike Falcon Solid Color Frame Wrap', pid:'ecd-wrap-79bike-solid', tier:'mid',
      prices:[
-      {v:'TB Electric', p:110, url:'https://tbelectricmoto.com/products/79bike-solid-color-frame-wrap-m-pro-gt-ventus', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric', p:110, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/79bike-solid-color-frame-wrap-m-pro-gt-ventus', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:["falcon-pro","falcon-gt"], likely:[], no:[],
@@ -5403,21 +5403,21 @@ var CATEGORIES = [
     },
     {name:'Talaria Komodo OEM Replacement Rear Fender', pid:'tbelectricmoto-talaria-komodo-oem-replacement-rear-fender', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:14.99, url:'https://tbelectricmoto.com/products/talaria-komodo-oem-replacement-rear-fender', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:14.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-replacement-rear-fender', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:["komodo"], likely:[], no:[],
      badge:'Plastics', stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-talaria-komodo-oem-replacement-rear-fender.webp'
     },
     {name:'Sur-Ron Light Bee Rear Fender', pid:'tbelectricmoto-sur-ron-light-bee-rear-fender', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:16, url:'https://tbelectricmoto.com/products/sur-ron-light-bee-rear-fender', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:16, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/sur-ron-light-bee-rear-fender', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["lightbee"], likely:[], no:[],
      badge:'Plastics', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-sur-ron-light-bee-rear-fender.webp'
     },
     {name:'Talaria Komodo OEM Replacement Battery Cover Fender', pid:'tbelectricmoto-talaria-komodo-oem-replacement-battery-cover-fender', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:17.99, url:'https://tbelectricmoto.com/products/talaria-komodo-oem-replacement-battery-cover-fender', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:17.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-replacement-battery-cover-fender', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["komodo"], likely:[], no:[],
      badge:'Plastics', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-talaria-komodo-oem-replacement-battery-cover-fender.webp'
@@ -5438,7 +5438,7 @@ var CATEGORIES = [
     },
     {name:'Talaria Komodo OEM Replacement Front Number Plate', pid:'tbelectricmoto-talaria-komodo-oem-replacement-front-number-plate', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:19.99, url:'https://tbelectricmoto.com/products/talaria-komodo-oem-replacement-front-number-plate', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:19.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-replacement-front-number-plate', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["komodo"], likely:[], no:[],
      badge:'Plastics', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-talaria-komodo-oem-replacement-front-number-plate.webp'
@@ -5467,7 +5467,7 @@ var CATEGORIES = [
     },
     {name:'Talaria Komodo OEM Replacement Front Fender', pid:'tbelectricmoto-talaria-komodo-oem-replacement-front-fender', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:29.99, url:'https://tbelectricmoto.com/products/talaria-komodo-oem-replacement-front-fender', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:29.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-replacement-front-fender', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["komodo"], likely:[], no:[],
      badge:'Plastics', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-talaria-komodo-oem-replacement-front-fender.webp'
@@ -6216,14 +6216,14 @@ var CATEGORIES = [
     },
     {name:'Tuttio Soleil01 Carbon Fiber Effect Front Fender', pid:'tbelectricmoto-tuttio-soleil01-carbon-fiber-effect-front-fender', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:30.0, url:'https://tbelectricmoto.com/products/tuttio-soleil01-carbon-fiber-effect-front-fender', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:30.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-carbon-fiber-effect-front-fender', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[],
      badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tuttio-soleil01-carbon-fiber-effect-front-fender.webp'
     },
     {name:'Tuttio Soleil01 Carbon Fiber Effect Rear Fender', pid:'tbelectricmoto-tuttio-soleil01-carbon-fiber-effect-rear-fender', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:30.0, url:'https://tbelectricmoto.com/products/tuttio-soleil01-carbon-fiber-effect-rear-fender', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:30.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-carbon-fiber-effect-rear-fender', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[],
      badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tuttio-soleil01-carbon-fiber-effect-rear-fender.webp'
@@ -6435,14 +6435,14 @@ var CATEGORIES = [
     },
     {name:'E-Ride Pro Front Number Plate', pid:'tbelectricmoto-e-ride-pro-front-number-plate', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:26, url:'https://tbelectricmoto.com/products/e-ride-pro-front-number-plate', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:26, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/e-ride-pro-front-number-plate', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['ss40'], likely:[], no:[],
      stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-e-ride-pro-front-number-plate.webp'
     },
     {name:'E-Ride Pro Real Carbon Fiber Plastics', pid:'tbelectricmoto-e-ride-pro-real-carbon-fiber-plastics', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:70, url:'https://tbelectricmoto.com/products/e-ride-pro-real-carbon-fiber-plastics', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:70, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/e-ride-pro-real-carbon-fiber-plastics', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['ss40'], likely:[], no:[],
      stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-e-ride-pro-real-carbon-fiber-plastics.webp'
@@ -6940,7 +6940,7 @@ var CATEGORIES = [
     },
     {name:'Upgraded Headlight "Baja Light" Battery Powered', pid:'tbelectricmoto-upgraded-headlight-baja-light-battery-powered', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:42.99, url:'https://tbelectricmoto.com/products/upgraded-headlight-baja-light-battery-powered', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:42.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/upgraded-headlight-baja-light-battery-powered', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[], stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-upgraded-headlight-baja-light-battery-powered.webp'
     },
@@ -7115,7 +7115,7 @@ var CATEGORIES = [
     },
     {name:'Prickly 50mm Rise Handlebar (31.8mm)', pid:'prickly-50mm-318', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:100, url:'https://tbelectricmoto.com/products/prickly-50mm-rise-31-8mm-bars', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:100, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/prickly-50mm-rise-31-8mm-bars', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:['lightbee','ss20','sr','mx4','mx5','ventus-plus','ss30','ss40'], likely:['ventus-evo','ultrabee','storm-bee','komodo','bonnell-805rx','arctic-xd','arctic-leopard-xe-pro-s-enduro'], no:[],
@@ -7123,7 +7123,7 @@ var CATEGORIES = [
     },
     {name:'Prickly 50mm Rise Handlebar (35mm)', pid:'prickly-50mm-35', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:100, url:'https://tbelectricmoto.com/products/prickly-50mm-rise35mm-bars', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:100, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/prickly-50mm-rise35mm-bars', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:["lightbee","ss20","sr","mx4","mx5"], likely:["ss30","ss40"], no:[],
@@ -7139,7 +7139,7 @@ var CATEGORIES = [
     },
     {name:'Rippin Moto RISE3 E-Moto Handlebars', pid:'rippin-moto-rise3', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:89, url:'https://tbelectricmoto.com/products/rise3-e-moto-handlebars', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:89, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/rise3-e-moto-handlebars', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:['lightbee','mx4','mx5','ss30','sr','ventus-plus','arctic-leopard-xe-pro-s-enduro','arctic-leopard-xf','ss20'], likely:[], no:[],
@@ -7147,7 +7147,7 @@ var CATEGORIES = [
     },
     {name:'Renthal FatBar Lite 35', pid:'renthal-fatbar-lite-35', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:91.26, url:'https://tbelectricmoto.com/products/renthal-fatbar-lite-35-40mm-rise-gold', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:91.26, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/renthal-fatbar-lite-35-40mm-rise-gold', chk:'2026-12-12', stock:'out_of_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:[], likely:["lightbee","mx4","mx5","sr","ss30","ultrabee","ventus-plus"], no:[],
@@ -7162,14 +7162,14 @@ var CATEGORIES = [
     },
       {name:'Talaria Komodo OEM Handlebar Base', pid:'tbelectricmoto-talaria-komodo-oem-handlebar-base', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:18.99, url:'https://tbelectricmoto.com/products/talaria-komodo-oem-handlebar-base', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:18.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-handlebar-base', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["komodo"], likely:[], no:[],
      badge:'Handlebar', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-talaria-komodo-oem-handlebar-base.webp'
     },
     {name:'Warp 9 Talaria Komodo 1" Bar Risers', pid:'tbelectricmoto-talaria-komodo-1-bar-risers', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:27, url:'https://tbelectricmoto.com/products/talaria-komodo-1-bar-risers', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:27, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-1-bar-risers', chk:'2026-12-12', stock:'in_stock', aff:true},
       {v:'GritShift', p:29.89, url:'https://gritshift.com/products/warp-9-talaria-komodo-1-inch-bar-risers', chk:'2026-12-12', stock:'in_stock'},
       {v:'Charged Cycle Works', p:27, url:'https://chargedcycleworks.com/products/talaria-komodo-1-bar-risers', chk:'2026-12-12', stock:'in_stock'},
      ],
@@ -7178,7 +7178,7 @@ var CATEGORIES = [
     },
     {name:'Surron Ultra Bee CNC Bar Mount', pid:'tbelectricmoto-surron-ultra-bee-bar-mount', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:36, url:'https://tbelectricmoto.com/products/surron-ultra-bee-bar-mount', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:36, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/surron-ultra-bee-bar-mount', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["ultrabee"], likely:[], no:[],
      badge:'Handlebar', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-surron-ultra-bee-bar-mount.webp'
@@ -7220,14 +7220,14 @@ var CATEGORIES = [
     },
     {name:'Handlebar Riser CNC Aluminum 15mm | Surron Ultra Bee', pid:'tbelectricmoto-handlebar-riser-cnc-aluminum-15mm-surron-ultra-bee', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:39, url:'https://tbelectricmoto.com/products/handlebar-riser-cnc-aluminum-15mm-surron-ultra-bee', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:39, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/handlebar-riser-cnc-aluminum-15mm-surron-ultra-bee', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["ultrabee"], likely:[], no:[],
      badge:'Handlebar', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-handlebar-riser-cnc-aluminum-15mm-surron-ultra-bee.webp'
     },
     {name:'Sur-Ron Light Bee Handlebar Mount', pid:'tbelectricmoto-sur-ron-light-bee-handlebar-mount', tier:'mid',
      prices:[
-      {v:'TB Electric Moto', p:60, url:'https://tbelectricmoto.com/products/sur-ron-light-bee-handlebar-mount', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:60, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/sur-ron-light-bee-handlebar-mount', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["lightbee"], likely:[], no:[],
      badge:'Handlebar', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-sur-ron-light-bee-handlebar-mount.webp'
@@ -7368,7 +7368,7 @@ var CATEGORIES = [
     {name:'Handlebar Shims converts 31.8 to 28.6 MX Bars', pid:'chargedcycleworks-handlebar-shims-31-8-to-28-6', tier:'budget',
      prices:[
       {v:'Charged Cycle Works', p:9.99, url:'https://chargedcycleworks.com/products/handlebar-shims-converts-31-8-to-28-6-mx-bars', chk:'2026-12-12', stock:'out_of_stock'},
-      {v:'TB Electric Moto', p:9.99, url:'https://tbelectricmoto.com/products/handlebar-shims-converts-31-8-to-28-6-mx-bars', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:9.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/handlebar-shims-converts-31-8-to-28-6-mx-bars', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:['altis-delta','rawrr-mantis-x'], likely:['rawrr-mantis-72v'], no:[],
      stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/chargedcycleworks-handlebar-shims-31-8-to-28-6.webp'
@@ -7537,7 +7537,7 @@ var CATEGORIES = [
     },
     {name:'ODI Podium Handlebars 7/8th For Altis Sigma, Delta, RTR', pid:'tbelectricmoto-odi-podium-handlebars-7-8th-altis-sigma-rtr', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:89.95, url:'https://tbelectricmoto.com/products/odi-podium-handlebars-7-8th-altis-sigma-rtr', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:89.95, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/odi-podium-handlebars-7-8th-altis-sigma-rtr', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:['altis-delta'], likely:[], no:[],
      badge:'Odi', stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-odi-podium-handlebars-7-8th-altis-sigma-rtr.webp'
@@ -7804,7 +7804,7 @@ var CATEGORIES = [
     },
     {name:'Ventus One Charger (Ventus OEM)', pid:'tbelectricmoto-ventus-one-charger-ventus-oem', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:295, url:'https://tbelectricmoto.com/products/ventus-one-charger-ventus-oem', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:295, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-one-charger-ventus-oem', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["ventus-plus"], likely:[], no:[],
      badge:'Charger', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-ventus-one-charger-ventus-oem.webp'
@@ -7818,21 +7818,21 @@ var CATEGORIES = [
     },
     {name:'Warp 9 Surron Light Bee Charger Extension Cord', pid:'tbelectricmoto-warp-9-surron-light-bee-charger-extension-cord', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:33, url:'https://tbelectricmoto.com/products/warp-9-surron-light-bee-charger-extension-cord', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:33, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-surron-light-bee-charger-extension-cord', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:["lightbee"], likely:[], no:[],
      badge:'Charger', stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-warp-9-surron-light-bee-charger-extension-cord.webp'
     },
     {name:'Warp 9 Surron Ultra Bee Charger Extension Cord', pid:'tbelectricmoto-warp-9', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:36, url:'https://tbelectricmoto.com/products/warp-9', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:36, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:["ultrabee"], likely:[], no:[],
      badge:'Charger', stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-warp-9.webp'
     },
     {name:'Warp 9 Surron Light Bee & Ultra Bee Wall Charger Mount', pid:'tbelectricmoto-warp-9-surron-light-bee-ultra-bee-wall-charger-mount', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:49, url:'https://tbelectricmoto.com/products/warp-9-surron-light-bee-ultra-bee-wall-charger-mount', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:49, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-surron-light-bee-ultra-bee-wall-charger-mount', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:["ultrabee", "lightbee"], likely:[], no:[],
      badge:'Charger', stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-warp-9-surron-light-bee-ultra-bee-wall-charger-mount.webp'
@@ -7973,7 +7973,7 @@ var CATEGORIES = [
     },
       {name:'Surron Ultra Bee CNC Brake Lever Clamp', pid:'tbelectricmoto-surron-ultra-bee-cnc-brake-lever-clamp', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:6, url:'https://tbelectricmoto.com/products/surron-ultra-bee-cnc-brake-lever-clamp', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:6, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/surron-ultra-bee-cnc-brake-lever-clamp', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["ultrabee"], likely:[], no:[],
      badge:'Controls', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-surron-ultra-bee-cnc-brake-lever-clamp.webp'
@@ -8008,7 +8008,7 @@ var CATEGORIES = [
     },
     {name:'Talaria Komodo OEM Handlebar Upper Clamp (No Headlight Mount)', pid:'tbelectricmoto-talaria-komodo-oem-handlebar-upper-clamp-no-headlight-m', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:18.99, url:'https://tbelectricmoto.com/products/talaria-komodo-oem-handlebar-upper-clamp-no-headlight-mount', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:18.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-handlebar-upper-clamp-no-headlight-mount', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["komodo"], likely:[], no:[],
      badge:'Controls', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-talaria-komodo-oem-handlebar-upper-clamp-no-headlight-m.webp'
@@ -8668,14 +8668,14 @@ var CATEGORIES = [
     },
     {name:'Tuttio Soleil01 OEM Replacement Throttle With Keys & Display', pid:'tbelectricmoto-tuttio-soleil01-replacement-throttle', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:35.99, url:'https://tbelectricmoto.com/products/tuttio-soleil01-replacement-throttle', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:35.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-throttle', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[],
      badge:'Tuttio', stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tuttio-soleil01-replacement-throttle.webp'
     },
     {name:'Upgraded Handlebar Grips', pid:'tbelectricmoto-upgraded-handlebar-grips', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:9.99, url:'https://tbelectricmoto.com/products/upgraded-handlebar-grips', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:9.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/upgraded-handlebar-grips', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['tuttio-soleil01','ss40'], likely:[], no:[], stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-upgraded-handlebar-grips.webp'
     },
@@ -8881,7 +8881,7 @@ var CATEGORIES = [
     },
     {name:'TB Heavy Duty Direct Mount Stem', pid:'tbelectricmoto-tb-direct-mount-stem-2', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:70, url:'https://tbelectricmoto.com/products/tb-direct-mount-stem-2', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:70, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tb-direct-mount-stem-2', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['ss40'], likely:[], no:[],
      stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tb-direct-mount-stem-2.webp'
@@ -8895,7 +8895,7 @@ var CATEGORIES = [
     },
     {name:'Warp 9 CNC E-Ride Pro Display Mount', pid:'tbelectricmoto-warp-9-e-ride-pro-display', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:55, url:'https://tbelectricmoto.com/products/warp-9-e-ride-pro-display', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:55, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-e-ride-pro-display', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['ss40'], likely:[], no:[],
      stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-warp-9-e-ride-pro-display.webp'
@@ -9211,7 +9211,7 @@ var CATEGORIES = [
     },
       {name:'DirtyBike Final Drive Front Sprocket Surron LBX', pid:'tbelectricmoto-dirtybike-final-drive-front-sprocket-surron-lbx', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:6, url:'https://tbelectricmoto.com/products/dirtybike-final-drive-front-sprocket-surron-lbx', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:6, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dirtybike-final-drive-front-sprocket-surron-lbx', chk:'2026-12-12', stock:'in_stock', aff:true},
       {v:'Howling Moto', p:6, url:'https://howlingmoto.com/products/final-drive-front-sprocket-14t-surron-lbx', chk:'2026-12-12', stock:'in_stock'},
       {v:'REV Rides', p:6, url:'https://revrides.com/products/dirtybike-final-drive-front-sprocket-surron-lbx', chk:'2026-12-12', stock:'in_stock'},
      ],
@@ -9220,7 +9220,7 @@ var CATEGORIES = [
     },
     {name:'DirtyBike 420 Primary Chain Drive Alignment Shim Surron LBX', pid:'tbelectricmoto-dirtybike-420-primary-chain-drive-alignment-shim-surron', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:6.95, url:'https://tbelectricmoto.com/products/dirtybike-420-primary-chain-drive-alignment-shim-surron-lbx', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:6.95, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dirtybike-420-primary-chain-drive-alignment-shim-surron-lbx', chk:'2026-12-12', stock:'in_stock', aff:true},
       {v:'Howling Moto', p:6.95, url:'https://howlingmoto.com/products/420-primary-chain-drive-alignment-shim-surron-lbx', chk:'2026-12-12', stock:'in_stock'},
      ],
      fits:["lightbee"], likely:[], no:[],
@@ -9249,7 +9249,7 @@ var CATEGORIES = [
     },
     {name:'TB E-Ride Pro SS Belt Cover', pid:'tbelectricmoto-e-ride-pro-ss-motor-cover', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:20, url:'https://tbelectricmoto.com/products/e-ride-pro-ss-motor-cover', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:20, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/e-ride-pro-ss-motor-cover', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["ss20"], likely:[], no:[],
      badge:'Drivetrain', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-e-ride-pro-ss-motor-cover.webp'
@@ -9263,7 +9263,7 @@ var CATEGORIES = [
     },
     {name:'EBMX Sprocket For E-Ride Pro SR/3.0 48T', pid:'tbelectricmoto-ebmx-sprocket-for-e-ride-pro-sr-3-0', tier:'mid',
      prices:[
-      {v:'TB Electric Moto', p:60, url:'https://tbelectricmoto.com/products/ebmx-sprocket-for-e-ride-pro-sr-3-0', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:60, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebmx-sprocket-for-e-ride-pro-sr-3-0', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['sr','ss40'], likely:[], no:[],
      badge:'Drivetrain', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-ebmx-sprocket-for-e-ride-pro-sr-3-0.webp'
@@ -10029,40 +10029,40 @@ var CATEGORIES = [
     {name:'E-Moto Shift Lock Stunt Pegs for Tuttio Soleil01', pid:'tbelectricmoto-e-moto-shift-lock-stunt-pegs-for-tuttio-soleil01', tier:'budget',
      prices:[
       {v:'Howling Moto', p:36.0, url:'https://howlingmoto.com/products/e-moto-shift-lock-stunt-pegs-for-tuttio-soleil01', chk:'2026-12-12', stock:'out_of_stock'},
-      {v:'TB Electric Moto', p:36.0, url:'https://tbelectricmoto.com/products/e-moto-shift-lock-stunt-pegs-for-tuttio-soleil01', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:36.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/e-moto-shift-lock-stunt-pegs-for-tuttio-soleil01', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[], stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-e-moto-shift-lock-stunt-pegs-for-tuttio-soleil01.webp'
     },
     {name:'Renthal 420 R-1 Works Chain', pid:'tbelectricmoto-renthal-420-r-1-works-chain', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:61.56, url:'https://tbelectricmoto.com/products/renthal-420-r-1-works-chain', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:61.56, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/renthal-420-r-1-works-chain', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['altis-delta'], likely:[], no:[],
      badge:'Renthal', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-renthal-420-r-1-works-chain.webp'
     },
     {name:'420 Sprockets for Pitbikes Yozma, Heybike, Tuttio, RTR', pid:'tbelectricmoto-sprockets-for-pitbikes-yozma-heybike-tuttio-rtr', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:25.0, url:'https://tbelectricmoto.com/products/sprockets-for-pitbikes-yozma-heybike-tuttio-rtr', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:25.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/sprockets-for-pitbikes-yozma-heybike-tuttio-rtr', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[], stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-sprockets-for-pitbikes-yozma-heybike-tuttio-rtr.webp'
     },
     {name:'Tuttio Soleil01 Replacement Chain', pid:'tbelectricmoto-tuttio-soleil01-replacement-chain', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:30.0, url:'https://tbelectricmoto.com/products/tuttio-soleil01-replacement-chain', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:30.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-chain', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[],
      badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tuttio-soleil01-replacement-chain.webp'
     },
     {name:'Tuttio Soleil01 Replacement Front Sprocket', pid:'tbelectricmoto-tuttio-soleil01-replacement-front-sprocket', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:8.99, url:'https://tbelectricmoto.com/products/tuttio-soleil01-replacement-front-sprocket', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:8.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-front-sprocket', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[],
      badge:'Tuttio', stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tuttio-soleil01-replacement-front-sprocket.webp'
     },
     {name:'Warp 9 Aluminum 420 Rear Sprocket for Yozma, Heybike, Tuttio, RTR', pid:'tbelectricmoto-warp-9-aluminum-420-rear-sprocket-for-pitbikes-yozma-heybike-tuttio-rtr', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:57.0, url:'https://tbelectricmoto.com/products/warp-9-aluminum-420-rear-sprocket-for-pitbikes-yozma-heybike-tuttio-rtr', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:57.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-aluminum-420-rear-sprocket-for-pitbikes-yozma-heybike-tuttio-rtr', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[],
      badge:'Warp 9', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-warp-9-aluminum-420-rear-sprocket-for-pitbikes-yozma-heybike-tuttio-rtr.webp'
@@ -10199,7 +10199,7 @@ var CATEGORIES = [
     },
     {name:'E-Ride Pro OEM 428 Rear Sprocket (44-58T)', pid:'tbelectricmoto-e-ride-oem-sprocket-for-e-ride-pro-ss-3-0-sr-44-48-50-52', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:55, url:'https://tbelectricmoto.com/products/e-ride-oem-sprocket-for-e-ride-pro-ss-3-0-sr-44-48-50-52', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:55, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/e-ride-oem-sprocket-for-e-ride-pro-ss-3-0-sr-44-48-50-52', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['ss40'], likely:[], no:[],
      stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-e-ride-oem-sprocket-for-e-ride-pro-ss-3-0-sr-44-48-50-52.webp'
@@ -10519,14 +10519,14 @@ var CATEGORIES = [
     },
     {name:'VTB Aetos Gen.2 Bike-Specific Harness Kit (for Aetos Pro / Max / Ultra)', pid:'vtb-aetos-gen2-harness-kit', tier:'accessory',
      prices:[
-      {v:'TB Electric Moto', p:60, url:'https://tbelectricmoto.com/products/ventus-aetos-harness-kits', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:60, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-aetos-harness-kits', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['lightbee','ultrabee','mx4','mx5','sr','ss20','ss30','falcon-pro'], likely:[], no:[],
      stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/vtb-aetos-gen2-harness.webp'
     },
       {name:'Talaria Sting MX4 and XXX OEM Replacement Display', pid:'tbelectricmoto-talaria-sting-oem-replacement-display', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:6, url:'https://tbelectricmoto.com/products/talaria-sting-oem-replacement-display', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:6, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-sting-oem-replacement-display', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["mx4", 'talaria-xxx'], likely:[], no:[],
      badge:'Electrical', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-talaria-sting-oem-replacement-display.webp'
@@ -10554,14 +10554,14 @@ var CATEGORIES = [
     },
     {name:'OEM Ignition Bracket LBX', pid:'tbelectricmoto-oem-ignition-bracket-lbx', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:23, url:'https://tbelectricmoto.com/products/oem-ignition-bracket-lbx', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:23, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/oem-ignition-bracket-lbx', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["lightbee"], likely:[], no:[],
      badge:'Electrical', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-oem-ignition-bracket-lbx.webp'
     },
     {name:'TB E-Ride Pro SS Key Ignition Cover', pid:'tbelectricmoto-tb-e-ride-pro-ss-key-ignition-cover', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:24, url:'https://tbelectricmoto.com/products/tb-e-ride-pro-ss-key-ignition-cover', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:24, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tb-e-ride-pro-ss-key-ignition-cover', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['ss20','ss40'], likely:[], no:[],
      badge:'Electrical', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tb-e-ride-pro-ss-key-ignition-cover.webp'
@@ -10575,7 +10575,7 @@ var CATEGORIES = [
     },
     {name:'Talaria Komodo OEM Ignition and Key Set', pid:'tbelectricmoto-talaria-komodo-oem-ignition-and-key-set', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:42.99, url:'https://tbelectricmoto.com/products/talaria-komodo-oem-ignition-and-key-set', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:42.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-ignition-and-key-set', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["komodo"], likely:[], no:[],
      badge:'Electrical', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-talaria-komodo-oem-ignition-and-key-set.webp'
@@ -10596,7 +10596,7 @@ var CATEGORIES = [
     },
     {name:'Talaria Sting MX5/ XXX Pro OEM Replacement Display', pid:'tbelectricmoto-talaria-sting-mx5-oem-replacement-display', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:180, url:'https://tbelectricmoto.com/products/talaria-sting-mx5-oem-replacement-display', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:180, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-sting-mx5-oem-replacement-display', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["mx5"], likely:[], no:[],
      badge:'Electrical', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-talaria-sting-mx5-oem-replacement-display.webp'
@@ -11551,7 +11551,7 @@ var CATEGORIES = [
     },
     {name:'Talaria Komodo OEM Upper Chain Guard Board', pid:'tbelectricmoto-talaria-komodo-oem-upper-chain-guard-board', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:8.99, url:'https://tbelectricmoto.com/products/talaria-komodo-oem-upper-chain-guard-board', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:8.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-upper-chain-guard-board', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["komodo"], likely:[], no:[],
      badge:'Guard', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-talaria-komodo-oem-upper-chain-guard-board.webp'
@@ -11565,7 +11565,7 @@ var CATEGORIES = [
     },
     {name:'Titanium Chain Guard Bolts (Set of Two) Talaria XXX, MX3, MX4', pid:'tbelectricmoto-titanium-chain-guard-bolts-set-of-two-talaria-xxx-mx3-m', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:9.99, url:'https://tbelectricmoto.com/products/titanium-chain-guard-bolts-set-of-two-talaria-xxx-mx3-mx4', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:9.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/titanium-chain-guard-bolts-set-of-two-talaria-xxx-mx3-mx4', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["mx4", 'talaria-xxx'], likely:[], no:[],
      badge:'Guard', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-titanium-chain-guard-bolts-set-of-two-talaria-xxx-mx3-m.webp'
@@ -11878,7 +11878,7 @@ var CATEGORIES = [
     },
     {name:'Tuttio Soleil01 Carbon Fiber Effect Frame Cover', pid:'tbelectricmoto-tuttio-soleil01-carbon-fiber-effect-frame-cover', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:30.0, url:'https://tbelectricmoto.com/products/tuttio-soleil01-carbon-fiber-effect-frame-cover', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:30.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-carbon-fiber-effect-frame-cover', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[],
      badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tuttio-soleil01-carbon-fiber-effect-frame-cover.webp'
@@ -12011,14 +12011,14 @@ var CATEGORIES = [
     },
     {name:'Prickly Linkage Rebuild Kit For Surron Lightbee', pid:'tbelectricmoto-prickly-linkage-rebuild-kit-for-surron-lightbee', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:18, url:'https://tbelectricmoto.com/products/prickly-linkage-rebuild-kit-for-surron-lightbee', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:18, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/prickly-linkage-rebuild-kit-for-surron-lightbee', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["lightbee"], likely:[], no:[],
      badge:'Linkage', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-prickly-linkage-rebuild-kit-for-surron-lightbee.webp'
     },
     {name:'Warp 9 Ultra Bee Triangle Pivot Bolt Kit', pid:'tbelectricmoto-warp-9-ultra-bee-triangle-pivot-bolt-kit', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:21, url:'https://tbelectricmoto.com/products/warp-9-ultra-bee-triangle-pivot-bolt-kit', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:21, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-ultra-bee-triangle-pivot-bolt-kit', chk:'2026-12-12', stock:'in_stock', aff:true},
       {v:'Charged Cycle Works', p:21.0, url:'https://chargedcycleworks.com/products/warp-9-ultra-bee-triangle-pivot-bolt-kit', chk:'2026-12-12', stock:'out_of_stock'},
      ],
      fits:['ultrabee'], likely:['ultrabee-21kw'], no:[],
@@ -12026,7 +12026,7 @@ var CATEGORIES = [
     },
     {name:'DirtyBike Aluminum Suspension Triangle Surron LBX', pid:'tbelectricmoto-dirtybike-aluminum-suspension-triangle-surron-lbx', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:42, url:'https://tbelectricmoto.com/products/dirtybike-aluminum-suspension-triangle-surron-lbx', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:42, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dirtybike-aluminum-suspension-triangle-surron-lbx', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["lightbee"], likely:[], no:[],
      badge:'Linkage', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-dirtybike-aluminum-suspension-triangle-surron-lbx.webp'
@@ -12339,7 +12339,7 @@ var CATEGORIES = [
     },
     {name:'Bearing Kit | Suspension Triangle | Surron LBX', pid:'tbelectricmoto-bearing-kit-suspension-triangle-surron-lbx', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:11, url:'https://tbelectricmoto.com/products/bearing-kit-suspension-triangle-surron-lbx', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:11, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/bearing-kit-suspension-triangle-surron-lbx', chk:'2026-12-12', stock:'in_stock', aff:true},
       {v:'Charged Cycle Works', p:11, url:'https://chargedcycleworks.com/products/bearing-kit-suspension-triangle-surron-lbx', chk:'2026-12-12', stock:'out_of_stock'},
       {v:'Howling Moto', p:11, url:'https://howlingmoto.com/products/sur-ron-light-bee-lbx-suspension-triangle-needle-bearing-kit-dirtybike', chk:'2026-12-12', stock:'in_stock'},
      ],
@@ -12355,14 +12355,14 @@ var CATEGORIES = [
     },
     {name:'DirtyBike Bearing Kit Swingarm Surron LBX', pid:'tbelectricmoto-dirtybike-bearing-kit-swingarm-surron-lbx', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:16, url:'https://tbelectricmoto.com/products/dirtybike-bearing-kit-swingarm-surron-lbx', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:16, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dirtybike-bearing-kit-swingarm-surron-lbx', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["lightbee"], likely:[], no:[],
      badge:'Maintenance', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-dirtybike-bearing-kit-swingarm-surron-lbx.webp'
     },
     {name:'DirtyBike Bearing Kit Front Wheel Surron LBX Talaria Sting', pid:'tbelectricmoto-dirtybike-bearing-kit-front-wheel-surron-lbx-talaria-st', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:16, url:'https://tbelectricmoto.com/products/dirtybike-bearing-kit-front-wheel-surron-lbx-talaria-sting', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:16, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dirtybike-bearing-kit-front-wheel-surron-lbx-talaria-sting', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["lightbee"], likely:[], no:[],
      badge:'Maintenance', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-dirtybike-bearing-kit-front-wheel-surron-lbx-talaria-st.webp'
@@ -12376,7 +12376,7 @@ var CATEGORIES = [
     },
     {name:'Talaria Komodo OEM Side Kickstand Sensor', pid:'tbelectricmoto-talaria-komodo-oem-side-kickstand-sensor', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:16.39, url:'https://tbelectricmoto.com/products/talaria-komodo-oem-side-kickstand-sensor', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:16.39, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-side-kickstand-sensor', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:["komodo"], likely:[], no:[],
      badge:'Maintenance', stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-talaria-komodo-oem-side-kickstand-sensor.webp'
@@ -12385,7 +12385,7 @@ var CATEGORIES = [
      prices:[
       {v:'Charged Cycle Works', p:18, url:'https://chargedcycleworks.com/products/swingarm-bearing-kit-talaria-sting-mx3-mx4-mx5', chk:'2026-12-12', stock:'in_stock'},
       {v:'GritShift', p:18, url:'https://gritshift.com/products/dirtybike-swingarm-bearing-kit-talaria-sting', chk:'2026-12-12', stock:'in_stock'},
-      {v:'TB Electric Moto', p:18, url:'https://tbelectricmoto.com/products/swingarm-bearing-kit-talaria-sting-mx3-mx4', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:18, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/swingarm-bearing-kit-talaria-sting-mx3-mx4', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["mx4", "mx5"], likely:[], no:[],
      badge:'Maintenance', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/chargedcycleworks-swingarm-bearing-kit-talaria-sting-mx3-mx4-mx5.webp'
@@ -12399,7 +12399,7 @@ var CATEGORIES = [
     },
     {name:'eDirtybike Bearing Kit | Swingarm | E Ride Pro SR and 3.0', pid:'tbelectricmoto-bearing-kit-swingarm-e-ride-pro-sr-and-3-0', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:18, url:'https://tbelectricmoto.com/products/bearing-kit-swingarm-e-ride-pro-sr-and-3-0', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:18, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/bearing-kit-swingarm-e-ride-pro-sr-and-3-0', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['sr'], likely:[], no:[],
      badge:'Maintenance', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-bearing-kit-swingarm-e-ride-pro-sr-and-3-0.webp'
@@ -14834,7 +14834,7 @@ var CATEGORIES = [
     {name:'KKE Billet Foot Pegs for Sur-Ron Ultra Bee', pid:'pegs-kke-ultrabee', tier:'midrange',
      prices:[
       {v:'Charged Cycle Works', p:59.99, url:'https://chargedcycleworks.com/products/kke-footpegs-billet-foot-rest-for-surron-ultra-bee-2023-2024-e-bike-collective', chk:'2026-12-12', stock:'in_stock'},
-      {v:'TB Electric Moto', p:59.99, url:'https://tbelectricmoto.com/products/kke-footpegs-billet-foot-rest-for-surron-ultra-bee-2023-2024-e-bike-collective', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:59.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/kke-footpegs-billet-foot-rest-for-surron-ultra-bee-2023-2024-e-bike-collective', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:['ultrabee'], likely:['arctic-xd','bonnell-805rx','komodo','mx5','sr','ss20','ss30','storm-bee','ultrabee-21kw','ventus-evo','ventus-plus'], no:['ss40'],
@@ -14923,14 +14923,14 @@ var CATEGORIES = [
     },
     {name:'Surron Ultra Bee Footpeg Pins, Springs, and Washers', pid:'tbelectricmoto-ultra-bee-e-moto-footpeg-pins-springs-and-washers', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:12, url:'https://tbelectricmoto.com/products/ultra-bee-e-moto-footpeg-pins-springs-and-washers', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:12, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ultra-bee-e-moto-footpeg-pins-springs-and-washers', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["ultrabee"], likely:[], no:[],
      badge:'Pegs', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-ultra-bee-e-moto-footpeg-pins-springs-and-washers.webp'
     },
     {name:'DirtyBike Aluminum Foot Peg Support Brace Surron LBX', pid:'tbelectricmoto-dirtybike-aluminum-foot-peg-support-brace-surron-lbx', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:12, url:'https://tbelectricmoto.com/products/dirtybike-aluminum-foot-peg-support-brace-surron-lbx', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:12, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dirtybike-aluminum-foot-peg-support-brace-surron-lbx', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["lightbee"], likely:[], no:[],
      badge:'Pegs', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-dirtybike-aluminum-foot-peg-support-brace-surron-lbx.webp'
@@ -14944,7 +14944,7 @@ var CATEGORIES = [
     },
     {name:'E Ride Pro OEM Foot Peg Mount Bracket For E-Ride S/SS 1.0/SS 2.0/SS 3.0/SR', pid:'tbelectricmoto-e-ride-pro-foot-peg-mount-bracket-s-ss2-0-ss3-0-sr', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:19, url:'https://tbelectricmoto.com/products/e-ride-pro-foot-peg-mount-bracket-s-ss2-0-ss3-0-sr', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:19, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/e-ride-pro-foot-peg-mount-bracket-s-ss2-0-ss3-0-sr', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['ss30','ss20','ss40'], likely:[], no:[],
      badge:'Pegs', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-e-ride-pro-foot-peg-mount-bracket-s-ss2-0-ss3-0-sr.webp'
@@ -15319,7 +15319,7 @@ var CATEGORIES = [
     },
     {name:'Tuttio Soleil01 CNC Upgraded Footpegs', pid:'tbelectricmoto-tuttio-soleil01-cnc-footpegs', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:35.0, url:'https://tbelectricmoto.com/products/tuttio-soleil01-cnc-footpegs', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:35.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-cnc-footpegs', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[],
      badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tuttio-soleil01-cnc-footpegs.webp'
@@ -15371,7 +15371,7 @@ var CATEGORIES = [
     },
     {name:'KyVex Billet Footpeg Bracket - E-Ride Pro SS 3.0/4.0/SR', pid:'tbelectricmoto-kyvex-billet-footpeg-bracket-compatible-w-e-ride-pro-ss-3-0-4-0-and-sr', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:260, url:'https://tbelectricmoto.com/products/kyvex-billet-footpeg-bracket-compatible-w-e-ride-pro-ss-3-0-4-0-and-sr', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:260, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/kyvex-billet-footpeg-bracket-compatible-w-e-ride-pro-ss-3-0-4-0-and-sr', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['ss40'], likely:[], no:[],
      stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-kyvex-billet-footpeg-bracket-compatible-w-e-ride-pro-ss-3-0-4-0-and-sr.webp'
@@ -15392,7 +15392,7 @@ var CATEGORIES = [
     },
     {name:'EMoto-X Upgraded Foot Pegs', pid:'tbelectricmoto-emoto-x-upgraded-foot-pegs', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:124.95, url:'https://tbelectricmoto.com/products/emoto-x-upgraded-foot-pegs', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:124.95, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/emoto-x-upgraded-foot-pegs', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['ss40'], likely:[], no:[],
      stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-emoto-x-upgraded-foot-pegs.webp'
@@ -15524,7 +15524,7 @@ var CATEGORIES = [
     },
     {name:'Guts Seat Cover - Sur-Ron Light Bee', pid:'seat-guts-lightbee-cover', tier:'premium',
      prices:[
-      {v:'TB Electric Moto', p:79.99, url:'https://tbelectricmoto.com/products/guts-custom-seat-cover', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:79.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-custom-seat-cover', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:["lightbee","mx4","mx5","sr","ss20","ss30","ultrabee","ventus-plus"], likely:["arctic-xd","bonnell-805rx","ss40","storm-bee","komodo","ventus-evo"], no:[],
@@ -15549,7 +15549,7 @@ var CATEGORIES = [
     {name:"E Ride Pro SS OEM Seat (E7165)", pid:'voro-eride-ss-seat', tier:'OEM',
      prices:[
       {v:'VORO Motors', p:44.95, url:'https://voromotors.com/products/seat-for-e-ride-pro-ss', chk:'2026-12-03', stock:'out_of_stock'},
-      {v:'TB Electric Moto', p:9, url:'https://tbelectricmoto.com/products/warp-9-surron-ultra-bee-seat-spacer', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:9, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-surron-ultra-bee-seat-spacer', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['ss20','ultrabee','ss30'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/voro-eride-ss-seat.webp'
@@ -15626,7 +15626,7 @@ var CATEGORIES = [
     },
     {name:'Guts Seat Cover for Talaria Komodo', pid:'tbelectricmoto-guts-seat-cover-for-talaria-komodo', tier:'mid',
      prices:[
-      {v:'TB Electric Moto', p:79.99, url:'https://tbelectricmoto.com/products/guts-seat-cover-for-talaria-komodo', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:79.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-seat-cover-for-talaria-komodo', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["komodo"], likely:[], no:[],
      badge:'Seat', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-guts-seat-cover-for-talaria-komodo.webp'
@@ -15768,21 +15768,21 @@ var CATEGORIES = [
     },
     {name:'Guts Custom Seat Cover RF1 Design', pid:'tbelectricmoto-guts-custom-seat-cover-rf1-design', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:99.99, url:'https://tbelectricmoto.com/products/guts-custom-seat-cover-rf1-design', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:99.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-custom-seat-cover-rf1-design', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[],
      badge:'Guts', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-guts-custom-seat-cover-rf1-design.webp'
     },
     {name:'Guts Seat Cover for Tuttio Soleil01', pid:'tbelectricmoto-guts-seat-cover-for-tuttio-soleil01', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:79.99, url:'https://tbelectricmoto.com/products/guts-seat-cover-for-tuttio-soleil01', chk:'2026-12-12', stock:'out_of_stock'},
+      {v:'TB Electric Moto', p:79.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-seat-cover-for-tuttio-soleil01', chk:'2026-12-12', stock:'out_of_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[],
      badge:'Guts', stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-guts-seat-cover-for-tuttio-soleil01.webp'
     },
     {name:'Tuttio Soleil01 Complete Replacement Seat', pid:'tbelectricmoto-tuttio-soleil01-replacement-seat', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:35.99, url:'https://tbelectricmoto.com/products/tuttio-soleil01-replacement-seat', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:35.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-seat', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['tuttio-soleil01'], likely:[], no:[],
      badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tuttio-soleil01-replacement-seat.webp'
@@ -15841,7 +15841,7 @@ var CATEGORIES = [
     },
     {name:'E-Ride Pro Fatty Upgraded Seat', pid:'tbelectricmoto-e-ride-pro-fatty-upgraded-seat', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:55, url:'https://tbelectricmoto.com/products/e-ride-pro-fatty-upgraded-seat', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:55, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/e-ride-pro-fatty-upgraded-seat', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['ss40'], likely:[], no:[],
      stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-e-ride-pro-fatty-upgraded-seat.webp'
@@ -15942,7 +15942,7 @@ var CATEGORIES = [
     },
     {name:'Tusk Plug and Play Turn Signal Kit', pid:'street-tusk-signal-kit', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:169.99, url:'https://tbelectricmoto.com/products/tusk-plug-and-play-turn-signal-kit', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:169.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tusk-plug-and-play-turn-signal-kit', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      
       {v:'GritShift', p:189.89, url:'https://gritshift.com/products/ebike-turn-signal-kit', chk:'2026-12-12', stock:'in_stock'},
@@ -15952,7 +15952,7 @@ var CATEGORIES = [
     },
     {name:'Project 9 Talaria Sting MX4/MX5 Turn Signal Kit', pid:'street-project9-talaria', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:195.95, url:'https://tbelectricmoto.com/products/project-9-talaria-sting-mx4-5-turn-signal-kit', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:195.95, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/project-9-talaria-sting-mx4-5-turn-signal-kit', chk:'2026-12-12', stock:'in_stock', aff:true},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:["mx4","mx5"], likely:[], no:[],
@@ -15980,14 +15980,14 @@ var CATEGORIES = [
     },
     {name:'Headlight Adapter Yozma IN10 to Surron Light Bee Light', pid:'tbelectricmoto-headlight-adapter-yozma-in10-to-surron-light-bee-light', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:9.99, url:'https://tbelectricmoto.com/products/headlight-adapter-yozma-in10-to-surron-light-bee-light', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:9.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/headlight-adapter-yozma-in10-to-surron-light-bee-light', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["lightbee"], likely:[], no:[],
      badge:'Street', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-headlight-adapter-yozma-in10-to-surron-light-bee-light.webp'
     },
     {name:'Headlight Adapter Talaria Sting Mx4 to Surron Light Bee', pid:'tbelectricmoto-headlight-adapter-talaria-sting-mx4-to-surron-light-bee', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:9.99, url:'https://tbelectricmoto.com/products/headlight-adapter-talaria-sting-mx4-to-surron-light-bee', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:9.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/headlight-adapter-talaria-sting-mx4-to-surron-light-bee', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["lightbee", "mx4"], likely:[], no:[],
      badge:'Street', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-headlight-adapter-talaria-sting-mx4-to-surron-light-bee.webp'
@@ -16008,7 +16008,7 @@ var CATEGORIES = [
     },
     {name:'GritShift Blazer LED Headlight for Talaria (Talaria Sting MX4/MX5 Only)', pid:'tbelectricmoto-gritshift-blazer-led-headlight-for-talaria-mx4-talaria', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:19, url:'https://tbelectricmoto.com/products/gritshift-blazer-led-headlight-for-talaria-mx4-talaria-sting-mx4-r-only', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:19, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/gritshift-blazer-led-headlight-for-talaria-mx4-talaria-sting-mx4-r-only', chk:'2026-12-12', stock:'in_stock', aff:true},
      
       {v:'GritShift', p:19.99, url:'https://gritshift.com/products/gritshift-blazer-led-headlight-for-talaria-mx4', chk:'2026-12-12', stock:'in_stock'},
      ],
@@ -16035,7 +16035,7 @@ var CATEGORIES = [
     },
     {name:'Project 9 Cyber Tail Light for Talaria Sting MX4/MX5', pid:'tbelectricmoto-project-9-cyber-tail-light-for-talaria-sting-mx4', tier:'mid',
      prices:[
-      {v:'TB Electric Moto', p:59.95, url:'https://tbelectricmoto.com/products/project-9-cyber-tail-light-for-talaria-sting-mx4', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:59.95, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/project-9-cyber-tail-light-for-talaria-sting-mx4', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["mx5", "mx4"], likely:[], no:[],
      badge:'Street', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-project-9-cyber-tail-light-for-talaria-sting-mx4.webp'
@@ -16277,7 +16277,7 @@ var CATEGORIES = [
     },
     {name:'DirtyBike Swingarm Alignment Tool for Sur-Ron Ultra Bee', pid:'tbelectricmoto-dirtybike-swingarm-alignment-tool-for-sur-ron-ultra-bee', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:14, url:'https://tbelectricmoto.com/products/dirtybike-swingarm-alignment-tool-for-sur-ron-ultra-bee', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:14, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dirtybike-swingarm-alignment-tool-for-sur-ron-ultra-bee', chk:'2026-12-12', stock:'in_stock', aff:true},
       {v:'Howling Moto', p:14, url:'https://howlingmoto.com/products/swingarm-alignment-tool-surron-ultra-bee', chk:'2026-12-12', stock:'in_stock'},
       {v:'GritShift', p:14, url:'https://gritshift.com/products/dirtybike-swingarm-alignment-tool-sur-ron-ultra-bee', chk:'2026-12-12', stock:'in_stock'},
      ],
@@ -16286,14 +16286,14 @@ var CATEGORIES = [
     },
     {name:'Tusk Surron Light Bee Swingarm Castle Nut Socket', pid:'tbelectricmoto-tusk-surron-light-bee-swingarm-castle-nut-socket', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:14.99, url:'https://tbelectricmoto.com/products/tusk-surron-light-bee-swingarm-castle-nut-socket', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:14.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tusk-surron-light-bee-swingarm-castle-nut-socket', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["lightbee"], likely:[], no:[],
      badge:'Swingarm', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tusk-surron-light-bee-swingarm-castle-nut-socket.webp'
     },
     {name:'Talaria Komodo OEM Rear Swingarm Bolt', pid:'tbelectricmoto-talaria-komodo-oem-rear-swingarm-bolt', tier:'OEM',
      prices:[
-      {v:'TB Electric Moto', p:23.99, url:'https://tbelectricmoto.com/products/talaria-komodo-oem-rear-swingarm-bolt', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:23.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-rear-swingarm-bolt', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:["komodo"], likely:[], no:[],
      badge:'Swingarm', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-talaria-komodo-oem-rear-swingarm-bolt.webp'
@@ -16892,7 +16892,7 @@ var CATEGORIES = [
     },
     {name:'E-Ride Pro SR Fatty Off-Road Tire 100/90-18', pid:'tbelectricmoto-fattyoff-road-100-90-18-rear-tire-tube-rim-strip', tier:'mid',
      prices:[
-      {v:'TB Electric Moto', p:79, url:'https://tbelectricmoto.com/products/fattyoff-road-100-90-18-rear-tire-tube-rim-strip', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:79, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/fattyoff-road-100-90-18-rear-tire-tube-rim-strip', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['altis-omega','rerode-rx','sr'], likely:[], no:[],
      badge:'Tire', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-fattyoff-road-100-90-18-rear-tire-tube-rim-strip.webp'
@@ -18079,98 +18079,98 @@ var CATEGORIES = [
     },
     {name:'Bridgestone BattleCross X30 Intermediate Terrain Tire', pid:'tbelectricmoto-bridgestone-battle-cross-x30-tire-16in', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:60.71, url:'https://tbelectricmoto.com/products/bridgestone-battle-cross-x30-tire-16in', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:60.71, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/bridgestone-battle-cross-x30-tire-16in', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['supermach-sm62'], likely:[], no:[],
      badge:'Bridgestone', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-bridgestone-battle-cross-x30-tire-16in.webp'
     },
     {name:'Bridgestone M203 Soft/ Intermediate Terrain Tire', pid:'tbelectricmoto-bridgestone-m203-soft-intermediate-terrain-tire', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:49.88, url:'https://tbelectricmoto.com/products/bridgestone-m203-soft-intermediate-terrain-tire', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:49.88, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/bridgestone-m203-soft-intermediate-terrain-tire', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['altis-delta'], likely:[], no:[],
      badge:'Bridgestone', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-bridgestone-m203-soft-intermediate-terrain-tire.webp'
     },
     {name:'Bridgestone M204 Soft/ Intermediate Terrain Tire', pid:'tbelectricmoto-bridgestone-m204-soft-intermediate-terrain-tire', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:48.88, url:'https://tbelectricmoto.com/products/bridgestone-m204-soft-intermediate-terrain-tire', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:48.88, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/bridgestone-m204-soft-intermediate-terrain-tire', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['altis-delta'], likely:[], no:[],
      badge:'Bridgestone', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-bridgestone-m204-soft-intermediate-terrain-tire.webp'
     },
     {name:'Dunlop MX34 Geomax Soft/Intermediate Terrain Tire', pid:'tbelectricmoto-dunlop-mx34-geomax-soft-intermediate-terrain-tire', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:65.95, url:'https://tbelectricmoto.com/products/dunlop-mx34-geomax-soft-intermediate-terrain-tire', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:65.95, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dunlop-mx34-geomax-soft-intermediate-terrain-tire', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['altis-delta','altis-omega','arctic-xd','rerode-rx','supermach-sm62'], likely:[], no:[],
      badge:'Dunlop', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-dunlop-mx34-geomax-soft-intermediate-terrain-tire.webp'
     },
     {name:'Dunlop MX53 Geomax Intermediate/Hard Terrain Tire', pid:'tbelectricmoto-dunlop-mx53-geomax-intermediate-hard-terrain-tire', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:64.95, url:'https://tbelectricmoto.com/products/dunlop-mx53-geomax-intermediate-hard-terrain-tire', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:64.95, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dunlop-mx53-geomax-intermediate-hard-terrain-tire', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['altis-delta','altis-omega','arctic-xd','rerode-rx','supermach-sm62'], likely:[], no:[],
      badge:'Dunlop', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-dunlop-mx53-geomax-intermediate-hard-terrain-tire.webp'
     },
     {name:'Dunlop MX54 Geomax Intermediate/Hard Terrain Tire', pid:'tbelectricmoto-dunlop-mx54-geomax-intermediate-hard-terrain-tire', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:66.95, url:'https://tbelectricmoto.com/products/dunlop-mx54-geomax-intermediate-hard-terrain-tire', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:66.95, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dunlop-mx54-geomax-intermediate-hard-terrain-tire', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['altis-delta','altis-omega','arctic-xd','rerode-rx','supermach-sm62'], likely:[], no:[],
      badge:'Dunlop', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-dunlop-mx54-geomax-intermediate-hard-terrain-tire.webp'
     },
     {name:'Pivotrax EXP Rear 16in and 18in tires (90/100-16 rear)', pid:'tbelectricmoto-pivotrax-90-100x16-rear-tire', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:69.99, url:'https://tbelectricmoto.com/products/pivotrax-90-100x16-rear-tire', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:69.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/pivotrax-90-100x16-rear-tire', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['supermach-sm62'], likely:[], no:[],
      badge:'Pivotrax', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-pivotrax-90-100x16-rear-tire.webp'
     },
     {name:'Pivotrax heavy Duty Tubes', pid:'tbelectricmoto-pivotrax-heavy-duty-tubes', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:20.99, url:'https://tbelectricmoto.com/products/pivotrax-heavy-duty-tubes', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:20.99, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/pivotrax-heavy-duty-tubes', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['altis-delta','supermach-sm62'], likely:[], no:[],
      badge:'Pivotrax', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-pivotrax-heavy-duty-tubes.webp'
     },
     {name:'Shinko 524 Soft / Intermediate Tire (70/100-19 front)', pid:'tbelectricmoto-shinko-524-soft-intermediate-tire', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:77.95, url:'https://tbelectricmoto.com/products/shinko-524-soft-intermediate-tire', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:77.95, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/shinko-524-soft-intermediate-tire', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['supermach-sm62'], likely:[], no:[],
      badge:'Shinko', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-shinko-524-soft-intermediate-tire.webp'
     },
     {name:'TUSK GROUND WIRE E-MOTORCYCLE TIRE (70/100-19 front)', pid:'tbelectricmoto-tusk-ground-wire-e-motorcycle-tire', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:50.88, url:'https://tbelectricmoto.com/products/tusk-ground-wire-e-motorcycle-tire', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:50.88, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tusk-ground-wire-e-motorcycle-tire', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['supermach-sm62'], likely:[], no:[],
      badge:'Tusk', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tusk-ground-wire-e-motorcycle-tire.webp'
     },
     {name:'Tusk Recon Hybrid Tire', pid:'tbelectricmoto-tusk-recon-hybrid-tire', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:49.88, url:'https://tbelectricmoto.com/products/tusk-recon-hybrid-tire', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:49.88, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tusk-recon-hybrid-tire', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['supermach-sm62'], likely:[], no:[],
      badge:'Tusk', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tusk-recon-hybrid-tire.webp'
     },
     {name:'Tusk T35 Soft/Intermediate Terrain Tire', pid:'tbelectricmoto-tusk-t35-soft-intermediate-terrain-tire', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:37.27, url:'https://tbelectricmoto.com/products/tusk-t35-soft-intermediate-terrain-tire', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:37.27, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tusk-t35-soft-intermediate-terrain-tire', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['altis-delta','altis-omega','arctic-xd','rerode-rx','supermach-sm62'], likely:[], no:[],
      badge:'Tusk', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tusk-t35-soft-intermediate-terrain-tire.webp'
     },
     {name:'Tusk T45 Intermediate/Hard Terrain Tire', pid:'tbelectricmoto-tusk-t45-intermediate-hard-pack-terrain-tire', tier:'budget',
      prices:[
-      {v:'TB Electric Moto', p:37.27, url:'https://tbelectricmoto.com/products/tusk-t45-intermediate-hard-pack-terrain-tire', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:37.27, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tusk-t45-intermediate-hard-pack-terrain-tire', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['altis-delta','altis-omega','arctic-xd','rerode-rx','supermach-sm62'], likely:[], no:[],
      badge:'Tusk', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-tusk-t45-intermediate-hard-pack-terrain-tire.webp'
     },
     {name:'Warp 9 MXE-9 Tire', pid:'tbelectricmoto-warp-9-mxe-9-tire', tier:'midrange',
      prices:[
-      {v:'TB Electric Moto', p:55.0, url:'https://tbelectricmoto.com/products/warp-9-mxe-9-tire', chk:'2026-12-12', stock:'in_stock'},
+      {v:'TB Electric Moto', p:55.0, url:'https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-mxe-9-tire', chk:'2026-12-12', stock:'in_stock', aff:true},
      ],
      fits:['supermach-sm62'], likely:[], no:[],
      badge:'Warp 9', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tbelectricmoto-warp-9-mxe-9-tire.webp'

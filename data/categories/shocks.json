@@ -1394,7 +1394,7 @@
           "vendor": "Charged Cycle Works"
         },
         {
-          "buy_url": "https://tbelectricmoto.com/products/ext-arma",
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ext-arma",
           "price_usd": 950,
           "vendor": "TB Electric Moto"
         }
@@ -1522,7 +1522,7 @@
       "category": "shock",
       "price_usd": 49.99,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/kke-rear-absorber-suspension-shock-650ibs-spring-for-surron-light-bee-x-segway-collective",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/kke-rear-absorber-suspension-shock-650ibs-spring-for-surron-light-bee-x-segway-collective",
       "tier": "budget",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -1543,7 +1543,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 49.99,
-          "buy_url": "https://tbelectricmoto.com/products/kke-rear-absorber-suspension-shock-650ibs-spring-for-surron-light-bee-x-segway-collective"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/kke-rear-absorber-suspension-shock-650ibs-spring-for-surron-light-bee-x-segway-collective"
         }
       ],
       "weight_delta_kg": null,

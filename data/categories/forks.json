@@ -1876,7 +1876,7 @@
           "vendor": "Charged Cycle Works"
         },
         {
-          "buy_url": "https://tbelectricmoto.com/products/ext-ferro",
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ext-ferro",
           "price_usd": 1599,
           "vendor": "TB Electric Moto"
         }
@@ -2389,7 +2389,7 @@
       "category": "fork",
       "price_usd": 65.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/tech-e39-fork-e-ride-pro-ss-3-0-sr-adapter",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tech-e39-fork-e-ride-pro-ss-3-0-sr-adapter",
       "tier": "mid",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -2410,7 +2410,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 65.0,
-          "buy_url": "https://tbelectricmoto.com/products/tech-e39-fork-e-ride-pro-ss-3-0-sr-adapter"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tech-e39-fork-e-ride-pro-ss-3-0-sr-adapter"
         }
       ],
       "weight_delta_kg": null,
@@ -3973,7 +3973,7 @@
       "category": "fork",
       "price_usd": 35.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/tuttio-soleil01-carbon-fiber-effect-fork-guards",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-carbon-fiber-effect-fork-guards",
       "tier": "budget",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -3994,7 +3994,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 35.0,
-          "buy_url": "https://tbelectricmoto.com/products/tuttio-soleil01-carbon-fiber-effect-fork-guards"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-carbon-fiber-effect-fork-guards"
         }
       ]
     },
