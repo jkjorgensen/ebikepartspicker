@@ -62,6 +62,14 @@
   <url><loc>https://ebikepartspicker.net/bikes/segway-x160/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/bikes/segway-x260/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/bikes/talaria-xxx/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/bikes/onewheel-pint/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/bikes/onewheel-pint-x/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/bikes/onewheel-xr-classic/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/bikes/onewheel-gt/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/bikes/onewheel-gt-s-series/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/bikes/antic-base/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/bikes/antic-long-range/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/bikes/antic-long-range-plus/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/bikes/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/guides/komodo-budget/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/guides/ultrabee-budget/</loc><lastmod>2026-12-12</lastmod></url>
@@ -161,6 +169,12 @@
   <url><loc>https://ebikepartspicker.net/parts/motor/wiredwhips-oem-soleil01-motor-side-cover-screws-soleil01-motor-side-cover-screws/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/motor/ebmx-ap-x80-ultrabee/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/motor/lithiumpowersports-surron-storm-bee-oem-encoder-motor/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/motor/onewheelcom-onewheel-pint-x-motor/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/motor/onewheelcom-onewheel-xr-classic-motor/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/motor/onewheelcom-onewheel-gt-motor/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/motor/onewheelcom-onewheel-gt-s-series-motor/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/motor/anticbikes-onewheel-gt-motor/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/motor/anticbikes-onewheel-gt-s-series-motor/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/controller/ebmx-x-9000-v3/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/controller/vtb-aetos/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/controller/torp-tc1000-2x/</loc><lastmod>2026-12-12</lastmod></url>
@@ -592,6 +606,7 @@
   <url><loc>https://ebikepartspicker.net/parts/wheels/lithiumpowersports-surron-storm-bee-oem-rear-wheel-spokes-set-198-left/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/wheels/lithiumpowersports-surron-storm-bee-oem-rim-lock-1-6in/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/wheels/lithiumpowersports-surron-storm-bee-oem-rim-lock-2-15in/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/wheels/anticbikes-front-wheel-assembly/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/magura-mt5e/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/magura-mt7/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/brakes-fxt-ultrabee-rear-kit/</loc><lastmod>2026-12-12</lastmod></url>
@@ -825,6 +840,9 @@
   <url><loc>https://ebikepartspicker.net/parts/brakes/lithiumpowersports-surron-storm-bee-oem-rear-brake-system/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/lithiumpowersports-surron-storm-bee-oem-rear-caliper-inst-bracket/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/lithiumpowersports-surron-storm-bee-oem-rear-caliper-protector/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/brakes/anticbikes-split-brake-kit/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/brakes/anticbikes-break-pads/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/brakes/anticbikes-brake-disk/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/plastics/guts-seat-cover/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/plastics/luna-float-seat/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/plastics/ventus-graphics/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1027,6 +1045,17 @@
   <url><loc>https://ebikepartspicker.net/parts/plastics/lithiumpowersports-surron-storm-bee-oem-subframe-cover-right/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/plastics/lithiumpowersports-surron-storm-bee-oem-tail-fender/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/plastics/lithiumpowersports-surron-storm-bee-oem-terminal-box-cover/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/plastics/onewheelcom-fender-pint/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/plastics/onewheelcom-pint-carbon-fiber-fender/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/plastics/onewheelcom-pint-x-crop-top-fender/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/plastics/onewheelcom-gt-fender/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/plastics/onewheelcom-gt-carbon-fiber-fender/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/plastics/onewheelcom-gt-crop-top-fender/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/plastics/onewheelcom-xl-hybrid-fender/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/plastics/anticbikes-front-fender/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/plastics/anticbikes-back-fender/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/plastics/thefloatlife-pint-flightfender-for-onewheel-standard-x-s/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/plastics/thefloatlife-gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/batteries/dhs-72v-65ah-ub/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/batteries/dhs-80v-45ah-lbx/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/batteries/ewatt-72v-63ah-t/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1178,6 +1207,10 @@
   <url><loc>https://ebikepartspicker.net/parts/handlebar/lithiumpowersports-surron-storm-bee-oem-handlebar-pad-cpl/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/handlebar/lithiumpowersports-surron-storm-bee-oem-right-handlebar-control/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/handlebar/lithiumpowersports-surron-ultra-storm-bee-oem-throttle-w-grip/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/handlebar/anticbikes-antic-bar-pad/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/handlebar/anticbikes-antic-handlebar/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/handlebar/anticbikes-bar-clamp-top/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/handlebar/anticbikes-bar-clamp-bottom/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/chargers/surron-lightbee-oem-charger/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/chargers/eride-e7305-charger/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/chargers/talaria-mx4-oem-charger/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1202,6 +1235,15 @@
   <url><loc>https://ebikepartspicker.net/parts/chargers/wiredwhips-oem-10a-charger-72v-delta-delta-s/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/chargers/lithiumpowersports-surron-storm-bee-oem-charging-cable/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/chargers/lithiumpowersports-surron-storm-bee-oem-storm-bee-charger-us/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/chargers/onewheelcom-pint-ultracharger/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/chargers/onewheelcom-pint-home-charger/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/chargers/onewheelcom-gt-home-charger/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/chargers/onewheelcom-gt-hyper-charger/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/chargers/onewheelcom-gt-car-charger/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/chargers/onewheelcom-gt-s-series-home-charger/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/chargers/onewheelcom-gt-s-series-hypercharger/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/chargers/anticbikes-home-charger/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/chargers/anticbikes-hyper-charger/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/cockpit/cockpit-surron-oem-throttle/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/cockpit/cockpit-surron-oem-grips/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/cockpit/cockpit-surron-stem/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1351,6 +1393,10 @@
   <url><loc>https://ebikepartspicker.net/parts/cockpit/lithiumpowersports-surron-storm-bee-oem-ride-by-wire-throttle/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/cockpit/lithiumpowersports-surron-storm-bee-oem-side-stand-switch/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/cockpit/lithiumpowersports-surron-storm-bee-oem-tilt-switch/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/cockpit/onewheelcom-maghandle-pro/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/cockpit/anticbikes-cup-holder/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/cockpit/anticbikes-antic-throttle/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/cockpit/anticbikes-handlebar-grip-left/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/cooling/cooling-ebmx-x9000-air-heatsink/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/cooling/cooling-ventus-aetos-heatsink/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/cooling/cooling-ventus-handlebar-fan/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1705,6 +1751,9 @@
   <url><loc>https://ebikepartspicker.net/parts/electrical/lithiumpowersports-surron-storm-bee-oem-speed-sensor-rear-cpl/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/electrical/lithiumpowersports-surron-storm-bee-oem-usb-port/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/electrical/lithiumpowersports-surron-storm-bee-oem-usb-port-inst-cover/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/electrical/onewheelcom-pint-charger-plugs/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/electrical/onewheelcom-gt-charger-plug/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/electrical/anticbikes-gt-charger-plug/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/guards/mxps-sprocket-guard-stormbee/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/guards/mxps-skid-plate-stormbee/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/guards/guards-eride-motor-guard/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1773,6 +1822,18 @@
   <url><loc>https://ebikepartspicker.net/parts/guards/lithiumpowersports-surron-storm-bee-oem-frame-protector-right/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/guards/lithiumpowersports-surron-storm-bee-oem-splash-protector/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/guards/lithiumpowersports-surron-storm-bee-oem-splash-protector-cpl/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/guards/onewheelcom-bumpers-pint/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/guards/onewheelcom-pint-rail-guards/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/guards/onewheelcom-pint-x-bumper/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/guards/onewheelcom-pint-x-rail-guards/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/guards/onewheelcom-pint-x-freeride-bumpers/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/guards/onewheelcom-xr-classic-bumpers/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/guards/onewheelcom-xr-classic-freeride-bumpers/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/guards/onewheelcom-xr-classic-rail-guards/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/guards/onewheelcom-gt-bumpers/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/guards/onewheelcom-gt-freeride-bumpers/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/guards/onewheelcom-gt-rail-guards/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/guards/onewheelcom-gt-s-series-rally-xl-rail-guards/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/linkage/linkage-ultrabeemx/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/linkage/linkage-ultrabee-emx/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/linkage/linkage-talaria-mx34/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2178,6 +2239,9 @@
   <url><loc>https://ebikepartspicker.net/parts/maintenance/lithiumpowersports-surron-storm-bee-oem-washer-b4013-d10-2/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/maintenance/lithiumpowersports-surron-storm-bee-oem-washer-b4013-d10-3/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/maintenance/lithiumpowersports-surron-storm-bee-oem-washer-b4013-d10/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/maintenance/onewheelcom-gt-stand/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/maintenance/anticbikes-kickstand/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/maintenance/anticbikes-antic-wheel-bearings/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/pegs/warp9-elite-pegs/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/pegs/mxps-billet-pegs-stormbee/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/pegs/pegs-kke-ultrabee/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2274,6 +2338,24 @@
   <url><loc>https://ebikepartspicker.net/parts/pegs/lithiumpowersports-surron-storm-bee-oem-footpeg-right-cpl/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/pegs/lithiumpowersports-surron-storm-bee-oem-return-spring-footpeg-left/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/pegs/lithiumpowersports-surron-storm-bee-oem-return-spring-footpeg-right/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/onewheelcom-footpad-pint/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/onewheelcom-pint-x-front-flared-footpad/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/onewheelcom-pint-x-flared-footpad/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/onewheelcom-pint-high-kick-footpad/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/onewheelcom-wood-footpads-pint/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/onewheelcom-pint-fst-system-base-kit/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/onewheelcom-xr-classic-surestance-footpad/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/onewheelcom-lowboy-footpads/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/onewheelcom-gt-lowboy-flared-footpads/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/onewheelcom-lowboy-wood-flared-footpads/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/onewheelcom-gt-flat-kick-footpads/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/onewheelcom-gt-rear-footpad/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/onewheelcom-fst-system-footpads/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/onewheelcom-fst-system-base-kit/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/anticbikes-antic-footpegs/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/anticbikes-antic-spiked-footpegs/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/anticbikes-rear-pegs/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/anticbikes-slider-pegs/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/seats/mxps-seat-cover-stormbee/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/seats/chargedcycleworks-arctic-leopard-xe-pro-seat-locking-screw-oem/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/seats/chargedcycleworks-arctic-leopard-xe-pro-seat-lock-oem/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2336,6 +2418,7 @@
   <url><loc>https://ebikepartspicker.net/parts/seats/lithiumpowersports-surron-storm-bee-oem-seat-standard/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/seats/lithiumpowersports-surron-storm-bee-oem-seat-standard-cpl/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/seats/lithiumpowersports-surron-storm-bee-oem-seat-standard-w-nut/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/seats/anticbikes-antic-seat/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/street/street-lightbee-street-kit/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/street/street-tusk-signal-kit/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/street/street-project9-talaria/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2375,6 +2458,8 @@
   <url><loc>https://ebikepartspicker.net/parts/street/lithiumpowersports-surron-storm-bee-oem-headlight-cover/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/street/lithiumpowersports-surron-storm-bee-oem-headlight-rubber-absorber-1/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/street/lithiumpowersports-surron-storm-bee-oem-headlight-rubber-absorber/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/street/anticbikes-tail-light-kit/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/street/anticbikes-tail-light-y-splitter-copy/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/swingarm/swingarm-surron-oem/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/swingarm/swingarm-ebmx-extended/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/swingarm/swingarm-eride-oem/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2673,6 +2758,14 @@
   <url><loc>https://ebikepartspicker.net/parts/tires/wiredwhips-rear-tube-90-90-18-altis-omega/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/tires/lithiumpowersports-surron-storm-bee-oem-front-tyre-inner-tube-80-100-21-e4/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/tires/lithiumpowersports-surron-storm-bee-oem-rear-tyre-inner-tube-100-90-18e4/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/tires/onewheelcom-pint-tire/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/tires/onewheelcom-pint-performace-tire/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/tires/onewheelcom-xr-classic-performance-tire/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/tires/onewheelcom-gt-performance-tire/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/tires/onewheelcom-gt-tire/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/tires/onewheelcom-gt-s-series-rally-xl-tire/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/tires/anticbikes-gt-tire/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/tires/anticbikes-gt-performance-tire/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/titanium/ti-full-kit-lightbee/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/titanium/ti-full-kit-ultrabee/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/titanium/ti-full-kit-erp/</loc><lastmod>2026-12-12</lastmod></url>
