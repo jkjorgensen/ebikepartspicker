@@ -1,5 +1,5 @@
 /* eBikePartsPicker catalog. Catalog v4.17.24, last researched 2026-11-28.
-   49 bikes / 23 categories / 2120 parts (2107 listed, 13 hidden).
+   49 bikes / 23 categories / 2603 parts (2577 listed, 26 hidden).
    Edited together with data/categories/*.json (no build-catalog script exists). After edits, regenerate static pages:
    python3 scripts/dump_snapshot.py && python3 scripts/seo_extract.py /tmp/seo.json && python3 scripts/build_seo.py /tmp/seo.json
    && python3 scripts/build_upgrades_vs.py && python3 scripts/build_og.py
@@ -161,7 +161,7 @@ var CATEGORIES = [
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:["lightbee","ultrabee"], likely:[], no:[],
-     badge:'Sotion FW01', motorKw:26, dw:8.07, stock:'in_stock', stockChk:'2026-12-12', wtKg:10.66, img:'img/parts/sotion-fw01.webp'
+     badge:'Sotion FW01', motorKw:26, motorPeakKw:26, dw:8.07, stock:'in_stock', stockChk:'2026-12-12', wtKg:10.66, img:'img/parts/sotion-fw01.webp'
     },
     {name:'EBMX XTA-60 Talaria Motor', pid:'ebmx-xta-60', tier:'premium',
      prices:[
@@ -182,6 +182,13 @@ var CATEGORIES = [
      ],
      fits:["mx4"], likely:[], no:[],
      badge:'FW02', motorKw:24, dw:6.17, stock:'in_stock', stockChk:'2026-12-12', wtKg:9.8, img:'img/parts/sotion-fw02.webp'
+    },
+    {name:'Sotion FW22 Motor Kit with Controller, Throttle and Display (EM05)', pid:'sotion-fw22-kit-em05', tier:'mid',
+     prices:[
+      {v:'Sotion Motor Store', p:950, url:'https://www.sotiontech.cn/products/sotion-72v-12kw-fw22-motor-kit-with-controller-throttle-and-display', chk:'2026-12-10', stock:'in_stock'},
+     ],
+     fits:[], likely:['yozma-in10'], no:[],
+     badge:'FW22', motorKw:12, motorPeakKw:25, stock:'in_stock', stockChk:'2026-12-10', img:'img/parts/sotion-fw22-kit-em05.webp'
     },
     {name:'VTB 41kW Ultra Bee Motor', pid:'vtb-41kw-ultra-bee', tier:'premium',
      prices:[
@@ -627,16 +634,14 @@ var CATEGORIES = [
      fits:["ultrabee"], likely:[], no:[],
      ctrlMaxKw:24.5, badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-12'
     },
-    {name:"E Ride Pro SS 72V OEM Controller (E7003)", pid:'voro-eride-ss-72v-controller', tier:'OEM',
+    {name:"E Ride Pro SS 72V OEM Controller (E7003)", pid:'voro-eride-ss-72v-controller', hidden:1, /* retired: only store link (VORO Motors) is dead (404), Dec 10, 2026 */ tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:360.0, url:'https://voromotors.com/products/72v-controller-for-e-ride-pro-ss', chk:'2026-12-03', stock:'out_of_stock'},
      ],
      fits:["ss20"], likely:["ss30"], no:[],
      ctrlMaxKw:12, badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-03', img:'img/parts/voro-eride-ss-72v-controller.webp'
     },
-    {name:"Altis Sigma 98V OEM Controller", pid:'voro-altis-sigma-98v-controller', tier:'OEM',
+    {name:"Altis Sigma 98V OEM Controller", pid:'voro-altis-sigma-98v-controller', hidden:1, /* retired: only store link (VORO Motors) is dead (404), Dec 10, 2026 */ tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:999.95, url:'https://voromotors.com/products/98v-controller-for-altis-sigma', chk:'2026-12-02', stock:'out_of_stock'},
      ],
      fits:["altis-sigma"], likely:[], no:[],
      ctrlMaxKw:25, badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-02'
@@ -1023,9 +1028,8 @@ var CATEGORIES = [
      fits:["komodo"], likely:[], no:[],
      stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/komodo-fork-left-oem.webp'
     },
-    {name:"E Ride Pro SS Adjustable RST OEM Fork (E7024)", pid:'voro-eride-ss-rst-fork', tier:'OEM',
+    {name:"E Ride Pro SS Adjustable RST OEM Fork (E7024)", pid:'voro-eride-ss-rst-fork', hidden:1, /* retired: only store link (VORO Motors) is dead (404), Dec 10, 2026 */ tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:669.0, url:'https://voromotors.com/products/adjustable-rst-suspension-fork-for-e-ride-pro-ss', chk:'2026-12-03', stock:'out_of_stock'},
      ],
      fits:["ss20"], likely:["ss30"], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-03', img:'img/parts/voro-eride-ss-rst-fork.webp'
@@ -2253,9 +2257,8 @@ var CATEGORIES = [
      fits:['ultrabee','ultrabee-21kw'], likely:[], no:[],
      badge:'KKE', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/kke-18-21-ultrabee.webp'
     },
-    {name:"E Ride Pro SS OEM Wheel Assembly (per wheel: 19\" F / 19\" R / 18\" R)", pid:'voro-eride-ss-wheel-assembly', tier:'OEM',
+    {name:"E Ride Pro SS OEM Wheel Assembly (per wheel: 19\" F / 19\" R / 18\" R)", pid:'voro-eride-ss-wheel-assembly', hidden:1, /* retired: only store link (VORO Motors) is dead (404), Dec 10, 2026 */ tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:139.95, url:'https://voromotors.com/products/wheel-assembly-for-e-ride-pro-ss', chk:'2026-12-03', stock:'out_of_stock'},
      ],
      fits:["ss20"], likely:["ss30"], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-03', img:'img/parts/voro-eride-ss-wheel-assembly.webp'
@@ -3642,11 +3645,18 @@ var CATEGORIES = [
     },
     {name:'OEM Ultra Bee Rear Brake Upgrade Kit for Sur-Ron LBX / E Ride Pro', pid:'brakes-fxt-ultrabee-rear-kit', tier:'midrange',
      prices:[
-      {v:'FXT Racing', p:229.99, url:'https://fxtracing.com/products/ultra-bee-brake-kit-for-surron-lbx-e-ride-pro', chk:'2026-11-30', stock:'in_stock'},
+      {v:'FXT Racing', p:239.99, url:'https://fxtracing.com/products/oem-ultra-bee-brake-kit-for-surron-lbx-e-ride-pro-talaria', chk:'2026-12-10', stock:'in_stock'},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:['lightbee','sr','ultrabee','ss20'], likely:['ventus-plus','ss40','storm-bee','mx4','mx5','komodo','bonnell-805rx','arctic-xd','ss30','ventus-evo'], no:[],
      stock:'in_stock', stockChk:'2026-11-30', img:'img/parts/brakes-fxt-ultrabee-rear-kit.webp'
+    },
+    {name:'ETM RTR Ultra Bee Hydraulic Caliper & Rear Foot Brake Pedal Kit', pid:'electricvelocity-etm-rtr-ultra-bee-rear-foot-brake-pedal-kit', tier:'midrange',
+     prices:[
+      {v:'Electric Velocity', p:299, url:'https://www.electricvelocitypnw.com/products/etm-rtr-ultra-bee-hydraulic-caliper-rear-foot-brake-pedal-kit', chk:'2026-12-10', stock:'in_stock'},
+     ],
+     fits:[], likely:['rtr-lite','rtr-lite-2-0','rtr-sport','rtr-alpha','rtr-xl','rtr-xl-alpha'], no:[],
+     stock:'in_stock', stockChk:'2026-12-10', img:'img/parts/electricvelocity-etm-rtr-ultra-bee-rear-foot-brake-pedal-kit.webp'
     },
     {name:'E7094 Front Brake Assembly - Pro-S / SS 2.0', pid:'brakes-eride-e7094-front', tier:'OEM',
      prices:[
@@ -3752,9 +3762,8 @@ var CATEGORIES = [
      fits:["ss30"], likely:[], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/voro-eride-ss30-brake-pads.webp'
     },
-    {name:"Altis Sigma OEM Brake Pads", pid:'voro-altis-sigma-brake-pads', tier:'OEM',
+    {name:"Altis Sigma OEM Brake Pads", pid:'voro-altis-sigma-brake-pads', hidden:1, /* retired: only store link (VORO Motors) is dead (404), Dec 10, 2026 */ tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:16.0, url:'https://voromotors.com/products/brake-pads-for-altis-sigma', chk:'2026-12-02', stock:'out_of_stock'},
      ],
      fits:["altis-sigma"], likely:[], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-02', img:'img/parts/voro-altis-sigma-brake-pads.webp'
@@ -6768,9 +6777,8 @@ var CATEGORIES = [
      fits:['ultrabee'], likely:['ultrabee-21kw'], no:[],
      badge:'96V', battMaxKw:26.9, battMaxKwEst:1, battPeakKw:76.8, battKwh:5.38, dw:10.58, stock:'in_stock', stockChk:'2026-12-12', wtKg:25, img:'img/parts/ventus-ultrabee-96v-56ah.webp'
     },
-    {name:"E Ride Pro SS 72V 40Ah OEM Battery (E7001)", pid:'voro-eride-ss-72v-40ah-battery', tier:'OEM',
+    {name:"E Ride Pro SS 72V 40Ah OEM Battery (E7001)", pid:'voro-eride-ss-72v-40ah-battery', hidden:1, /* retired: only store link (VORO Motors) is dead (404), Dec 10, 2026 */ tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:1999.95, url:'https://voromotors.com/products/72v-40ah-battery-for-e-ride-pro-ss', chk:'2026-12-03', stock:'out_of_stock'},
      ],
      fits:["ss20"], likely:["ss30"], no:[],
      battKwh:2.88, badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-03', img:'img/parts/voro-eride-ss-72v-40ah-battery.webp'
@@ -7153,9 +7161,8 @@ var CATEGORIES = [
      fits:[], likely:["lightbee","mx4","mx5","sr","ss30","ultrabee","ventus-plus"], no:[],
      badge:'Renthal', stock:'out_of_stock', stockChk:'2026-12-12', img:'img/parts/renthal-fatbar-lite-35.webp'
     },
-    {name:"E Ride Pro SS OEM Handlebar (E7083)", pid:'voro-eride-ss-handlebar', tier:'OEM',
+    {name:"E Ride Pro SS OEM Handlebar (E7083)", pid:'voro-eride-ss-handlebar', hidden:1, /* retired: only store link (VORO Motors) is dead (404), Dec 10, 2026 */ tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:39.95, url:'https://voromotors.com/products/handlebar-for-e-ride-pro-ss', chk:'2026-12-03', stock:'out_of_stock'},
      ],
      fits:['ss20','ss30'], likely:[], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-03', img:'img/parts/voro-eride-ss-handlebar.webp'
@@ -7773,7 +7780,6 @@ var CATEGORIES = [
     },
     {name:'E7305 72V UL-Certified Charger - Pro-S / SS2.0 / SS3.0 / SR', pid:'eride-e7305-charger', tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:306.0, url:'https://voromotors.com/products/84v-charger-for-e-ride-pro-ss', chk:'2026-12-03', stock:'out_of_stock'},
       {v:'E Ride Pro', p:299, url:'https://www.eridepro.com/products/e7305', chk:'2026-12-12', stock:'in_stock'},
       /* AFFILIATE: replace with affiliate link */
      ],
@@ -7965,7 +7971,6 @@ var CATEGORIES = [
     },
     {name:"E Ride Pro SS OEM Twist Throttle (E7084)", pid:'voro-eride-ss-twist-throttle', tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:69.0, url:'https://voromotors.com/products/twist-throttle-for-e-ride-pro-ss', chk:'2026-12-03', stock:'out_of_stock'},
       {v:'Charged Cycle Works', p:69, url:'https://chargedcycleworks.com/products/e-ride-pro-oem-dual-hall-throttle', chk:'2026-12-12', stock:'in_stock'},
      ],
      fits:['ss20','sr','ss30'], likely:[], no:[],
@@ -9171,9 +9176,8 @@ var CATEGORIES = [
      fits:['ss20'], likely:['lightbee','ultrabee','storm-bee','ventus-plus','ventus-evo','ss30','sr','mx4','mx5','komodo','bonnell-805rx','arctic-xd'], no:['ss40'],
      stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/drivetrain-eride-belt-pulley.webp'
     },
-    {name:'E7006 Drive Belt - Pro-S / SS2.0', pid:'drivetrain-eride-belt', tier:'OEM',
+    {name:'E7006 Drive Belt - Pro-S / SS2.0', pid:'drivetrain-eride-belt', hidden:1, /* retired: only store link (VORO Motors) is dead (404), Dec 10, 2026 */ tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:64.95, url:'https://voromotors.com/products/drive-belt-for-e-ride-pro-ss', chk:'2026-12-03', stock:'out_of_stock'},
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:['ss20'], likely:['lightbee','ultrabee','storm-bee','ventus-plus','ventus-evo','ss30','sr','mx4','mx5','komodo','bonnell-805rx','arctic-xd'], no:['ss40'],
@@ -10503,16 +10507,14 @@ var CATEGORIES = [
      fits:[], likely:["ventus-evo"], no:[],
      badge:'Headlight', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/electrical-gigigo-headlight.webp'
     },
-    {name:"E Ride Pro SS OEM LCD Display (E7023)", pid:'voro-eride-ss-lcd-display', tier:'OEM',
+    {name:"E Ride Pro SS OEM LCD Display (E7023)", pid:'voro-eride-ss-lcd-display', hidden:1, /* retired: only store link (VORO Motors) is dead (404), Dec 10, 2026 */ tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:169.95, url:'https://voromotors.com/products/lcd-display-for-e-ride-pro-ss', chk:'2026-12-03', stock:'out_of_stock'},
      ],
      fits:["ss20"], likely:["ss30"], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-03', img:'img/parts/voro-eride-ss-lcd-display.webp'
     },
-    {name:"E Ride Pro SS OEM LED Headlight Bar (E7045)", pid:'voro-eride-ss-headlight-bar', tier:'OEM',
+    {name:"E Ride Pro SS OEM LED Headlight Bar (E7045)", pid:'voro-eride-ss-headlight-bar', hidden:1, /* retired: only store link (VORO Motors) is dead (404), Dec 10, 2026 */ tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:39.95, url:'https://voromotors.com/products/headlight-led-light-bar-for-e-ride-pro-ss', chk:'2026-12-03', stock:'out_of_stock'},
      ],
      fits:['ss20','ss30'], likely:[], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-03', img:'img/parts/voro-eride-ss-headlight-bar.webp'
@@ -15546,10 +15548,8 @@ var CATEGORIES = [
      fits:["mx4"], likely:["arctic-xd","bonnell-805rx","komodo","mx5","ventus-plus","ventus-evo"], no:[],
      badge:'Seat', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/seat-talaria-mx34-oem.webp'
     },
-    {name:"E Ride Pro SS OEM Seat (E7165)", pid:'voro-eride-ss-seat', tier:'OEM',
+    {name:"E Ride Pro SS OEM Seat (E7165)", pid:'voro-eride-ss-seat', hidden:1, /* retired: no store link left; VORO link dead (404), TB offer was a Warp 9 seat spacer (wrong product), Dec 10, 2026 */ tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:44.95, url:'https://voromotors.com/products/seat-for-e-ride-pro-ss', chk:'2026-12-03', stock:'out_of_stock'},
-      {v:'TB Electric Moto', p:9, url:'https://tbelectricmoto.com/products/warp-9-surron-ultra-bee-seat-spacer', chk:'2026-12-12', stock:'in_stock'},
      ],
      fits:['ss20','ultrabee','ss30'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/voro-eride-ss-seat.webp'
@@ -16247,9 +16247,8 @@ var CATEGORIES = [
      fits:[], likely:["storm-bee"], no:[],
      stock:'in_stock', img:'img/parts/stormbee-swingarm-oem.webp'
     },
-    {name:"E Ride Pro SS OEM Swingarm (E7008)", pid:'voro-eride-ss-swingarm', tier:'OEM',
+    {name:"E Ride Pro SS OEM Swingarm (E7008)", pid:'voro-eride-ss-swingarm', hidden:1, /* retired: only store link (VORO Motors) is dead (404), Dec 10, 2026 */ tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:349.95, url:'https://voromotors.com/products/swingarm-for-e-ride-pro-ss', chk:'2026-12-03', stock:'out_of_stock'},
      ],
      fits:['ss20','ss30'], likely:[], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-03', img:'img/parts/voro-eride-ss-swingarm.webp'
@@ -16799,9 +16798,8 @@ var CATEGORIES = [
      fits:['arctic-xd','bonnell-805rx','rerode-rx','rfn-warrior-pro','supermach-sm62'], likely:['ultrabee-21kw','zero-xe','falcon-gt','komodo','stark-vargex','ultrabee','ventus-evo','yvolt-surge-v'], no:['altis-sigma','falcon-pro','mx4','mx5','rawrr-mantis-72v','rawrr-mantis-x','rawrr-mantis-x-pro','rtr-alpha','rtr-lite','rtr-lite-2-0','rtr-sport','rtr-xl','rtr-xl-alpha','ss20','supermach-sm01','tuttio-soleil01','yozma-in10','yozma-in10-pro','lightbee','sr','ss30','ss40','storm-bee','ventus-plus'],
      badge:'IRC', stock:'in_stock', stockChk:'2026-12-12', img:'img/parts/tire-irc-ix09-gekkota-ccw.webp'
     },
-    {name:"CST 80/100-19 OEM Tire — E Ride Pro SS (E7207)", pid:'voro-eride-ss-cst-80100-19', tier:'OEM',
+    {name:"CST 80/100-19 OEM Tire — E Ride Pro SS (E7207)", pid:'voro-eride-ss-cst-80100-19', hidden:1, /* retired: only store link (VORO Motors) is dead (404), Dec 10, 2026 */ tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:49.95, url:'https://voromotors.com/products/cst-80-100-19-tire-for-e-ride-pro-ss', chk:'2026-12-03', stock:'out_of_stock'},
      ],
      fits:["ss20"], likely:["ss30", "supermach-sm01"], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-03', img:'img/parts/voro-eride-ss-cst-80100-19.webp'
@@ -18845,9 +18843,9 @@ Object.assign(FITMENT, { /* later research batch (supersedes entries above) */
   'komodo-supermoto-wheelset|komodo':{s:'confirmed_direct_fit',n:'Seller listing names the Talaria Komodo (fitment audit Oct 18, 2026)',u:['https://emotobykes.com/parts/talaria/frws007/']},
   'charged-21-front-wheel-ultrabee|ultrabee':{s:'confirmed_direct_fit',n:'Seller listing names the Sur-Ron Ultra Bee 24.5kW (fitment audit Oct 18, 2026)',u:['https://chargedcycleworks.com/products/21-wheel-upgrade-for-surron-ultra-bee']},
   'kke-18-21-ultrabee|ultrabee':{s:'confirmed_direct_fit',n:'Seller listing names the Sur-Ron Ultra Bee 24.5kW (fitment audit Oct 18, 2026)',u:['https://chargedcycleworks.com/products/kke-21-18-e-motor-wheels-rims-fit-surron-ultra-bee-collective']},
-  'brakes-fxt-ultrabee-rear-kit|lightbee':{s:'confirmed_direct_fit',n:'Seller listing names the Sur-Ron Light Bee X (fitment audit Oct 18, 2026)',u:['https://fxtracing.com/products/ultra-bee-brake-kit-for-surron-lbx-e-ride-pro']},
-  'brakes-fxt-ultrabee-rear-kit|sr':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SR (fitment audit Oct 18, 2026)',u:['https://fxtracing.com/products/ultra-bee-brake-kit-for-surron-lbx-e-ride-pro']},
-  'brakes-fxt-ultrabee-rear-kit|ultrabee':{s:'confirmed_direct_fit',n:'Seller listing names the Sur-Ron Ultra Bee 24.5kW (fitment audit Oct 18, 2026)',u:['https://fxtracing.com/products/ultra-bee-brake-kit-for-surron-lbx-e-ride-pro']},
+  'brakes-fxt-ultrabee-rear-kit|lightbee':{s:'confirmed_direct_fit',n:'Seller listing names the Sur-Ron Light Bee X (fitment audit Oct 18, 2026)',u:['https://fxtracing.com/products/oem-ultra-bee-brake-kit-for-surron-lbx-e-ride-pro-talaria']},
+  'brakes-fxt-ultrabee-rear-kit|sr':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SR (fitment audit Oct 18, 2026)',u:['https://fxtracing.com/products/oem-ultra-bee-brake-kit-for-surron-lbx-e-ride-pro-talaria']},
+  'brakes-fxt-ultrabee-rear-kit|ultrabee':{s:'confirmed_direct_fit',n:'Seller listing names the Sur-Ron Ultra Bee 24.5kW (fitment audit Oct 18, 2026)',u:['https://fxtracing.com/products/oem-ultra-bee-brake-kit-for-surron-lbx-e-ride-pro-talaria']},
   'brakes-eride-e7094-front|ss20':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SS 2.0 (fitment audit Oct 18, 2026)',u:['https://www.eridepro.com/products/e7094']},
   'brakes-factoryz-lightbee-foot|lightbee':{s:'confirmed_direct_fit',n:'Seller listing names the Sur-Ron Light Bee X (fitment audit Oct 18, 2026)',u:['https://factoryz.co/products/surron-moto-foot-brake-kit']},
   'komodo-rear-brake-pads|komodo':{s:'confirmed_direct_fit',n:'Seller listing names the Talaria Komodo (fitment audit Oct 18, 2026)',u:['https://emotobykes.com/parts/talaria/bpr090/']},
@@ -19142,7 +19140,7 @@ Object.assign(FITMENT,{
   'tech-er30-283|sr':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SR (re-check Oct 18, 2026)',u:['https://chargedcycleworks.com/products/tech-rear-shock-for-surron-light-bee']},
   'ext-arma-mx|sr':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SR (re-check Oct 18, 2026)',u:['https://chargedcycleworks.com/products/ext-arma-rear-shock-for-sur-ron']},
   'wheels-ion-eride30-sr-1619|ss30':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SS 3.0 (re-check Oct 18, 2026)',u:['https://electrixmotoco.com/products/ion-e-ride-pro-3-0-sr-16-19-wheelset']},
-  'brakes-fxt-ultrabee-rear-kit|ss20':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SS 2.0 (re-check Oct 18, 2026)',u:['https://fxtracing.com/products/ultra-bee-brake-kit-for-surron-lbx-e-ride-pro']},
+  'brakes-fxt-ultrabee-rear-kit|ss20':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SS 2.0 (re-check Oct 18, 2026)',u:['https://fxtracing.com/products/oem-ultra-bee-brake-kit-for-surron-lbx-e-ride-pro-talaria']},
   'brakes-ventus-folding-levers|mx5':{s:'confirmed_direct_fit',n:'Seller listing names the Talaria Sting MX5 Pro (re-check Oct 18, 2026)',u:['https://ventusbikes.us/products/emoto-folding-brake-levers-check-list-below-for-fitment-collective']},
   'brakes-warp9-folding-lever|mx5':{s:'confirmed_direct_fit',n:'Seller listing names the Talaria Sting MX5 Pro (re-check Oct 18, 2026)',u:['https://gritshift.com/products/warp-9-e-moto-folding-brake-levers-for-talaria-mx5-sigma-e-ride-pro']},
   'charged-brake-pads-emoto|ss20':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SS 2.0 (re-check Oct 18, 2026)',u:['https://chargedcycleworks.com/products/performance-brake-pads-for-emoto']},
@@ -19151,7 +19149,7 @@ Object.assign(FITMENT,{
   'prickly-50mm-35|ss30':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SS 3.0 (re-check Oct 18, 2026)',u:['https://tbelectricmoto.com/products/prickly-50mm-rise35mm-bars']},
   'rippin-moto-rise3|ss20':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SS 2.0 (re-check Oct 18, 2026)',u:['https://tbelectricmoto.com/products/rise3-e-moto-handlebars']},
   'rfloxa-hawk32|ventus-plus':{s:'confirmed_fit_with_adapter',n:'Seller listing: Ventus One Plus needs an 8mm spacer for install',u:['https://www.rflo-xa.com/products/rfloxa-hawk32-fcg32rcp-front-fork-for-surron-talaria-sting-light-bee-eridepross']},
-  'brakes-fxt-ultrabee-rear-kit|ss30':{s:'confirmed_fit_with_modifications',n:'Seller listing: E-Ride Pro 3.0 needs a new rotor (stock rotor not compatible) and a bracket modification',u:['https://fxtracing.com/products/ultra-bee-brake-kit-for-surron-lbx-e-ride-pro']},
+  'brakes-fxt-ultrabee-rear-kit|ss30':{s:'confirmed_fit_with_modifications',n:'Seller listing: E-Ride Pro 3.0 needs a new rotor (stock rotor not compatible) and a bracket modification',u:['https://fxtracing.com/products/oem-ultra-bee-brake-kit-for-surron-lbx-e-ride-pro-talaria']},
   'brakes-ventus-folding-levers|ss30':{s:'verify',n:'Seller lists the 2025 E Ride Pro SS 3.0 with type 2 brakes; check your model year and brake type',u:['https://ventusbikes.us/products/emoto-folding-brake-levers-check-list-below-for-fitment-collective']},
   'brakes-ventus-folding-levers|sr':{s:'verify',n:'Seller lists the 2025 E Ride Pro SR with type 2 brakes; check your model year and brake type',u:['https://ventusbikes.us/products/emoto-folding-brake-levers-check-list-below-for-fitment-collective']},
   'brakes-warp9-folding-lever|ss30':{s:'verify',n:'Seller lists the 2025 E Ride Pro SS 3.0 with type 2 brakes; check your model year and brake type',u:['https://gritshift.com/products/warp-9-e-moto-folding-brake-levers-for-talaria-mx5-sigma-e-ride-pro']},
@@ -19367,8 +19365,8 @@ Object.assign(FITMENT, {
 });
 
 Object.assign(FITMENT, { /* CCW sweep 2026-11-10 (supersedes entries above) */
-  'brakes-fxt-ultrabee-rear-kit|ss20':{s:'confirmed_direct_fit',n:'',u:['https://fxtracing.com/products/ultra-bee-brake-kit-for-surron-lbx-e-ride-pro']},
-  'brakes-fxt-ultrabee-rear-kit|ss30':{s:'confirmed_fit_with_modifications',n:'',u:['https://fxtracing.com/products/ultra-bee-brake-kit-for-surron-lbx-e-ride-pro']},
+  'brakes-fxt-ultrabee-rear-kit|ss20':{s:'confirmed_direct_fit',n:'',u:['https://fxtracing.com/products/oem-ultra-bee-brake-kit-for-surron-lbx-e-ride-pro-talaria']},
+  'brakes-fxt-ultrabee-rear-kit|ss30':{s:'confirmed_fit_with_modifications',n:'',u:['https://fxtracing.com/products/oem-ultra-bee-brake-kit-for-surron-lbx-e-ride-pro-talaria']},
   'brakes-warp9-folding-lever|sr':{s:'confirmed_direct_fit',n:'CCW \'Warp9 Emoto Folding Brake Levers\' fitment list names 2025 E-Ride Pro SR with Type 2 brakes (paddle-style switches) (checked 2026-11-10)',u:['https://chargedcycleworks.com/products/emoto-folding-brake-levers']},
   'brakes-warp9-folding-lever|ss30':{s:'confirmed_direct_fit',n:'CCW \'Warp9 Emoto Folding Brake Levers\' fitment list names 2025 E-Ride Pro SS 3.0 with Type 2 brakes (paddle-style switches); also in the E Ride Pro SS 3.0/4.0 Upgrades collection (checked 2026-11-10)',u:['https://chargedcycleworks.com/products/emoto-folding-brake-levers','https://chargedcycleworks.com/collections/e-ride-pro-ss-3-0-upgrades']},
   'chargedcycleworks-10mm-brake-caliper-spacer-for-220mm-rotors|sr':{s:'confirmed_direct_fit',n:'CCW fitment text name(s) the exact bike (checked 2026-11-10). Live URL https://chargedcycleworks.com/products/10mm-brake-caliper-spacer-for-220mm-rotors',u:['https://chargedcycleworks.com/products/10mm-brake-caliper-spacer-for-220mm-rotors']},
@@ -25434,4 +25432,15 @@ Object.assign(FITMENT, {
   'lithiumpowersports-surron-storm-bee-oem-shock-axle-bottom|storm-bee':{s:'confirmed_direct_fit',n:'Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)',u:['https://lithiumpowersports.com/products/surron-storm-bee-oem-shock-axle-bottom']},
   'lithiumpowersports-surron-storm-bee-oem-shock-axle-top|storm-bee':{s:'confirmed_direct_fit',n:'Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)',u:['https://lithiumpowersports.com/products/surron-storm-bee-oem-shock-axle-top']},
   'lithiumpowersports-surron-storm-bee-oem-storm-bee-encoder-mcu|storm-bee':{s:'confirmed_direct_fit',n:'Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)',u:['https://lithiumpowersports.com/products/surron-storm-bee-oem-storm-bee-encoder-mcu']},
+});
+
+Object.assign(FITMENT, { /* Dec 10, 2026: FXT SR downgrade, Sotion FW22 kit and ETM RTR foot brake pedal kit (supersedes entries above) */
+  'brakes-fxt-ultrabee-rear-kit|sr':{s:'verify',n:'Seller page now says the E Ride Pro SR needs a new rotor (stock rotor not compatible) and a bracket modification; downgraded from direct fit (checked Dec 10, 2026)',u:['https://fxtracing.com/products/oem-ultra-bee-brake-kit-for-surron-lbx-e-ride-pro-talaria']},
+  'sotion-fw22-kit-em05|yozma-in10':{s:'verify',n:'Sotion Motor Store titles the kit "for Em05"; E-Conic lists the Sotion FW22 motor for "Valtinsu Em-5, Yozma IN10". Kit-to-bike fit not confirmed by CCW (checked Dec 10, 2026)',u:['https://www.sotiontech.cn/products/sotion-72v-12kw-fw22-motor-kit-with-controller-throttle-and-display','https://econiccycles.com/products/sotion-fw22-hall-sensor-motor-w-420-10t-sprocket-valtinsu-em-5-yozma-in-10']},
+  'electricvelocity-etm-rtr-ultra-bee-rear-foot-brake-pedal-kit|rtr-lite':{s:'verify',n:'Electric Velocity says "Built for the ETM RTR platform" and asks buyers to message their model year; exact model not named (checked Dec 10, 2026)',u:['https://www.electricvelocitypnw.com/products/etm-rtr-ultra-bee-hydraulic-caliper-rear-foot-brake-pedal-kit']},
+  'electricvelocity-etm-rtr-ultra-bee-rear-foot-brake-pedal-kit|rtr-lite-2-0':{s:'verify',n:'Electric Velocity says "Built for the ETM RTR platform" and asks buyers to message their model year; exact model not named (checked Dec 10, 2026)',u:['https://www.electricvelocitypnw.com/products/etm-rtr-ultra-bee-hydraulic-caliper-rear-foot-brake-pedal-kit']},
+  'electricvelocity-etm-rtr-ultra-bee-rear-foot-brake-pedal-kit|rtr-sport':{s:'verify',n:'Electric Velocity says "Built for the ETM RTR platform" and asks buyers to message their model year; exact model not named (checked Dec 10, 2026)',u:['https://www.electricvelocitypnw.com/products/etm-rtr-ultra-bee-hydraulic-caliper-rear-foot-brake-pedal-kit']},
+  'electricvelocity-etm-rtr-ultra-bee-rear-foot-brake-pedal-kit|rtr-alpha':{s:'verify',n:'Electric Velocity says "Built for the ETM RTR platform" and asks buyers to message their model year; exact model not named (checked Dec 10, 2026)',u:['https://www.electricvelocitypnw.com/products/etm-rtr-ultra-bee-hydraulic-caliper-rear-foot-brake-pedal-kit']},
+  'electricvelocity-etm-rtr-ultra-bee-rear-foot-brake-pedal-kit|rtr-xl':{s:'verify',n:'Electric Velocity says "Built for the ETM RTR platform" and asks buyers to message their model year; exact model not named (checked Dec 10, 2026)',u:['https://www.electricvelocitypnw.com/products/etm-rtr-ultra-bee-hydraulic-caliper-rear-foot-brake-pedal-kit']},
+  'electricvelocity-etm-rtr-ultra-bee-rear-foot-brake-pedal-kit|rtr-xl-alpha':{s:'verify',n:'Electric Velocity says "Built for the ETM RTR platform" and asks buyers to message their model year; exact model not named (checked Dec 10, 2026)',u:['https://www.electricvelocitypnw.com/products/etm-rtr-ultra-bee-hydraulic-caliper-rear-foot-brake-pedal-kit']},
 });

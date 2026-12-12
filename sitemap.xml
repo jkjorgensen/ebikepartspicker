@@ -105,6 +105,7 @@
   <url><loc>https://ebikepartspicker.net/parts/motor/sotion-fw01/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/motor/ebmx-xta-60/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/motor/sotion-fw02/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/motor/sotion-fw22-kit-em05/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/motor/vtb-41kw-ultra-bee/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/motor/vtb-28kw-light/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/motor/ventus-ryuga-81kw/</loc><lastmod>2026-12-12</lastmod></url>
@@ -158,8 +159,6 @@
   <url><loc>https://ebikepartspicker.net/parts/controller/torp-tc1000-v2-ultrabee/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/controller/ventus-aetos-ultra/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/controller/voro-ultrabee-74v-controller/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ebikepartspicker.net/parts/controller/voro-eride-ss-72v-controller/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ebikepartspicker.net/parts/controller/voro-altis-sigma-98v-controller/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/controller/ebmx-x9000-v3-kit-talaria/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/controller/controller-bonnell-805-rx-x30-controller/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/controller/chargedcycleworks-bonnell-805-rx-controller-plate-foam-5mm/</loc><lastmod>2026-12-12</lastmod></url>
@@ -209,7 +208,6 @@
   <url><loc>https://ebikepartspicker.net/parts/fork/pure-traxion/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/fork/oem-light-bee-kke/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/fork/komodo-fork-left-oem/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ebikepartspicker.net/parts/fork/voro-eride-ss-rst-fork/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/fork/eridepro-e7484-2/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/fork/gritshift-titanium-surron-kke-oem-fork-bolt-kit-sur-ron-lbx/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/fork/tbelectricmoto-tech-e39-fork-e-ride-pro-ss-3-0-sr-adapter/</loc><lastmod>2026-12-12</lastmod></url>
@@ -380,7 +378,6 @@
   <url><loc>https://ebikepartspicker.net/parts/wheels/charged-21-front-wheel-ultrabee/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/wheels/ion-18-21-ultrabee/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/wheels/kke-18-21-ultrabee/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ebikepartspicker.net/parts/wheels/voro-eride-ss-wheel-assembly/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/wheels/eridepro-e7260/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/wheels/eridepro-e7259/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/wheels/chargedcycleworks-fr-r-wheel-liner-talaria-sting-mx5/</loc><lastmod>2026-12-12</lastmod></url>
@@ -582,6 +579,7 @@
   <url><loc>https://ebikepartspicker.net/parts/brakes/magura-mt5e/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/magura-mt7/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/brakes-fxt-ultrabee-rear-kit/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/brakes/electricvelocity-etm-rtr-ultra-bee-rear-foot-brake-pedal-kit/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/brakes-eride-e7094-front/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/brakes-factoryz-lightbee-foot/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/komodo-rear-brake-pads/</loc><lastmod>2026-12-12</lastmod></url>
@@ -595,7 +593,6 @@
   <url><loc>https://ebikepartspicker.net/parts/brakes/ultrabee-oem-front-brake/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/voro-eride-ss20-brake-pads/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/voro-eride-ss30-brake-pads/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ebikepartspicker.net/parts/brakes/voro-altis-sigma-brake-pads/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/voro-xepror-ultrabee-brake-pads/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/revrides-titanium-surron-ultra-bee-brake-reservoir-cap-bolts/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/howlingmoto-surron-ultra-bee-brake-caliper-pad-pin-oem-replacement-shi/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1023,7 +1020,6 @@
   <url><loc>https://ebikepartspicker.net/parts/batteries/eride-pro40-oem-battery/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/batteries/dhs-88v-60ah-ultrabee/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/batteries/ventus-ultrabee-96v-56ah/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ebikepartspicker.net/parts/batteries/voro-eride-ss-72v-40ah-battery/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/batteries/batteries-bonnell-805-rx-battery/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/batteries/batteries-bonnell-805-rx-battery-latch-base-assembly/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/batteries/chargedcycleworks-72v-65ah-battery-for-surron-ultra-bee/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1078,7 +1074,6 @@
   <url><loc>https://ebikepartspicker.net/parts/handlebar/factoryz-3in-rise/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/handlebar/rippin-moto-rise3/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/handlebar/renthal-fatbar-lite-35/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ebikepartspicker.net/parts/handlebar/voro-eride-ss-handlebar/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/handlebar/tbelectricmoto-talaria-komodo-oem-handlebar-base/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/handlebar/tbelectricmoto-talaria-komodo-1-bar-risers/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/handlebar/tbelectricmoto-surron-ultra-bee-bar-mount/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1363,7 +1358,6 @@
   <url><loc>https://ebikepartspicker.net/parts/drivetrain/ebg-lb2-sprocket-520/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/drivetrain/drivetrain-eride-chain-kit/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/drivetrain/drivetrain-eride-belt-pulley/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ebikepartspicker.net/parts/drivetrain/drivetrain-eride-belt/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/drivetrain/komodo-chain-520/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/drivetrain/drivetrain-ventus-chain-kit/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/drivetrain/voro-eride-ss-gold-chain/</loc><lastmod>2026-12-12</lastmod></url>
@@ -1554,8 +1548,6 @@
   <url><loc>https://ebikepartspicker.net/parts/electrical/electrical-surron-oem-dashboard/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/electrical/electrical-surron-horn/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/electrical/electrical-gigigo-headlight/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ebikepartspicker.net/parts/electrical/voro-eride-ss-lcd-display/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ebikepartspicker.net/parts/electrical/voro-eride-ss-headlight-bar/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/electrical/vtb-aetos-gen2-harness-kit/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/electrical/tbelectricmoto-talaria-sting-oem-replacement-display/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/electrical/eridepro-e7073/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2268,7 +2260,6 @@
   <url><loc>https://ebikepartspicker.net/parts/seats/seat-guts-lightbee-cover/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/seats/seat-eride-long-kit/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/seats/seat-talaria-mx34-oem/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ebikepartspicker.net/parts/seats/voro-eride-ss-seat/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/seats/chargedcycleworks-warp9-seat-spacer-surron-ultra-bee/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/seats/revrides-ultra-bee-seat-catch-spacer-by-warp-9-racing/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/seats/eridepro-she8067-right-battery-cover-long-seat-assembly-ss2-0-ss3-0-sr/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2365,7 +2356,6 @@
   <url><loc>https://ebikepartspicker.net/parts/swingarm/swingarm-surron-oem/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/swingarm/swingarm-ebmx-extended/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/swingarm/swingarm-eride-oem/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ebikepartspicker.net/parts/swingarm/voro-eride-ss-swingarm/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/swingarm/eridepro-e7449/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/swingarm/eridepro-e7100/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/swingarm/eridepro-e7258/</loc><lastmod>2026-12-12</lastmod></url>
@@ -2436,7 +2426,6 @@
   <url><loc>https://ebikepartspicker.net/parts/tires/tire-dunlop-mx53-ccw/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/tires/tire-shinko-sr241-ccw/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/tires/tire-irc-ix09-gekkota-ccw/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ebikepartspicker.net/parts/tires/voro-eride-ss-cst-80100-19/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/tires/voro-altis-sigma-tire/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/tires/eridepro-e7731-2-fatty-tube-16-ss3-0-sr/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/tires/eridepro-e7201-2t-fatty-front-tube-19-ss-3-0-sr/</loc><lastmod>2026-12-12</lastmod></url>
