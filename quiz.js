@@ -268,7 +268,7 @@ function scoreBike(bike, a, weights){
   return { bike:bike, pct:pct, detail:detail };
 }
 function scoreAll(a, weights){
-  return (window.BIKES||[]).map(function(b){ return scoreBike(b, a, weights); })
+  return (window.BIKES||[]).filter(function(b){ return !b.noQuiz; }).map(function(b){ return scoreBike(b, a, weights); })
     .sort(function(x,y){ return y.pct - x.pct; });
 }
 

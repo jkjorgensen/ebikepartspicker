@@ -5739,6 +5739,281 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-terminal-box-cover"
         }
       ]
+    },
+    {
+      "id": "onewheelcom-fender-pint",
+      "name": "Fender Pint",
+      "brand": "Onewheel",
+      "category": "plastics",
+      "price_usd": 75.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/fender-pint",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/fender-pint"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-fender-pint.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 75.0,
+          "buy_url": "https://onewheel.com/products/fender-pint"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-pint-carbon-fiber-fender",
+      "name": "Pint Carbon Fiber Fender",
+      "brand": "Onewheel",
+      "category": "plastics",
+      "price_usd": 175.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/pint-carbon-fiber-fender",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/pint-carbon-fiber-fender"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-pint-carbon-fiber-fender.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 175.0,
+          "buy_url": "https://onewheel.com/products/pint-carbon-fiber-fender"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-pint-x-crop-top-fender",
+      "name": "Pint (X) Crop Top Fender",
+      "brand": "Onewheel",
+      "category": "plastics",
+      "price_usd": 55.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/pint-x-crop-top-fender",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/pint-x-crop-top-fender"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-pint-x-crop-top-fender.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 55.0,
+          "buy_url": "https://onewheel.com/products/pint-x-crop-top-fender"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-gt-fender",
+      "name": "GT Fender",
+      "brand": "Onewheel",
+      "category": "plastics",
+      "price_usd": 85.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/gt-fender",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/gt-fender"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-gt-fender.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 85.0,
+          "buy_url": "https://onewheel.com/products/gt-fender"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-gt-carbon-fiber-fender",
+      "name": "GT Carbon Fiber Fender",
+      "brand": "Onewheel",
+      "category": "plastics",
+      "price_usd": 175.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/gt-carbon-fiber-fender",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/gt-carbon-fiber-fender"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-gt-carbon-fiber-fender.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 175.0,
+          "buy_url": "https://onewheel.com/products/gt-carbon-fiber-fender"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-gt-crop-top-fender",
+      "name": "GT Crop Top Fender",
+      "brand": "Onewheel",
+      "category": "plastics",
+      "price_usd": 65.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/gt-crop-top-fender",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/gt-crop-top-fender"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-gt-crop-top-fender.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 65.0,
+          "buy_url": "https://onewheel.com/products/gt-crop-top-fender"
+        }
+      ]
+    },
+    {
+      "id": "onewheelcom-xl-hybrid-fender",
+      "name": "XL Hybrid Fender",
+      "brand": "Onewheel",
+      "category": "plastics",
+      "price_usd": 100.0,
+      "vendor": "Onewheel",
+      "buy_url": "https://onewheel.com/products/xl-hybrid-fender",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://onewheel.com/products/xl-hybrid-fender"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/onewheelcom-xl-hybrid-fender.webp",
+      "vendors": [
+        {
+          "vendor": "Onewheel",
+          "price_usd": 100.0,
+          "buy_url": "https://onewheel.com/products/xl-hybrid-fender"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-front-fender",
+      "name": "Antic Front Fender",
+      "brand": "Antic",
+      "category": "plastics",
+      "price_usd": 85.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/front-fender",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/front-fender"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-front-fender.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 85.0,
+          "buy_url": "https://anticbikes.com/products/front-fender"
+        }
+      ]
+    },
+    {
+      "id": "anticbikes-back-fender",
+      "name": "Antic Back Fender",
+      "brand": "Antic",
+      "category": "plastics",
+      "price_usd": 85.0,
+      "vendor": "Antic Bikes",
+      "buy_url": "https://anticbikes.com/products/back-fender",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://anticbikes.com/products/back-fender"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/anticbikes-back-fender.webp",
+      "vendors": [
+        {
+          "vendor": "Antic Bikes",
+          "price_usd": 85.0,
+          "buy_url": "https://anticbikes.com/products/back-fender"
+        }
+      ]
+    },
+    {
+      "id": "thefloatlife-pint-flightfender-for-onewheel-standard-x-s",
+      "name": "FlightFins FlightFender (Pint, Pint X)",
+      "brand": "The Float Life",
+      "category": "plastics",
+      "price_usd": 89.95,
+      "vendor": "The Float Life",
+      "buy_url": "https://thefloatlife.com/products/pint-flightfender-for-onewheel-standard-x-s",
+      "tier": "mid",
+      "is_upgrade": true,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://thefloatlife.com/products/pint-flightfender-for-onewheel-standard-x-s"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/thefloatlife-pint-flightfender-for-onewheel-standard-x-s.webp",
+      "vendors": [
+        {
+          "vendor": "The Float Life",
+          "price_usd": 89.95,
+          "buy_url": "https://thefloatlife.com/products/pint-flightfender-for-onewheel-standard-x-s"
+        }
+      ]
+    },
+    {
+      "id": "thefloatlife-gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve",
+      "name": "FlightFins FlightFender (GT, GT S-Series, XR Classic)",
+      "brand": "The Float Life",
+      "category": "plastics",
+      "price_usd": 139.95,
+      "vendor": "The Float Life",
+      "buy_url": "https://thefloatlife.com/products/gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve",
+      "tier": "mid",
+      "is_upgrade": true,
+      "stock_status": "in_stock",
+      "notes": "Added Dec 1, 2026 (Onewheel + Antic categories); fitment only for models the seller names",
+      "source_urls": [
+        "https://thefloatlife.com/products/gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve"
+      ],
+      "last_checked": "2026-12-01",
+      "image": "img/parts/thefloatlife-gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve.webp",
+      "vendors": [
+        {
+          "vendor": "The Float Life",
+          "price_usd": 139.95,
+          "buy_url": "https://thefloatlife.com/products/gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve"
+        }
+      ]
     }
   ],
   "compatibility": [
@@ -8528,6 +8803,246 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-terminal-box-cover"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-fender-pint",
+      "bike_id": "onewheel-pint",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/fender-pint"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-fender-pint",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/fender-pint"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-carbon-fiber-fender",
+      "bike_id": "onewheel-pint",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-carbon-fiber-fender"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-carbon-fiber-fender",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-carbon-fiber-fender"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-x-crop-top-fender",
+      "bike_id": "onewheel-pint",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-x-crop-top-fender"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-pint-x-crop-top-fender",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/pint-x-crop-top-fender"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel Pint X (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-fender",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-fender"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-fender",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-fender"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-carbon-fiber-fender",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-carbon-fiber-fender"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-carbon-fiber-fender",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-carbon-fiber-fender"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-crop-top-fender",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-crop-top-fender"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-gt-crop-top-fender",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/gt-crop-top-fender"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "onewheelcom-xl-hybrid-fender",
+      "bike_id": "onewheel-gt-s-rally-xl",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://onewheel.com/products/xl-hybrid-fender"
+      ],
+      "notes": "onewheel.com Compatibility list names the Onewheel GT S-Series Rally XL (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-front-fender",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/front-fender"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-front-fender",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/front-fender"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-front-fender",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/front-fender"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-back-fender",
+      "bike_id": "antic-base",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/back-fender"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-back-fender",
+      "bike_id": "antic-long-range",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/back-fender"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "anticbikes-back-fender",
+      "bike_id": "antic-long-range-plus",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://anticbikes.com/products/back-fender"
+      ],
+      "notes": "Antic Bikes sells it as an Antic part (one Antic frame; Standard, Long Range and Long Range+ differ by battery and tires) (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "thefloatlife-pint-flightfender-for-onewheel-standard-x-s",
+      "bike_id": "onewheel-pint",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://thefloatlife.com/products/pint-flightfender-for-onewheel-standard-x-s"
+      ],
+      "notes": "The Float Life listing names the Onewheel Pint. The Float Life description: \"compatible with the Onewheel Pint and Pint X\". Pint X Flared front footpad needs light sanding (seller note). Lowest option (No Shield / Black Oxide) list $89.95 (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "thefloatlife-pint-flightfender-for-onewheel-standard-x-s",
+      "bike_id": "onewheel-pint-x",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://thefloatlife.com/products/pint-flightfender-for-onewheel-standard-x-s"
+      ],
+      "notes": "The Float Life listing names the Onewheel Pint X. The Float Life description: \"compatible with the Onewheel Pint and Pint X\". Pint X Flared front footpad needs light sanding (seller note). Lowest option (No Shield / Black Oxide) list $89.95 (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "thefloatlife-gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve",
+      "bike_id": "onewheel-gt",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://thefloatlife.com/products/gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve"
+      ],
+      "notes": "The Float Life listing names the Onewheel GT. Title names GT, GTS and XRC. Trim is not compatible with bent/curved GT rails (seller note). Lowest option (Black / None / None) list $139.95 (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "thefloatlife-gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve",
+      "bike_id": "onewheel-gt-s-series",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://thefloatlife.com/products/gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve"
+      ],
+      "notes": "The Float Life listing names the Onewheel GT S-Series. Title names GT, GTS and XRC. Trim is not compatible with bent/curved GT rails (seller note). Lowest option (Black / None / None) list $139.95 (checked Dec 1, 2026)"
+    },
+    {
+      "product_id": "thefloatlife-gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve",
+      "bike_id": "onewheel-xr-classic",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://thefloatlife.com/products/gt-xrc-flightfender-for-onewheel-gt-gts-rally-xrc-recurve"
+      ],
+      "notes": "The Float Life listing names the Onewheel XR Classic. Title names GT, GTS and XRC. Trim is not compatible with bent/curved GT rails (seller note). Lowest option (Black / None / None) list $139.95 (checked Dec 1, 2026)"
     }
   ]
 }

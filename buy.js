@@ -18,7 +18,7 @@ var BUY_URLS = {
   "komodo": {"url":"https://tbelectricmoto.com/products/talaria-komodo-32kw-96v-electric-dirt-bike","source":"TB Electric Moto"},
   "bonnell-805rx": {"url":"https://ridebonnell.com/products/805","source":"Bonnell official"},
   "storm-bee": {"url":"https://emotobykes.com/bikes/sur-ron/storm-bee/","source":"eMoto Bykes"},
-  "arctic-xd": {"url":"https://arctic-leopard-usa.com/products/xd-pro","source":"Arctic Leopard USA (official US store; available Jan 2027)"},
+  "arctic-xd": {"url":"https://arctic-leopard-usa.com/products/pre-order-arctic-leopard-xd-pro","source":"Arctic Leopard USA (official US store; available Jan 2027)"},
   "rerode-rx": {"url":"https://rerode.bike/pages/rx-new","source":"Rerode official (rerode.bike)"},
   "rawrr-mantis-72v": {"url":"https://riderawrr.com/products/rawrr-mantis-all-terrain-electric-bike","source":"Rawrr official (US)"},
   "rawrr-mantis-x-pro": {"url":"https://voromotors.sjv.io/jRgxnP?u=https%3A%2F%2Fvoromotors.com%2Fproducts%2Frawrr-mantis-x-pro","source":"VORO Motors","alt":"https://rawrrmantis.com/products/rawrr-mantis-electric-motorcycle-mantis-x-pro","altSource":"Rawrr official"},
@@ -46,6 +46,16 @@ var BUY_URLS = {
   "segway-x160": null,
   "segway-x260": null,
   "talaria-xxx": null,
+  "onewheel-pint": {"url":"https://onewheel.com/products/pint","source":"Onewheel (Future Motion)"},
+  "onewheel-pint-x": {"url":"https://onewheel.com/products/onewheel-pint-x","source":"Onewheel (Future Motion)"},
+  "onewheel-pint-s": {"url":"https://onewheel.com/products/onewheel-pint-s","source":"Onewheel (Future Motion)"},
+  "onewheel-xr-classic": {"url":"https://onewheel.com/products/onewheel-xr-classic","source":"Onewheel (Future Motion)"},
+  "onewheel-gt": {"url":"https://onewheel.com/products/onewheel-gt","source":"Onewheel (Future Motion)"},
+  "onewheel-gt-s-series": {"url":"https://onewheel.com/products/onewheel-gt-s-series","source":"Onewheel (Future Motion)"},
+  "onewheel-gt-s-rally-xl": {"url":"https://onewheel.com/products/onewheel-gt-s-series","source":"Onewheel (Future Motion)"},
+  "antic-base": {"url":"https://anticbikes.com/products/antic-bike","source":"Antic Bikes"},
+  "antic-long-range": {"url":"https://anticbikes.com/products/antic-bike","source":"Antic Bikes"},
+  "antic-long-range-plus": {"url":"https://anticbikes.com/products/antic-bike","source":"Antic Bikes"},
 };
 
 /* Shared "Buy this bike" button block: primary (Voro affiliate where available) + "Also at" alternate. */
