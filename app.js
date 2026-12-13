@@ -4,6 +4,15 @@
 "use strict";
 var HP_PER_KW = 1.341;
 var state = { bike: 'ventus-plus', sel: {}, step: 0 };
+/* true once the visitor picked a bike (or opened a link/saved bike). Until then the home search box stays empty
+   instead of showing the Ventus default, so "Start building" never drops someone into a bike they don't own. */
+var bikeChosen = false;
+/* Remember the picked bike for the site-wide "Your bike" chip and skip the "What do you ride?" card: they just told us. */
+function rememberBike(id){
+  bikeChosen = true;
+  try{ localStorage.setItem('ebpp.bike', JSON.stringify(id)); localStorage.setItem('ebpp.pickDone', '1'); }catch(e){}
+  if(window.__ux && window.__ux.paint) window.__ux.paint();
+}
 function totalSteps(){ return GROUPS.length + 1; } /* parts + review */
 /* Builder steps, grouped so there are 7 pages instead of 22. Little parts live in Extras at the end. */
 var GROUPS = [
@@ -188,9 +197,9 @@ function renderBuildSum(){
     var a2 = document.createElement('span'); a2.textContent = val;
     l.appendChild(a1); l.appendChild(a2); f.appendChild(l);
   }
-  line(b.name, b.price!=null ? money(b.price) : 'Price not verified');
-  line('Upgrades', money(sub)+(noPrice ? ' + '+noPrice+' not verified' : ''));
-  line('Build total', (b.price!=null ? money(b.price+sub) : 'Not verified')+(noPrice ? '+' : ''), 'bsum-total');
+  line('Parts total', money(sub)+(noPrice ? ' + '+noPrice+' not verified' : ''), 'bsum-total');
+  line('Bike: '+b.name, b.price!=null ? money(b.price) : 'Price not verified');
+  line('Total with bike', (b.price!=null ? money(b.price+sub) : 'Not verified')+(noPrice ? '+' : ''));
   var n = document.createElement('p'); n.className='bsum-note';
   n.textContent = (flags ? flags+' part'+(flags>1?'s':'')+' not confirmed for the '+b.name+' \u2014 check the fit notes before buying. ' : '')+
     'Prices checked '+CHECKED+'; shipping and tax not included.';
@@ -198,14 +207,14 @@ function renderBuildSum(){
 }
 
 function totals(){
-  var b = bike(), t = { price:b.price, weight:b.weight, kw:b.kw, tbd:b.price==null };
+  var b = bike(), t = { price:b.price, weight:b.weight, kw:b.kw, tbd:b.price==null, parts:0, partsN:0 };
   var pt = powertrain();
   t.kw = pt.sysKw;
   CATEGORIES.forEach(function(c){
     var o = catOption(c);
     if(o.hidden || (fitLevel(o, b.id)==='no' && !keptPart(o))) return;
     var p = optPrice(o);
-    if(p) t.price = (t.price==null ? p : t.price + p);
+    if(p){ t.price = (t.price==null ? p : t.price + p); t.parts += p; t.partsN++; }
     if(o.dw!=null && t.weight!=null) t.weight = Math.round((t.weight+o.dw)*10)/10;
   });
   t.hp = t.kw * HP_PER_KW;
@@ -369,7 +378,7 @@ function syncBikeInputs(){
   var b = bike();
   ['startBikeInput','bikeSelectInput'].forEach(function(id){
     var el = $(id);
-    if(el && document.activeElement!==el) el.value = b.name;
+    if(el && document.activeElement!==el) el.value = (id==='startBikeInput' && !bikeChosen) ? '' : b.name;
   });
   var ab = $('alBike'); if(ab) ab.value = state.bike || ''; /* price-drop alert signups are per bike */
 }
@@ -651,6 +660,13 @@ function renderPick(c, b, host){
     } /* end if(shown) */
     host.appendChild(wrap);
 }
+/* Bike purchase is secondary: folded under the parts so buyers who already own the bike go straight to parts. */
+function bikeBuyFold(box, open){
+  var d = document.createElement('details'); d.className = 'bikebuy-fold';
+  var s = document.createElement('summary'); s.textContent = 'Need the bike too?'; d.appendChild(s);
+  d.appendChild(box); if(open) d.open = false;
+  return d;
+}
 function buildListEl(){
   var b = bike(), t = totals();
   var list = document.createElement('div'); list.className='build-list';
@@ -666,14 +682,19 @@ function buildListEl(){
       a.textContent=vendor ? ('Buy at '+vendor) : 'Buy'; pr.appendChild(a); }
     r.appendChild(l); r.appendChild(pr); list.appendChild(r);
   }
-  row('', b.name, b.price, '');
   CATEGORIES.forEach(function(c){
     var idx = state.sel[c.id]||0;
     if(idx!==0){ var o=catOption(c), bb=best(o); row(c.name, o.name, bb?bb.p:0, bb?bb.url:'', bb?bb.v:''); }
   });
-  var tr = document.createElement('div'); tr.className='brow total';
-  tr.innerHTML='<div><span class="n">Total</span></div><div><span class="p">'+(t.tbd?'Not verified':money(t.price))+'</span></div>';
-  list.appendChild(tr);
+  function sumRow(label, val, cls){
+    var r = document.createElement('div'); r.className = 'brow'+(cls?' '+cls:'');
+    var l = document.createElement('div'), n = document.createElement('span'); n.className='n'; n.textContent = label; l.appendChild(n);
+    var pr = document.createElement('div'), ps = document.createElement('span'); ps.className='p'; ps.textContent = val; pr.appendChild(ps);
+    r.appendChild(l); r.appendChild(pr); list.appendChild(r);
+  }
+  sumRow('Parts total', money(t.parts), 'total');
+  sumRow('Bike: '+b.name, b.price!=null ? money(b.price) : 'Not verified', 'brow-bike');
+  if(t.partsN) sumRow('Total with bike', t.tbd ? 'Not verified' : money(t.price), 'brow-grand');
   return list;
 }
 function renderStep(){
@@ -708,10 +729,10 @@ function renderStep(){
     $('btnNext').style.display = '';
     $('btnBack').disabled = (state.step===0);
   } else {
-    var rb = buyBikeEl(b.id, b.name);
-    if(rb){ rb.classList.add('review-buy'); host.appendChild(rb); }
-    else { var nb=document.createElement('p'); nb.className='qnote'; nb.textContent='No verified buy link for the '+b.name+' yet.'; host.appendChild(nb); }
     host.appendChild(buildListEl());
+    var rb = buyBikeEl(b.id, b.name);
+    if(rb){ rb.classList.add('review-buy'); host.appendChild(bikeBuyFold(rb, true)); }
+    else { var nb=document.createElement('p'); nb.className='qnote'; nb.textContent='No verified buy link for the '+b.name+' yet.'; host.appendChild(nb); }
     var acts = document.createElement('div'); acts.className='actions';
     [['Reset', doReset], ['Copy', doCopy], ['Share', doShare], ['Export', doExport]].forEach(function(x){
       var btn = document.createElement('button'); btn.className='link'; btn.textContent=x[0];
@@ -746,7 +767,7 @@ function render(){
   setResponsiveBikePhoto(img, src, {eager:true, sizes:'(max-width: 900px) 100vw, 720px'});
   img.alt = b.name + ' e-moto';
   renderPartTray();
-  var bbx = $('bikeBuy'); if(bbx){ bbx.innerHTML=''; var be = buyBikeEl(b.id, b.name); if(be) bbx.appendChild(be); }
+  var bbx = $('bikeBuy'); if(bbx){ bbx.innerHTML=''; var be = buyBikeEl(b.id, b.name); if(be) bbx.appendChild(bikeBuyFold(be)); }
 
   var badges = $('badges'); badges.innerHTML='';
   CATEGORIES.forEach(function(c){
@@ -760,7 +781,15 @@ function render(){
     }
   });
 
-  $('mTotal').textContent = t.tbd ? 'Not verified' : money(t.price);
+  /* Parts-first: with upgrades, lead with the parts subtotal and show the bike price and grand total separately. */
+  var mt = $('mTotal'), ml = mt.parentNode.querySelector('small'), ms = mt.parentNode.querySelector('.msub');
+  if(!ms){ ms = document.createElement('span'); ms.className = 'geq msub'; mt.parentNode.appendChild(ms); }
+  if(t.partsN){
+    ml.textContent = 'Parts'; mt.textContent = money(t.parts);
+    ms.textContent = b.price!=null ? 'Bike '+money(b.price)+' \u00b7 total '+(t.tbd?'not verified':money(t.price)) : 'Bike price not verified';
+  } else {
+    ml.textContent = 'Bike'; mt.textContent = t.tbd ? 'Not verified' : money(t.price); ms.textContent = 'Stock \u00b7 no parts yet';
+  }
   $('mWeight').textContent = t.weight!=null ? (''+t.weight+' lb') : 'Not verified';
   var kwOk = t.kw!=null && !isNaN(t.kw) && t.kw>0;
   $('mKw').textContent = kwOk ? (''+t.kw+' kW') : 'Not verified';
@@ -805,6 +834,7 @@ function copyBuild(bikeId, parts){
    selected and NO parts selected */
 window.openBikeInBuilder = function(bikeId){
   if(!bikeById(bikeId)) return;
+  rememberBike(bikeId);
   $('start').hidden = true; $('app').hidden = false;
   state.bike = bikeId; state.sel = {}; state.step = 0;
   showTab('builder'); render(); saveHash(); window.scrollTo(0,0);
@@ -1240,7 +1270,7 @@ function loadHash(){
   try{
     if(location.hash){
       var h = JSON.parse(decodeURIComponent(location.hash.slice(1)));
-      if(h.b && bikeById(h.b)) state.bike = h.b;
+      if(h.b && bikeById(h.b)){ state.bike = h.b; bikeChosen = true; }
       state.keep = {}; state.keepBike = state.bike;
       if(h.s) CATEGORIES.forEach(function(c){
         var v = h.s[c.id], i = v;
@@ -1252,6 +1282,8 @@ function loadHash(){
 }
 
 $('btnStart').addEventListener('click', function(){
+  /* No bike picked yet: open the bike list instead of loading the default bike. */
+  if(!bikeChosen){ var si = $('startBikeInput'); if(si){ setTimeout(function(){ si.focus(); if(si._renderItems) si._renderItems(true); }, 0); } return; }
   $('start').hidden = true; $('app').hidden = false;
   state.step = 0;
   render(); saveHash(); window.scrollTo(0,0);
@@ -1322,7 +1354,7 @@ function doExport(){
   setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
 }
 
-try{ var mb = JSON.parse(localStorage.getItem('ebpp.bike')||'null'); if(mb && bikeById(mb)) state.bike = mb; }catch(e){}
+try{ var mb = JSON.parse(localStorage.getItem('ebpp.bike')||'null'); if(mb && bikeById(mb)){ state.bike = mb; bikeChosen = true; } }catch(e){}
 loadHash();
 /* one global handler: clicking outside any open part dropdown closes it */
 document.addEventListener('click', function(e){
@@ -1333,11 +1365,11 @@ document.addEventListener('click', function(e){
   }
 });
 initBikePicker('startBikeInput', 'startBikeList', function(id){
-  state.bike = id; syncBikeInputs();
-  var hero = $('heroImg'), b = bikeById(id);
-  if(hero && b){ setResponsiveBikePhoto(hero, bikeImgSrc(b.id), {eager:true, sizes:'(max-width: 900px) 100vw, 900px', alt:b.name+' electric dirt bike'}); }
+  /* Picking from the home search goes straight into the builder (was: pick, then tap Start building). */
+  window.openBikeInBuilder(id);
 });
 initBikePicker('bikeSelectInput', 'bikeSelectList', function(id){
+  rememberBike(id);
   state.bike = id; state.step = 0; syncBikeInputs(); render(); saveHash();
 });
 initSizeChips('startSizeChips');
