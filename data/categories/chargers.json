@@ -766,6 +766,39 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-storm-bee-charger-us"
         }
       ]
+    },
+    {
+      "id": "tuttio-adria26-electric-bike-battery-charger",
+      "name": "Adria26 Electric Bike Battery Charger",
+      "brand": "Tuttio",
+      "category": "chargers",
+      "price_usd": 79.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/adria26-electric-bike-battery-charger",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/adria26-electric-bike-battery-charger"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/adria26-electric-bike-battery-charger"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 79.0,
+          "buy_url": "https://tuttiosport.com/products/adria26-electric-bike-battery-charger"
+        }
+      ],
+      "image": "img/parts/tuttio-adria26-electric-bike-battery-charger.webp"
     }
   ],
   "compatibility": [
@@ -1181,6 +1214,16 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-storm-bee-charger-us"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "tuttio-adria26-electric-bike-battery-charger",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/adria26-electric-bike-battery-charger"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
     }
   ]
 }

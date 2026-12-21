@@ -2635,6 +2635,39 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-return-spring-footpeg-right"
         }
       ]
+    },
+    {
+      "id": "tuttio-tuttio-electric-bike-pedals",
+      "name": "Tuttio Adria26 / ICT Electric Bike Pedals",
+      "brand": "Tuttio",
+      "category": "pegs",
+      "price_usd": 45.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-electric-bike-pedals",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-electric-bike-pedals"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-electric-bike-pedals"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 45.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-electric-bike-pedals"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-electric-bike-pedals.webp"
     }
   ],
   "compatibility": [
@@ -4226,6 +4259,16 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-return-spring-footpeg-right"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-electric-bike-pedals",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-electric-bike-pedals"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
     }
   ]
 }

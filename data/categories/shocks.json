@@ -1249,6 +1249,16 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-shock-axle-top"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-rear-shock",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-rear-shock"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
     }
   ],
   "products": [
@@ -3188,6 +3198,39 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-shock-axle-top"
         }
       ]
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-rear-shock",
+      "name": "Tuttio Adria26 Ebike Rear Shock",
+      "brand": "Tuttio",
+      "category": "shock",
+      "price_usd": 80.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-rear-shock",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-rear-shock"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-rear-shock"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 80.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-rear-shock"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-rear-shock.webp"
     }
   ]
 }

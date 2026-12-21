@@ -5498,6 +5498,138 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-transition-shaft"
         }
       ]
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-chain",
+      "name": "Tuttio Adria26 Ebike Chain",
+      "brand": "Tuttio",
+      "category": "drivetrain",
+      "price_usd": 38.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-chain",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-chain"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-chain"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 38.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-chain"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-chain.webp"
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-cranks-chainring",
+      "name": "Tuttio Adria26 & Seeker24 Ebike Cranks & Chainring",
+      "brand": "Tuttio",
+      "category": "drivetrain",
+      "price_usd": 25.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-cranks-chainring",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. Listed price is the Left Crank option.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-cranks-chainring"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-cranks-chainring"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 25.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-cranks-chainring"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-cranks-chainring.webp"
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-derailleur-hanger-bolt",
+      "name": "Tuttio Adria26 Ebike Derailleur Hanger Bolt",
+      "brand": "Tuttio",
+      "category": "drivetrain",
+      "price_usd": 15.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-derailleur-hanger-bolt",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-derailleur-hanger-bolt"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-derailleur-hanger-bolt"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 15.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-derailleur-hanger-bolt"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-derailleur-hanger-bolt.webp"
+    },
+    {
+      "id": "tuttio-tuttio-ebike-gear-shifter",
+      "name": "Tuttio Ebike Gear Shifter",
+      "brand": "Tuttio",
+      "category": "drivetrain",
+      "price_usd": 25.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-ebike-gear-shifter",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-ebike-gear-shifter"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-ebike-gear-shifter"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 25.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-ebike-gear-shifter"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-ebike-gear-shifter.webp"
     }
   ],
   "compatibility": [
@@ -8246,6 +8378,46 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-transition-shaft"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-chain",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-chain"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-cranks-chainring",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-cranks-chainring"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. Listed price is the Left Crank option. (checked Dec 20, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-derailleur-hanger-bolt",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-derailleur-hanger-bolt"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-ebike-gear-shifter",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-ebike-gear-shifter"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
     }
   ]
 }

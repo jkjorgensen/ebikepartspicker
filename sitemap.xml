@@ -35,6 +35,7 @@
   <url><loc>https://ebikepartspicker.net/bikes/rtr-sport/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/bikes/rtr-alpha/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/bikes/tuttio-soleil01/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/bikes/tuttio-adria26/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/bikes/stark-vargex/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/bikes/altis-sigma/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/bikes/ultrabee-21kw/</loc><lastmod>2026-12-20</lastmod></url>
@@ -148,6 +149,7 @@
   <url><loc>https://ebikepartspicker.net/parts/motor/wiredwhips-oem-soleil01-motor-side-cover-screws-soleil01-motor-side-cover-screws/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/motor/ebmx-ap-x80-ultrabee/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/motor/lithiumpowersports-surron-storm-bee-oem-encoder-motor/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/motor/tuttio-tuttio-adria26-ebike-motor/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/controller/ebmx-x-9000-v3/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/controller/vtb-aetos/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/controller/torp-tc1000-2x/</loc><lastmod>2026-12-20</lastmod></url>
@@ -192,6 +194,8 @@
   <url><loc>https://ebikepartspicker.net/parts/controller/chargedcycleworks-torp-tc1000-controller-for-surron-light-bee-and-segway-x260-1/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/controller/chargedcycleworks-torp-tc500-controller/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/controller/lithiumpowersports-surron-storm-bee-oem-storm-bee-encoder-mcu/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/controller/tuttio-tuttio-adria26-ebike-controller/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/controller/tuttio-tuttio-adria26-ebike-mainline/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/fork/ext-ferro/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/fork/fastace-20/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/fork/sirris-f43-cmx-light-bee/</loc><lastmod>2026-12-20</lastmod></url>
@@ -369,6 +373,7 @@
   <url><loc>https://ebikepartspicker.net/parts/shock/lithiumpowersports-surron-storm-bee-oem-shock-absorber-kke/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/shock/lithiumpowersports-surron-storm-bee-oem-shock-axle-bottom/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/shock/lithiumpowersports-surron-storm-bee-oem-shock-axle-top/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/shock/tuttio-tuttio-adria26-ebike-rear-shock/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/wheels/rippin-blackline-offroad-lb2/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/wheels/rippin-blackline-sm-lb2/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/wheels/warp9-1619/</loc><lastmod>2026-12-20</lastmod></url>
@@ -579,6 +584,9 @@
   <url><loc>https://ebikepartspicker.net/parts/wheels/lithiumpowersports-surron-storm-bee-oem-rear-wheel-spokes-set-198-left/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/wheels/lithiumpowersports-surron-storm-bee-oem-rim-lock-1-6in/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/wheels/lithiumpowersports-surron-storm-bee-oem-rim-lock-2-15in/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/wheels/tuttio-tuttio-adria26-ebike-fat-tire-with-motor/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/wheels/tuttio-tuttio-adria26-ebike-spokes/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/wheels/tuttio-tuttio-adria26-ebike-wheel-retaining-washer/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/magura-mt5e/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/magura-mt7/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/brakes-fxt-ultrabee-rear-kit/</loc><lastmod>2026-12-20</lastmod></url>
@@ -812,6 +820,9 @@
   <url><loc>https://ebikepartspicker.net/parts/brakes/lithiumpowersports-surron-storm-bee-oem-rear-brake-system/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/lithiumpowersports-surron-storm-bee-oem-rear-caliper-inst-bracket/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/brakes/lithiumpowersports-surron-storm-bee-oem-rear-caliper-protector/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/brakes/tuttio-tuttio-adria26-ebike-brake-assembly/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/brakes/tuttio-tuttio-adria26-ebike-brake-disk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/brakes/tuttio-tuttio-adria26-ebike-brake-pads/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/plastics/guts-seat-cover/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/plastics/luna-float-seat/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/plastics/ventus-graphics/</loc><lastmod>2026-12-20</lastmod></url>
@@ -1014,6 +1025,7 @@
   <url><loc>https://ebikepartspicker.net/parts/plastics/lithiumpowersports-surron-storm-bee-oem-subframe-cover-right/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/plastics/lithiumpowersports-surron-storm-bee-oem-tail-fender/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/plastics/lithiumpowersports-surron-storm-bee-oem-terminal-box-cover/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/plastics/tuttio-tuttio-adria26-ebike-fender/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/batteries/dhs-72v-65ah-ub/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/batteries/dhs-80v-45ah-lbx/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/batteries/ewatt-72v-63ah-t/</loc><lastmod>2026-12-20</lastmod></url>
@@ -1069,6 +1081,7 @@
   <url><loc>https://ebikepartspicker.net/parts/batteries/wiredwhips-oem-soleil01-battery-connector-spark-proof-soleil01-battery-connector-spark-proof/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/batteries/wiredwhips-oem-soleil01-battery-securing-clamp-soleil01-battery-securing-clamp/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/batteries/lithiumpowersports-surron-storm-bee-oem-battery-pack-104v-53ah/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/batteries/tuttio-tuttio-adria26-electric-bike-battery/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/handlebar/warp9-emoto-318-handlebar/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/handlebar/mika-pro-118-stormbee/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/handlebar/tusk-chub-118-stormbee/</loc><lastmod>2026-12-20</lastmod></url>
@@ -1189,6 +1202,7 @@
   <url><loc>https://ebikepartspicker.net/parts/chargers/wiredwhips-oem-10a-charger-72v-delta-delta-s/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/chargers/lithiumpowersports-surron-storm-bee-oem-charging-cable/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/chargers/lithiumpowersports-surron-storm-bee-oem-storm-bee-charger-us/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/chargers/tuttio-adria26-electric-bike-battery-charger/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/cockpit/cockpit-surron-oem-throttle/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/cockpit/cockpit-surron-oem-grips/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/cockpit/cockpit-surron-stem/</loc><lastmod>2026-12-20</lastmod></url>
@@ -1338,6 +1352,9 @@
   <url><loc>https://ebikepartspicker.net/parts/cockpit/lithiumpowersports-surron-storm-bee-oem-ride-by-wire-throttle/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/cockpit/lithiumpowersports-surron-storm-bee-oem-side-stand-switch/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/cockpit/lithiumpowersports-surron-storm-bee-oem-tilt-switch/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/cockpit/tuttio-tuttio-adria26-dual-motor-ebike-throttle/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/cockpit/tuttio-tuttio-adria26-dual-motor-electric-bike-display/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/cockpit/tuttio-tuttio-dual-motor-ebike-display/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/cooling/cooling-ebmx-x9000-air-heatsink/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/cooling/cooling-ventus-aetos-heatsink/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/cooling/cooling-ventus-handlebar-fan/</loc><lastmod>2026-12-20</lastmod></url>
@@ -1551,6 +1568,10 @@
   <url><loc>https://ebikepartspicker.net/parts/drivetrain/lithiumpowersports-surron-storm-bee-oem-transition-shaft/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/drivetrain/lithiumpowersports-surron-storm-bee-oem-transition-shaft-bearing-left/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/drivetrain/lithiumpowersports-surron-storm-bee-oem-transition-shaft-bearing-right/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/drivetrain/tuttio-tuttio-adria26-ebike-chain/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/drivetrain/tuttio-tuttio-adria26-ebike-cranks-chainring/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/drivetrain/tuttio-tuttio-adria26-ebike-derailleur-hanger-bolt/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/drivetrain/tuttio-tuttio-ebike-gear-shifter/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/electrical/electrical-surron-oem-dashboard/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/electrical/electrical-surron-horn/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/electrical/electrical-gigigo-headlight/</loc><lastmod>2026-12-20</lastmod></url>
@@ -1692,6 +1713,7 @@
   <url><loc>https://ebikepartspicker.net/parts/electrical/lithiumpowersports-surron-storm-bee-oem-speed-sensor-rear-cpl/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/electrical/lithiumpowersports-surron-storm-bee-oem-usb-port/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/electrical/lithiumpowersports-surron-storm-bee-oem-usb-port-inst-cover/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/electrical/tuttio-tuttio-adria26-ebike-pedal-asist-sensor/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/guards/mxps-sprocket-guard-stormbee/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/guards/mxps-skid-plate-stormbee/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/guards/guards-eride-motor-guard/</loc><lastmod>2026-12-20</lastmod></url>
@@ -2165,6 +2187,10 @@
   <url><loc>https://ebikepartspicker.net/parts/maintenance/lithiumpowersports-surron-storm-bee-oem-washer-b4013-d10-2/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/maintenance/lithiumpowersports-surron-storm-bee-oem-washer-b4013-d10-3/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/maintenance/lithiumpowersports-surron-storm-bee-oem-washer-b4013-d10/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/maintenance/tuttio-tuttio-adria26-ebike-kickstand/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/maintenance/tuttio-tuttio-adria26-ebike-rear-rack-double-pannier-bag/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/maintenance/tuttio-tuttio-ebike-rear-rack-double-pannier-bag-with-led-tire-valve-cap-lights-bundle/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/maintenance/tuttio-tuttio-ebike-riding-camera/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/pegs/warp9-elite-pegs/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/pegs/mxps-billet-pegs-stormbee/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/pegs/pegs-kke-ultrabee/</loc><lastmod>2026-12-20</lastmod></url>
@@ -2261,6 +2287,7 @@
   <url><loc>https://ebikepartspicker.net/parts/pegs/lithiumpowersports-surron-storm-bee-oem-footpeg-right-cpl/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/pegs/lithiumpowersports-surron-storm-bee-oem-return-spring-footpeg-left/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/pegs/lithiumpowersports-surron-storm-bee-oem-return-spring-footpeg-right/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/pegs/tuttio-tuttio-electric-bike-pedals/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/seats/mxps-seat-cover-stormbee/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/seats/chargedcycleworks-arctic-leopard-xe-pro-seat-locking-screw-oem/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/seats/chargedcycleworks-arctic-leopard-xe-pro-seat-lock-oem/</loc><lastmod>2026-12-20</lastmod></url>
@@ -2323,6 +2350,7 @@
   <url><loc>https://ebikepartspicker.net/parts/seats/lithiumpowersports-surron-storm-bee-oem-seat-standard/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/seats/lithiumpowersports-surron-storm-bee-oem-seat-standard-cpl/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/seats/lithiumpowersports-surron-storm-bee-oem-seat-standard-w-nut/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/seats/tuttio-tuttio-adria26-ebike-saddle-seat/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/street/street-lightbee-street-kit/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/street/street-tusk-signal-kit/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/street/street-project9-talaria/</loc><lastmod>2026-12-20</lastmod></url>
@@ -2660,6 +2688,8 @@
   <url><loc>https://ebikepartspicker.net/parts/tires/wiredwhips-rear-tube-90-90-18-altis-omega/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/tires/lithiumpowersports-surron-storm-bee-oem-front-tyre-inner-tube-80-100-21-e4/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/tires/lithiumpowersports-surron-storm-bee-oem-rear-tyre-inner-tube-100-90-18e4/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/tires/tuttio-tuttio-adria26-ebike-outer-tire/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ebikepartspicker.net/parts/tires/tuttio-tuttio-adria26-electric-bike-fat-tire-bike-tube/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/titanium/ti-full-kit-lightbee/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/titanium/ti-full-kit-ultrabee/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://ebikepartspicker.net/parts/titanium/ti-full-kit-erp/</loc><lastmod>2026-12-20</lastmod></url>

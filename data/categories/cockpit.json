@@ -4655,6 +4655,105 @@
         }
       ],
       "image": "img/parts/lithiumpowersports-surron-storm-bee-oem-tilt-switch.webp"
+    },
+    {
+      "id": "tuttio-tuttio-adria26-dual-motor-ebike-throttle",
+      "name": "Tuttio Adria26 Dual Motor Ebike Throttle",
+      "brand": "Tuttio",
+      "category": "cockpit",
+      "price_usd": 49.99,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-dual-motor-ebike-throttle",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-dual-motor-ebike-throttle"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-dual-motor-ebike-throttle"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 49.99,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-dual-motor-ebike-throttle"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-dual-motor-ebike-throttle.webp"
+    },
+    {
+      "id": "tuttio-tuttio-adria26-dual-motor-electric-bike-display",
+      "name": "Tuttio Adria26 Dual Motor Electric Bike Display New Version",
+      "brand": "Tuttio",
+      "category": "cockpit",
+      "price_usd": 75.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-dual-motor-electric-bike-display",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-dual-motor-electric-bike-display"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-dual-motor-electric-bike-display"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 75.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-dual-motor-electric-bike-display"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-dual-motor-electric-bike-display.webp"
+    },
+    {
+      "id": "tuttio-tuttio-dual-motor-ebike-display",
+      "name": "Tuttio Adria26 Dual Motor Electric Bike Display Old Version",
+      "brand": "Tuttio",
+      "category": "cockpit",
+      "price_usd": 75.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-dual-motor-ebike-display",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. Listed price is the Adria26 Display option.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-dual-motor-ebike-display"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-dual-motor-ebike-display"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 75.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-dual-motor-ebike-display"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-dual-motor-ebike-display.webp"
     }
   ],
   "compatibility": [
@@ -8475,6 +8574,36 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-tilt-switch"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-dual-motor-ebike-throttle",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-dual-motor-ebike-throttle"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-dual-motor-electric-bike-display",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-dual-motor-electric-bike-display"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-dual-motor-ebike-display",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-dual-motor-ebike-display"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. Listed price is the Adria26 Display option. (checked Dec 20, 2026)"
     }
   ]
 }

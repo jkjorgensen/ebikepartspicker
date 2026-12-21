@@ -39,6 +39,9 @@ var BIKES = [
   {id:'yozma-in10', name:'Yozma IN10', price:1099, src:'msrp', weight:121, kw:2.6, size:'light', sparse:1},
   {id:'yozma-in10-pro', name:'Yozma IN10 Pro', price:1799, src:'msrp', weight:143, kw:5.5, size:'light', sparse:1},
   {id:'tuttio-soleil01', name:'Tuttio Soleil01', price:1055.59, src:'msrp', weight:105, kw:3, size:'light', sparse:1},
+  {id:'tuttio-soleil01-pro', name:'Tuttio Soleil01 Pro', price:1399, src:'msrp', weight:105, kw:3.36, size:'light', sparse:1},
+  {id:'tuttio-soleil01-plus', name:'Tuttio Soleil01 Plus', price:1599.99, src:'msrp', weight:122.4, kw:4.8, size:'light', sparse:1},
+  {id:'tuttio-adria26', name:'Tuttio Adria26', price:1199.99, src:'msrp', weight:88.2, kw:5, size:'light', sparse:1},
   {id:'stark-vargex', name:'Stark Varg EX', price:12900, src:'msrp', weight:265, kw:44.7, size:'full', sparse:1},
   {id:'altis-sigma', name:'Altis Sigma', price:5299, src:'msrp', weight:198.4, kw:25, size:'mid', sparse:1},
   {id:'ultrabee-21kw', name:'Sur-Ron Ultra Bee 21kW', price:5999, src:'dealer', weight:195, kw:21, size:'mid', sparse:1},
@@ -134,6 +137,35 @@ var FITMENT = {
   'wheels-ion-lightbee-eride20|falcon-gt':{s:'confirmed_direct_fit',n:'CCW fitment names 79bike Falcon Lite / Pro / GT (checked Nov 10, 2026)',u:['https://chargedcycleworks.com/products/ion-16-19-wheelset']},
   'wheels-ion-lightbee-eride20-17supermoto|falcon-pro':{s:'confirmed_direct_fit',n:'CCW fitment names 79bike Falcon Lite / Pro / GT (checked Nov 10, 2026)',u:['https://chargedcycleworks.com/products/ion-17-supermoto-wheelset']},
   'wheels-ion-lightbee-eride20-17supermoto|falcon-gt':{s:'confirmed_direct_fit',n:'CCW fitment names 79bike Falcon Lite / Pro / GT (checked Nov 10, 2026)',u:['https://chargedcycleworks.com/products/ion-17-supermoto-wheelset']},
+  'tuttio-adria26-electric-bike-battery-charger|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/adria26-electric-bike-battery-charger']},
+  'tuttio-tuttio-adria26-dual-motor-ebike-throttle|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-dual-motor-ebike-throttle']},
+  'tuttio-tuttio-adria26-dual-motor-electric-bike-display|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-dual-motor-electric-bike-display']},
+  'tuttio-tuttio-adria26-ebike-brake-assembly|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (listed price is the Front Brake Assembly option) (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-brake-assembly']},
+  'tuttio-tuttio-adria26-ebike-brake-disk|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-brake-disk']},
+  'tuttio-tuttio-adria26-ebike-brake-pads|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-brake-pads']},
+  'tuttio-tuttio-adria26-ebike-chain|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-chain']},
+  'tuttio-tuttio-adria26-ebike-controller|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (listed price is the Old Version with Physical Dual-Drive Switch option) (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-controller']},
+  'tuttio-tuttio-adria26-ebike-cranks-chainring|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (listed price is the Left Crank option) (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-cranks-chainring']},
+  'tuttio-tuttio-adria26-ebike-derailleur-hanger-bolt|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-derailleur-hanger-bolt']},
+  'tuttio-tuttio-adria26-ebike-fat-tire-with-motor|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (listed price is the front tire with motor-black option) (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-fat-tire-with-motor']},
+  'tuttio-tuttio-adria26-ebike-fender|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (listed price is the Front Fender option) (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-fender']},
+  'tuttio-tuttio-adria26-ebike-kickstand|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-kickstand']},
+  'tuttio-tuttio-adria26-ebike-mainline|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-mainline']},
+  'tuttio-tuttio-adria26-ebike-motor|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (listed price is the Front Motor option) (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-motor']},
+  'tuttio-tuttio-adria26-ebike-outer-tire|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-outer-tire']},
+  'tuttio-tuttio-adria26-ebike-pedal-asist-sensor|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-pedal-asist-sensor']},
+  'tuttio-tuttio-adria26-ebike-rear-rack-double-pannier-bag|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-rear-rack-double-pannier-bag']},
+  'tuttio-tuttio-adria26-ebike-rear-shock|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-rear-shock']},
+  'tuttio-tuttio-adria26-ebike-saddle-seat|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-saddle-seat']},
+  'tuttio-tuttio-adria26-ebike-spokes|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-spokes']},
+  'tuttio-tuttio-adria26-ebike-wheel-retaining-washer|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-ebike-wheel-retaining-washer']},
+  'tuttio-tuttio-adria26-electric-bike-battery|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-electric-bike-battery']},
+  'tuttio-tuttio-adria26-electric-bike-fat-tire-bike-tube|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-adria26-electric-bike-fat-tire-bike-tube']},
+  'tuttio-tuttio-dual-motor-ebike-display|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (listed price is the Adria26 Display option) (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-dual-motor-ebike-display']},
+  'tuttio-tuttio-ebike-gear-shifter|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-ebike-gear-shifter']},
+  'tuttio-tuttio-ebike-rear-rack-double-pannier-bag-with-led-tire-valve-cap-lights-bundle|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-ebike-rear-rack-double-pannier-bag-with-led-tire-valve-cap-lights-bundle']},
+  'tuttio-tuttio-ebike-riding-camera|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (listed price is the Black option) (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-ebike-riding-camera']},
+  'tuttio-tuttio-electric-bike-pedals|tuttio-adria26':{s:'confirmed_direct_fit',n:'Tuttio product page names the Adria26 (checked Dec 20, 2026)',u:['https://tuttiosport.com/products/tuttio-electric-bike-pedals']},
 };
 
 /* fits: verified bike ids. likely: probably fits — verify before buying.
@@ -518,6 +550,13 @@ var CATEGORIES = [
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-20'
     },
+    {name:'Tuttio Adria26 Ebike Motor', pid:'tuttio-tuttio-adria26-ebike-motor', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:259, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-motor%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-motor.webp'
+    },
 ]},
   {id:'controller', name:'Controller', blurb:'The controller is the brain — it meters power from the battery to the motor and sets how the bike feels.', tips:['Voltage range must cover your battery','Match phase amps to your motor — too small chokes it','Some bikes need a wiring harness adapter — check fitment','App and Bluetooth tuning varies a lot by brand'], options:[
     {name:'Stock controller', prices:[]},
@@ -870,6 +909,20 @@ var CATEGORIES = [
      ],
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-20'
+    },
+    {name:'Tuttio Adria26 Ebike Controller', pid:'tuttio-tuttio-adria26-ebike-controller', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:180, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-controller%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-controller.webp'
+    },
+    {name:'Tuttio Adria26 Ebike Mainline', pid:'tuttio-tuttio-adria26-ebike-mainline', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:55, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-mainline%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-mainline.webp'
     },
 ]},
   {id:'fork', name:'Fork', blurb:'Front suspension — dictates how the bike handles braking bumps, rocks, and landings.', tips:['Axle size and triple-clamp fitment must match your bike','Spring rate should suit your weight — ask the vendor','More travel isn\'t always better if the geometry suffers'], options:[
@@ -2154,6 +2207,13 @@ var CATEGORIES = [
      ],
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-20'
+    },
+    {name:'Tuttio Adria26 Ebike Rear Shock', pid:'tuttio-tuttio-adria26-ebike-rear-shock', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:80, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-rear-shock%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-rear-shock.webp'
     },
 ]},
   {id:'wheels', name:'Wheels', blurb:'Lighter, stronger wheels sharpen handling and acceleration — often the best-feeling upgrade per dollar.', tips:['Hub and axle size must match your bike','Check your brake rotor bolt pattern carries over','Spoked vs billet — weight vs strength tradeoff'], options:[
@@ -3620,6 +3680,27 @@ var CATEGORIES = [
      ],
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-20'
+    },
+    {name:'Tuttio Adria26 Ebike Fat Tire With Motor', pid:'tuttio-tuttio-adria26-ebike-fat-tire-with-motor', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:600, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-fat-tire-with-motor%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-fat-tire-with-motor.webp'
+    },
+    {name:'Tuttio Adria26 Ebike Spokes', pid:'tuttio-tuttio-adria26-ebike-spokes', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:29.98, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-spokes%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-spokes.webp'
+    },
+    {name:'Tuttio Adria26 Ebike Wheel Retaining Washer', pid:'tuttio-tuttio-adria26-ebike-wheel-retaining-washer', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:10, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-wheel-retaining-washer%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-wheel-retaining-washer.webp'
     },
 ]},
   {id:'brakes', name:'Brakes', blurb:'As the bike gets faster, stopping matters more. Bigger rotors and better calipers transform confidence.', tips:['Rotor size changes may need a caliper relocation bracket','Match master cylinder to caliper','Pad compound: organic for feel, sintered for bite and life'], options:[
@@ -5257,6 +5338,27 @@ var CATEGORIES = [
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-20'
     },
+    {name:'Tuttio Adria26 Ebike Brake Assembly', pid:'tuttio-tuttio-adria26-ebike-brake-assembly', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:119, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-brake-assembly%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-brake-assembly.webp'
+    },
+    {name:'Tuttio Adria26 Ebike Brake Disk', pid:'tuttio-tuttio-adria26-ebike-brake-disk', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:35, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-brake-disk%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-brake-disk.webp'
+    },
+    {name:'Tuttio Adria26 Ebike Brake Pads', pid:'tuttio-tuttio-adria26-ebike-brake-pads', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:20, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-brake-pads%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-brake-pads.webp'
+    },
 ]},
   {id:'plastics', name:'Plastics', blurb:'Bodywork — the look of the bike plus roost protection.', tips:['Mounting is bike-specific — \'universal\' rarely is','Full kits look cleaner than piecing together','Graphics usually sold separately'], options:[
     {name:'Stock plastics', prices:[]},
@@ -6691,6 +6793,13 @@ var CATEGORIES = [
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-20'
     },
+    {name:'Tuttio Adria26 Ebike Fender', pid:'tuttio-tuttio-adria26-ebike-fender', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:119.99, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-fender%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-fender.webp'
+    },
 ]},
   {id:'batteries', name:'Batteries', blurb:'Your fuel tank and your power ceiling. A weak battery chokes even the best motor and controller combo.', tips:['Continuous kW rating must meet what your controller pulls — check the Powertrain panel for bottlenecks','Voltage must match your controller\'s range','Confirm it physically fits your frame — sizes vary a lot','Swappable packs are convenient; fixed packs usually hold more capacity'], options:[
     {name:'Stock batteries', prices:[]},
@@ -7079,6 +7188,13 @@ var CATEGORIES = [
      ],
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-20'
+    },
+    {name:'Adria26 Electric Bike Battery', pid:'tuttio-tuttio-adria26-electric-bike-battery', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:749, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-electric-bike-battery%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-electric-bike-battery.webp'
     },
 ]},
   {id:'handlebar', name:'Handlebar', blurb:'Your main control point — bend and rise change the whole riding position.', tips:['Bar diameter must match your clamps (7/8" vs 1-1/8")','Taller riders usually want more rise','Cut to width if they feel too wide'], options:[
@@ -7935,6 +8051,13 @@ var CATEGORIES = [
      ],
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-20'
+    },
+    {name:'Adria26 Electric Bike Battery Charger', pid:'tuttio-adria26-electric-bike-battery-charger', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:79, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/adria26-electric-bike-battery-charger%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-adria26-electric-bike-battery-charger.webp'
     },
 ]},
   {id:'cockpit', name:'Cockpit', blurb:'Grips, throttles, and displays — the details you touch every ride.', tips:['Throttle type must match your controller','Lock-on grips stay put; slip-ons are cheaper'], options:[
@@ -8982,6 +9105,27 @@ var CATEGORIES = [
      ],
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/lithiumpowersports-surron-storm-bee-oem-tilt-switch.webp'
+    },
+    {name:'Tuttio Adria26 Dual Motor Ebike Throttle', pid:'tuttio-tuttio-adria26-dual-motor-ebike-throttle', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:49.99, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-dual-motor-ebike-throttle%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-dual-motor-ebike-throttle.webp'
+    },
+    {name:'Tuttio Adria26 Dual Motor Electric Bike Display New Version', pid:'tuttio-tuttio-adria26-dual-motor-electric-bike-display', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:75, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-dual-motor-electric-bike-display%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-dual-motor-electric-bike-display.webp'
+    },
+    {name:'Tuttio Adria26 Dual Motor Electric Bike Display Old Version', pid:'tuttio-tuttio-dual-motor-ebike-display', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:75, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-dual-motor-ebike-display%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-dual-motor-ebike-display.webp'
     },
 ]},
   {id:'cooling', name:'Cooling', blurb:'High-power builds make serious heat. Cooling keeps your motor and controller alive when you\'re pushing hard.', tips:['Mostly needed above ~15 kW or for sustained high load','Check fitment against your specific motor'], options:[
@@ -10469,6 +10613,34 @@ var CATEGORIES = [
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-20'
     },
+    {name:'Tuttio Adria26 Ebike Chain', pid:'tuttio-tuttio-adria26-ebike-chain', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:38, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-chain%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-chain.webp'
+    },
+    {name:'Tuttio Adria26 & Seeker24 Ebike Cranks & Chainring', pid:'tuttio-tuttio-adria26-ebike-cranks-chainring', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:25, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-cranks-chainring%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-cranks-chainring.webp'
+    },
+    {name:'Tuttio Adria26 Ebike Derailleur Hanger Bolt', pid:'tuttio-tuttio-adria26-ebike-derailleur-hanger-bolt', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:15, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-derailleur-hanger-bolt%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-derailleur-hanger-bolt.webp'
+    },
+    {name:'Tuttio Ebike Gear Shifter', pid:'tuttio-tuttio-ebike-gear-shifter', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:25, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-ebike-gear-shifter%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-ebike-gear-shifter.webp'
+    },
 ]},
   {id:'electrical', name:'Electrical', blurb:'Dashboards, lights, and wiring that tie the build together.', tips:['Check voltage compatibility with your battery','Plug-and-play beats splicing — look for bike-specific kits'], options:[
     {name:'Stock electrical', prices:[]},
@@ -11469,6 +11641,13 @@ var CATEGORIES = [
      ],
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-20'
+    },
+    {name:'Tuttio Adria26 Ebike Pedal Asist Sensor', pid:'tuttio-tuttio-adria26-ebike-pedal-asist-sensor', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:28, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-pedal-asist-sensor%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-pedal-asist-sensor.webp'
     },
 ]},
   {id:'guards', name:'Guards', blurb:'Cheap insurance — frame, rotor, and case protection that pays for itself the first crash.', tips:['Bike-specific fitment','Rotor guards need caliper clearance'], options:[
@@ -14814,6 +14993,34 @@ var CATEGORIES = [
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-20'
     },
+    {name:'Tuttio Adria26 Ebike Kickstand', pid:'tuttio-tuttio-adria26-ebike-kickstand', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:35, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-kickstand%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-kickstand.webp'
+    },
+    {name:'Tuttio Adria26 Ebike Rear Rack Double Pannier Bag', pid:'tuttio-tuttio-adria26-ebike-rear-rack-double-pannier-bag', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:29.98, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-rear-rack-double-pannier-bag%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-rear-rack-double-pannier-bag.webp'
+    },
+    {name:'Tuttio eBike Rear Rack Double Pannier Bag & LED Tire Valve Cap Lights Bundle', pid:'tuttio-tuttio-ebike-rear-rack-double-pannier-bag-with-led-tire-valve-cap-lights-bundle', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:37.99, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-ebike-rear-rack-double-pannier-bag-with-led-tire-valve-cap-lights-bundle%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-ebike-rear-rack-double-pannier-bag-with-led-tire-valve-cap-lights-bundle.webp'
+    },
+    {name:'Tuttio Ebike Riding Camera | Maxmango D53 Vintage Digital Camera', pid:'tuttio-tuttio-ebike-riding-camera', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:59.99, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-ebike-riding-camera%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-ebike-riding-camera.webp'
+    },
 ]},
   {id:'pegs', name:'Foot Pegs', blurb:'Wider, sharper pegs mean more control — especially standing up.', tips:['Mounts are bike-specific','Titanium saves weight; steel lasts longer'], options:[
     {name:'Stock foot pegs', prices:[]},
@@ -15491,6 +15698,13 @@ var CATEGORIES = [
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-20'
     },
+    {name:'Tuttio Adria26 / ICT Electric Bike Pedals', pid:'tuttio-tuttio-electric-bike-pedals', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:45, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-electric-bike-pedals%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-electric-bike-pedals.webp'
+    },
 ]},
   {id:'seats', name:'Seats', blurb:'Where you spend the whole ride — comfort and control.', tips:['Tall seats help taller riders; standard keeps footing easy','Gripper covers for aggressive riding, smooth for moving around'], options:[
     {name:'Stock seats', prices:[]},
@@ -15928,6 +16142,13 @@ var CATEGORIES = [
      ],
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'in_stock', stockChk:'2026-12-20'
+    },
+    {name:'Tuttio Adria26 Ebike Saddle Seat', pid:'tuttio-tuttio-adria26-ebike-saddle-seat', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:118.99, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-saddle-seat%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-saddle-seat.webp'
     },
 ]},
   {id:'street', name:'Street', blurb:'Lights, mirrors, and signals for road-legal riding where it\'s allowed.', tips:['Legality varies wildly by state — check yours','Wiring effort ranges from plug-and-play to a full afternoon'], options:[
@@ -18386,6 +18607,20 @@ var CATEGORIES = [
      ],
      fits:['storm-bee'], likely:[], no:[],
      badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-20'
+    },
+    {name:'Tuttio Adria26 Ebike Outer Tire', pid:'tuttio-tuttio-adria26-ebike-outer-tire', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:135, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-outer-tire%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-ebike-outer-tire.webp'
+    },
+    {name:'Adria26 Electric Bike Fat Tire Bike Tube', pid:'tuttio-tuttio-adria26-electric-bike-fat-tire-bike-tube', tier:'OEM',
+     prices:[
+      {v:'Tuttio', p:49.99, url:'https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-electric-bike-fat-tire-bike-tube%3Fref%3Deejkbrkx', chk:'2026-12-20', stock:'in_stock', aff:true},
+     ],
+     fits:['tuttio-adria26'], likely:[], no:[],
+     badge:'Tuttio', stock:'in_stock', stockChk:'2026-12-20', img:'img/parts/tuttio-tuttio-adria26-electric-bike-fat-tire-bike-tube.webp'
     },
 ]},
   {id:'titanium', name:'Titanium Hardware', blurb:'Titanium bolt kits and hardware — shed grams and add color to your build.', tips:['Match thread pitch and length to your OEM bolts before ordering','Use anti-seize — titanium galls easily','Axle, brake and motor-mount bolts are safety-critical: follow torque specs','Anodized colors vary between batches — order kits together for a match'], options:[
