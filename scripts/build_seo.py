@@ -1,7 +1,7 @@
 """Generate static crawlable pages from the app data. Run: python scripts/seo_extract.py /tmp/seo.json && python scripts/build_seo.py /tmp/seo.json"""
 import json,sys,os,html,shutil,urllib.parse,re,glob as _glob
 D=json.load(open(sys.argv[1])); ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE='https://ebikepartspicker.net'; V='4.17.63'; IMGV='4.5.0'; TODAY='2026-12-21'; STOCK_CHECKED='Dec 21, 2026'
+BASE='https://ebikepartspicker.net'; V='4.17.64'; IMGV='4.5.0'; TODAY='2026-12-21'; STOCK_CHECKED='Dec 21, 2026'
 # PWA service-worker registration snippet (plain string, NOT an f-string:
 # its braces would break the page() f-string below).
 SWREG="<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>"
@@ -219,7 +219,7 @@ for b in seo_bikes:
   bikebuy=bike_buy_html(bid, b['name'])
   faqh,faqld=G.bike_faq(b,D,ROOT,BUY_URLS,bike_price,{c['id']:c['name'] for c in D['cats']},lambda d: os.path.isdir(os.path.join(ROOT,'compare',d)),BASE)
   gl=''.join(f'<li><a href="/guides/{bid}-{g["tier"]}/">{e(b["name"])} {e(TIER.get(g["tier"],g["tier"]))} build</a></li>' for g in guides_by_bike.get(bid,[]))
-  extra=(f'<h2>Build guides</h2><ul class="seo-links">{gl}</ul>' if gl else '')+(f'<p><a href="/power/#{bid}">Power upgrades for the {e(b["name"])}</a></p>' if bid in power_bikes else '')
+  extra=(f'<h2>Build guides</h2><ul class="seo-links">{gl}</ul>' if gl else '')+(f'<p><a href="/power/#{bid}">Power upgrades for the {e(b["name"])}</a></p>' if bid in power_bikes else '')+(f'<p><a href="/guides/bonnell-805rx-upgrades/">Best upgrades for the {e(b["name"])}: guide</a></p>' if bid=='bonnell-805rx' else '')
   toc=' '.join(f'<a href="#{c["id"]}">{e(c["name"])}</a>' for c,_ in cats)
   secs=''.join(f'<section id="{c["id"]}" class="bk-sec" style="--n:{len(ps)}"><h2>{e(c["name"])} for the {e(b["name"])}</h2><ul class="sp-list" data-ux-fitlist>{"".join(partrow(p,bid) for p in ps)}</ul></section>' for c,ps in cats)
   body=f"""<h1>{e(b['name'])} upgrades &amp; parts</h1>
@@ -387,6 +387,83 @@ for c in SNAP['cats']:
     pr=min([x['p'] for x in o['prices'] if x.get('p') is not None] or [None]) if o['prices'] else None
     SI['p'].append([o['pid'],o['name'],c['id'],u,o['img'],fits,pr])
 open(os.path.join(ROOT,'search-index.json'),'w').write(json.dumps(SI,separators=(',',':'),ensure_ascii=False))
+# Bike upgrade guides ("best upgrades for [bike]"), v4.17.64: Bonnell 805 RX first.
+# Generated here so the page, its prices/stock and its sitemap entry survive every regen.
+# Only parts that are confirmed direct fits for the exact bike (snapshot fit == 'confirmed',
+# which requires a confirmed_direct_fit FITMENT entry), in stock, with a real photo and a part page.
+BIKE_GUIDES=[
+ {'bike':'bonnell-805rx','slug':'bonnell-805rx-upgrades',
+  'title':'Best Upgrades for the Bonnell 805 RX: Fit-Checked | eBikePartsPicker',
+  'desc':'Best upgrades for the Bonnell 805 RX: EBMX controller, Sirris springs, supermoto wheels, chain conversion, levers and guards. Confirmed fits, checked prices.',
+  'specs':[('Peak power','42 kW (56 hp)'),('Rear wheel torque','805 Nm'),('Weight','218 lb'),('Suspension','Sirris F43 fork and R46 shock, 245 mm travel'),('Wheels','21 in front / 18 in rear'),('Drivetrain','Belt primary drive standard; optional 520 chain kit')],
+  'spec_src':'https://ridebonnell.com/products/805',
+  'sections':[
+   ('Power and controller',[
+     ('controller','ebmx-x-9000-v3','Aftermarket controller kit. The listing describes the full kit as the controller plus a plug-and-play harness and mount kit, heatsink, SW102T display, thumb throttle and Bluetooth module, and says a bike-specific kit is required.')]),
+   ('Suspension',[
+     ('fork','fork-sirris-f43-fork-spring-single','Replacement spring for the stock Sirris F43 fork, sold individually. Charged Cycle Works lists it in its Bonnell 805 Upgrades collection.'),
+     ('shock','shock-sirris-r46-rear-shock-spring','Replacement spring for the stock Sirris R46 rear shock. Charged Cycle Works lists spring rates from 75 to 115 N/mm and gives 105 N/mm as the stock spring.')]),
+   ('Wheels and tires',[
+     ('wheels','wheels-bonnell-805-rx-17-17-supermoto-wheel-set','Bonnell 17"/17" supermoto wheel set listed for the Bonnell 805.'),
+     ('tires','tire-nuetech-nitro-mousse-foam-tube-for-surron-segway-talaria','Foam tube insert listed in Charged Cycle Works\' Bonnell 805 Upgrades collection, in 21 in and 18 in sizes.'),
+     ('tires','tire-warp9-titanium-pro-rim-lock','Titanium rim lock listed for the Bonnell 805 RX.')]),
+   ('Drivetrain',[
+     ('drivetrain','drivetrain-bonnell-805-rx-520-primary-chain-conversion-kit','Bonnell\'s own kit to swap the standard belt primary drive to a 520 chain. Charged Cycle Works notes that chain drive conversion kits increase friction, noise and heat.'),
+     ('drivetrain','drivetrain-renthal-sprocket-bonnell-805-902','Blue anodized 7075-T6 rear sprocket for 520 chain, sizes 48-52T. Charged Cycle Works lists 52T as stock on the 805 RX.'),
+     ('drivetrain','drivetrain-renthal-twinring-sprocket-bonnell-805-902','Renthal TwinRing rear sprocket listed for the Bonnell 805/902.'),
+     ('drivetrain','drivetrain-dirt-tricks-zirconium-rear-sprocket-stark-varg','Dirt Tricks rear sprocket listed as compatible with the Bonnell 805 and 902, 520 chain.')]),
+   ('Brakes',[
+     ('brakes','brakes-warp9-folding-lever','Folding brake lever sold per side; the left lever includes a parking brake.'),
+     ('brakes','brakes-asv-f4-type2-lever-set','Blue anodized F4 Type 2 front and rear lever set. Charged Cycle Works lists Bonnell 805 fitment and says it mounts to the stock master cylinders.')]),
+   ('Cockpit and protection',[
+     ('handlebar','handlebar-bonnell-805-rx-high-bend-handlebar','Bonnell bend handlebar offered in high and low bends.'),
+     ('cockpit','cockpit-warp9-e-moto-handguards','Warp9 handguards listed in Charged Cycle Works\' Bonnell 805 Upgrades collection.'),
+     ('cockpit','cockpit-acerbis-x-ultimate-handguards','Acerbis handguards listed in Charged Cycle Works\' Bonnell 805 Upgrades collection.'),
+     ('cockpit','cockpit-acerbis-x-factory-handguards','Acerbis handguards listed in Charged Cycle Works\' Bonnell 805 Upgrades collection.'),
+     ('guards','guards-bonnell-805-rx-welded-bashguard','Bonnell welded bashguard listed for the Bonnell 805.'),
+     ('guards','guards-bonnell-805-rx-bash-guard','Bonnell 805 bash guard.')]),
+   ('Looks and hardware',[
+     ('plastics','plastics-outlaw','Graphics wrap listed for Stark or Bonnell. Seven other wrap designs for Stark or Bonnell are on the bike page.'),
+     ('titanium','titanium-bonnell-805-rx-titanium-bolt-kit','Bonnell titanium bolt kit listed for the Bonnell 805.'),
+     ('electrical','electrical-bonnell-805-rx-large-display','Bonnell large display listed for the Bonnell 805.')]),
+  ]},
+]
+SNAPOPT={(c['id'],o['pid']):o for c in SNAP['cats'] for o in c['opts']}
+CATNAME={c['id']:c['name'] for c in SNAP['cats']}
+for bg in BIKE_GUIDES:
+  bid=bg['bike']; b=BK[bid]; path=f'/guides/{bg["slug"]}/'
+  nconf=sum(1 for c in SNAP['cats'] for o in c['opts'] if o['fit'].get(bid)=='confirmed')
+  shown=[]
+  def grow(cat,pid,why):
+    o=SNAPOPT.get((cat,pid))
+    if not o or o['fit'].get(bid)!='confirmed' or o.get('stock')!='in_stock' or not o.get('img') or not os.path.exists(os.path.join(ROOT,o['img'])) or not os.path.exists(os.path.join(ROOT,'parts',cat,pid,'index.html')):
+      print('bike guide: skipped',pid,'(not confirmed / not in stock / no photo / no part page)'); return ''
+    prs=[x for x in o['prices'] if x.get('p') is not None]
+    if not prs: print('bike guide: skipped',pid,'(no price)'); return ''
+    pr=min(prs,key=lambda x:x['p']); shown.append((cat,pid,o['name']))
+    return (f'<li class="sp-row">{img96(o["img"], o["name"]+" for the "+b["name"])}<div class="sp-info"><span class="sp-cat">{e(CATNAME.get(cat,cat))}</span>'
+      f'<strong><a class="sp-pl" href="{e(ppath(cat,pid))}">{e(o["name"])}</a></strong><div><span class="sp-price">{money(pr["p"])}</span>{G.drop_html(pr,TODAY)}<span class="sp-chk">{e(pr.get("v") or host(pr["url"]))}'
+      f'{(", checked "+e(pr["chk"])) if pr.get("chk") else ""}</span></div><div class="sp-chk">{e(why)} Fit: {e((o.get("why") or {}).get(bid,""))}.</div></div>'
+      f'<div class="sp-act">{buy(pr)}<a class="sp-open" href="{e(builder(bid,{cat:pid}))}">Add to build</a></div></li>')
+  secs=''
+  for h,items in bg['sections']:
+    rows=''.join(grow(c,p,w) for c,p,w in items)
+    if rows: secs+=f'<h2>{e(h)}</h2><ul class="sp-list">{rows}</ul>'
+  specs=''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in bg['specs'])
+  body=(f'<h1>Best upgrades for the {e(b["name"])}</h1>'
+    f'<p class="seo-lede">Looking for the best upgrades for your Bonnell 805 RX? Every part below is a confirmed direct fit for the {e(b["name"])}: the seller or manufacturer listing names this exact bike. Each one is in stock with a real product photo, and every price was checked on the retailer\u2019s page (stock last checked {e(STOCK_CHECKED)}). Our catalog has {nconf} confirmed-fit {e(b["name"])} parts in total, including OEM replacement parts; this guide picks out the upgrades.</p>'
+    f'<figure class="seo-hero"><img src="/img/bikes/{bid}-800.webp?v={IMGV}" srcset="/img/bikes/{bid}-800.webp?v={IMGV} 800w, /img/bikes/{bid}.webp?v={IMGV} 1600w" sizes="(max-width: 900px) 100vw, 720px" fetchpriority="high" decoding="async" alt="{e(b["name"])} electric dirt bike" width="800" height="500"></figure>'
+    f'<p class="seo-cta"><a class="cta" href="{e(builder(bid))}">Open the {e(b["name"])} in the builder</a> <a href="/bikes/{bid}/">All {nconf} confirmed {e(b["name"])} parts</a></p>'
+    f'<h2>{e(b["name"])} stock specs</h2><dl class="seo-specs">{specs}</dl>'
+    f'<p class="sp-chk">Specs from <a href="{e(bg["spec_src"])}" rel="noopener" target="_blank">Bonnell</a>; price {e(bike_price(b))}.</p>'
+    f'<h2>Start with setup before buying parts</h2><p>The stock Sirris suspension is fully adjustable for compression, rebound and preload, and Sirris publishes a setup chart by rider weight in its Bonnell owner\u2019s guide. Setting sag and clickers for your weight costs nothing. If the fork or shock still feels too soft or too stiff for your weight, the Sirris spring swaps below are the next step.</p>'
+    + secs +
+    f'<h2>Build your {e(b["name"])}</h2><p>Use the <a href="{e(builder(bid))}">{e(b["name"])} builder</a> to add parts and see your build total, or browse <a href="/bikes/{bid}/">every confirmed {e(b["name"])} part</a>, including replacement parts. <a href="/fitment-methodology">How we confirm fitment</a>.</p>')
+  art={"@context":"https://schema.org","@type":"Article","headline":f"Best upgrades for the {b['name']}","mainEntityOfPage":BASE+path,"image":BASE+f"/img/og/{bid}.jpg","dateModified":TODAY}
+  il={"@context":"https://schema.org","@type":"ItemList","name":f"Best upgrades for the {b['name']}","numberOfItems":len(shown),"itemListElement":[{"@type":"ListItem","position":i+1,"name":n,"url":BASE+uq(ppath(c,p))} for i,(c,p,n) in enumerate(shown)]}
+  urls.append(page(path,bg['title'],bg['desc'],body,[('Home','/'),('Bikes','/bikes/'),(b['name'],f'/bikes/{bid}/'),('Best upgrades',path)],BASE+f'/img/og/{bid}.jpg',[art,il]))
+  print('bike guide',path,len(shown),'parts shown of',nconf,'confirmed')
+
 static=['/','/about.html','/fitment-methodology.html','/affiliate-disclosure.html','/contact.html','/privacy.html','/terms.html','/report-a-part.html','/submission-guidelines.html','/submit-build.html']
 # Static hand-written pages had no canonical tag, so Google picked one itself (and /about vs /about.html vs /about/
 # are all reachable). Stamp a self-canonical that equals the sitemap URL exactly (extensionless, as Cloudflare Pages serves it).
