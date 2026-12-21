@@ -5806,6 +5806,105 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-rim-lock-2-15in"
         }
       ]
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-fat-tire-with-motor",
+      "name": "Tuttio Adria26 Ebike Fat Tire With Motor",
+      "brand": "Tuttio",
+      "category": "wheels",
+      "price_usd": 600.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-fat-tire-with-motor",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. Listed price is the The front tire with motor-black option.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-fat-tire-with-motor"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-fat-tire-with-motor"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 600.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-fat-tire-with-motor"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-fat-tire-with-motor.webp"
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-spokes",
+      "name": "Tuttio Adria26 Ebike Spokes",
+      "brand": "Tuttio",
+      "category": "wheels",
+      "price_usd": 29.98,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-spokes",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-spokes"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-spokes"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 29.98,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-spokes"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-spokes.webp"
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-wheel-retaining-washer",
+      "name": "Tuttio Adria26 Ebike Wheel Retaining Washer",
+      "brand": "Tuttio",
+      "category": "wheels",
+      "price_usd": 10.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-wheel-retaining-washer",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-wheel-retaining-washer"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-wheel-retaining-washer"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 10.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-wheel-retaining-washer"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-wheel-retaining-washer.webp"
     }
   ],
   "compatibility": [
@@ -8993,6 +9092,36 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-rim-lock-2-15in"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-fat-tire-with-motor",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-fat-tire-with-motor"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. Listed price is the The front tire with motor-black option. (checked Dec 20, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-spokes",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-spokes"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-wheel-retaining-washer",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-wheel-retaining-washer"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
     }
   ]
 }

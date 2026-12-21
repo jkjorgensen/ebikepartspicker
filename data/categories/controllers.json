@@ -1097,6 +1097,26 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-storm-bee-encoder-mcu"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-controller",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-controller"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. Listed price is the Old Version with Physical Dual-Drive Switch option. (checked Dec 20, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-mainline",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-mainline"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
     }
   ],
   "products": [
@@ -2548,6 +2568,72 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-storm-bee-encoder-mcu"
         }
       ]
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-controller",
+      "name": "Tuttio Adria26 Ebike Controller",
+      "brand": "Tuttio",
+      "category": "controller",
+      "price_usd": 180.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-controller",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. Listed price is the Old Version with Physical Dual-Drive Switch option.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-controller"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-controller"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 180.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-controller"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-controller.webp"
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-mainline",
+      "name": "Tuttio Adria26 Ebike Mainline",
+      "brand": "Tuttio",
+      "category": "controller",
+      "price_usd": 55.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-mainline",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-mainline"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-mainline"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 55.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-mainline"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-mainline.webp"
     }
   ]
 }

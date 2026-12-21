@@ -1072,6 +1072,16 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-battery-pack-104v-53ah"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-electric-bike-battery",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-electric-bike-battery"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
     }
   ],
   "products": [
@@ -2743,6 +2753,39 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-battery-pack-104v-53ah"
         }
       ]
+    },
+    {
+      "id": "tuttio-tuttio-adria26-electric-bike-battery",
+      "name": "Adria26 Electric Bike Battery",
+      "brand": "Tuttio",
+      "category": "batteries",
+      "price_usd": 749.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-electric-bike-battery",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-electric-bike-battery"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-electric-bike-battery"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 749.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-electric-bike-battery"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-electric-bike-battery.webp"
     }
   ]
 }

@@ -9444,6 +9444,72 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-rear-tyre-inner-tube-100-90-18e4"
         }
       ]
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-outer-tire",
+      "name": "Tuttio Adria26 Ebike Outer Tire",
+      "brand": "Tuttio",
+      "category": "tires",
+      "price_usd": 135.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-outer-tire",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-outer-tire"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-outer-tire"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 135.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-outer-tire"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-outer-tire.webp"
+    },
+    {
+      "id": "tuttio-tuttio-adria26-electric-bike-fat-tire-bike-tube",
+      "name": "Adria26 Electric Bike Fat Tire Bike Tube",
+      "brand": "Tuttio",
+      "category": "tires",
+      "price_usd": 49.99,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-electric-bike-fat-tire-bike-tube",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-electric-bike-fat-tire-bike-tube"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-electric-bike-fat-tire-bike-tube"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 49.99,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-electric-bike-fat-tire-bike-tube"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-electric-bike-fat-tire-bike-tube.webp"
     }
   ],
   "compatibility": [
@@ -29330,6 +29396,26 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-rear-tyre-inner-tube-100-90-18e4"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-outer-tire",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-outer-tire"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-electric-bike-fat-tire-bike-tube",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-electric-bike-fat-tire-bike-tube"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
     }
   ]
 }

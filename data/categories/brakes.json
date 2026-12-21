@@ -6472,6 +6472,105 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-rear-caliper-protector"
         }
       ]
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-brake-assembly",
+      "name": "Tuttio Adria26 Ebike Brake Assembly",
+      "brand": "Tuttio",
+      "category": "brakes",
+      "price_usd": 119.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-brake-assembly",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. Listed price is the The Front Brake Assembly option.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-brake-assembly"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-brake-assembly"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 119.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-brake-assembly"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-brake-assembly.webp"
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-brake-disk",
+      "name": "Tuttio Adria26 Ebike Brake Disk",
+      "brand": "Tuttio",
+      "category": "brakes",
+      "price_usd": 35.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-brake-disk",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-brake-disk"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-brake-disk"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 35.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-brake-disk"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-brake-disk.webp"
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-brake-pads",
+      "name": "Tuttio Adria26 Ebike Brake Pads",
+      "brand": "Tuttio",
+      "category": "brakes",
+      "price_usd": 20.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-brake-pads",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-brake-pads"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-brake-pads"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 20.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-brake-pads"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-brake-pads.webp"
     }
   ],
   "compatibility": [
@@ -9934,6 +10033,36 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-rear-caliper-protector"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-brake-assembly",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-brake-assembly"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. Listed price is the The Front Brake Assembly option. (checked Dec 20, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-brake-disk",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-brake-disk"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-brake-pads",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-brake-pads"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
     }
   ]
 }

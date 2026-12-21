@@ -9271,6 +9271,138 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-washer-b4013-d10"
         }
       ]
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-kickstand",
+      "name": "Tuttio Adria26 Ebike Kickstand",
+      "brand": "Tuttio",
+      "category": "maintenance",
+      "price_usd": 35.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-kickstand",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-kickstand"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-kickstand"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 35.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-kickstand"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-kickstand.webp"
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-rear-rack-double-pannier-bag",
+      "name": "Tuttio Adria26 Ebike Rear Rack Double Pannier Bag",
+      "brand": "Tuttio",
+      "category": "maintenance",
+      "price_usd": 29.98,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-rear-rack-double-pannier-bag",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-rear-rack-double-pannier-bag"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-rear-rack-double-pannier-bag"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 29.98,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-rear-rack-double-pannier-bag"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-rear-rack-double-pannier-bag.webp"
+    },
+    {
+      "id": "tuttio-tuttio-ebike-rear-rack-double-pannier-bag-with-led-tire-valve-cap-lights-bundle",
+      "name": "Tuttio eBike Rear Rack Double Pannier Bag & LED Tire Valve Cap Lights Bundle",
+      "brand": "Tuttio",
+      "category": "maintenance",
+      "price_usd": 37.99,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-ebike-rear-rack-double-pannier-bag-with-led-tire-valve-cap-lights-bundle",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-ebike-rear-rack-double-pannier-bag-with-led-tire-valve-cap-lights-bundle"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-ebike-rear-rack-double-pannier-bag-with-led-tire-valve-cap-lights-bundle"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 37.99,
+          "buy_url": "https://tuttiosport.com/products/tuttio-ebike-rear-rack-double-pannier-bag-with-led-tire-valve-cap-lights-bundle"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-ebike-rear-rack-double-pannier-bag-with-led-tire-valve-cap-lights-bundle.webp"
+    },
+    {
+      "id": "tuttio-tuttio-ebike-riding-camera",
+      "name": "Tuttio Ebike Riding Camera | Maxmango D53 Vintage Digital Camera",
+      "brand": "Tuttio",
+      "category": "maintenance",
+      "price_usd": 59.99,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-ebike-riding-camera",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. Listed price is the Black option.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-ebike-riding-camera"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-ebike-riding-camera"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 59.99,
+          "buy_url": "https://tuttiosport.com/products/tuttio-ebike-riding-camera"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-ebike-riding-camera.webp"
     }
   ],
   "compatibility": [
@@ -13763,6 +13895,46 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-washer-b4013-d10"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-kickstand",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-kickstand"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-rear-rack-double-pannier-bag",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-rear-rack-double-pannier-bag"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-ebike-rear-rack-double-pannier-bag-with-led-tire-valve-cap-lights-bundle",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-ebike-rear-rack-double-pannier-bag-with-led-tire-valve-cap-lights-bundle"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. (checked Dec 20, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-ebike-riding-camera",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-ebike-riding-camera"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. Listed price is the Black option. (checked Dec 20, 2026)"
     }
   ]
 }

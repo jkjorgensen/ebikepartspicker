@@ -818,6 +818,72 @@
       "notes": "Base XXX / X3 only (not the XXX Pro). Peak kW left blank: sources conflict (4.2 / 5.5 / 6.5 kW). Wheel sizes left blank: Luna lists 17/17, Talaria lists 19/17. Photo: official Talaria UK X3 MX brochure side view (see img/bikes/SOURCES.md). Fitment: confirmed rows only from data/fitment-research-2026-11-22-segway-talaria-xxx.csv.",
       "fitment_sparse": true,
       "size": "light"
+    },
+    {
+      "id": "tuttio-soleil01-pro",
+      "image": "img/bikes/tuttio-soleil01-pro.webp",
+      "name": "Tuttio Soleil01 Pro",
+      "price_source": "msrp",
+      "price_usd": 1399.0,
+      "stock_specs": {
+        "peak_kw": 3.36,
+        "weight_lb": 105,
+        "front_wheel_in": 14,
+        "rear_wheel_in": 12,
+        "wheel_source_url": "https://tuttiosport.com/products/tuttio-soleil01-gb-pro-electric-dirt-bike",
+        "battery": "54.6V 27Ah",
+        "stock_tires": "14 in front / 12 in rear",
+        "top_speed_mph": 45,
+        "range_mi": 75,
+        "spec_source_url": "https://tuttiosport.com/products/tuttio-soleil01-gb-pro-electric-dirt-bike"
+      },
+      "notes": "Specs from the Tuttio Soleil01 GB Pro product page (checked Dec 20, 2026): 3,360W peak mid-drive, 220 Nm, 54.6V 27Ah, up to 45 mph, up to 75 mi. Price $1,399.00 on the GB Pro page. No accessory pages name the Pro specifically, so no parts are listed yet.",
+      "fitment_sparse": true,
+      "size": "light"
+    },
+    {
+      "id": "tuttio-soleil01-plus",
+      "image": "img/bikes/tuttio-soleil01-plus.webp",
+      "name": "Tuttio Soleil01 Plus",
+      "price_source": "msrp",
+      "price_usd": 1599.99,
+      "stock_specs": {
+        "peak_kw": 4.8,
+        "weight_lb": 122.4,
+        "front_wheel_in": 17,
+        "rear_wheel_in": 14,
+        "wheel_source_url": "https://tuttiosport.com/products/tuttio-soleil01-plus-electric-dirt-bike",
+        "battery": "58.8V 27Ah",
+        "stock_tires": "17 in front / 14 in rear",
+        "top_speed_mph": 50,
+        "range_mi": 75,
+        "spec_source_url": "https://tuttiosport.com/products/tuttio-soleil01-plus-electric-dirt-bike"
+      },
+      "notes": "Specs from the Tuttio Soleil01 Plus product page (checked Dec 20, 2026): 4,800W peak mid-drive, 250 Nm, 58.8V 27Ah, up to 50 mph, up to 75 mi. No accessory pages name the Plus specifically, so no parts are listed yet.",
+      "fitment_sparse": true,
+      "size": "light"
+    },
+    {
+      "id": "tuttio-adria26",
+      "image": "img/bikes/tuttio-adria26.webp",
+      "name": "Tuttio Adria26",
+      "price_source": "msrp",
+      "price_usd": 1199.99,
+      "stock_specs": {
+        "peak_kw": 5.0,
+        "weight_lb": 88.2,
+        "front_wheel_in": 26,
+        "rear_wheel_in": 26,
+        "wheel_source_url": "https://tuttiosport.com/products/tuttio-adria26-electric-bike",
+        "battery": "52V 25Ah",
+        "stock_tires": "26x4.0 fat tires front and rear",
+        "top_speed_mph": 40,
+        "range_mi": 32,
+        "spec_source_url": "https://tuttiosport.com/products/tuttio-adria26-electric-bike"
+      },
+      "notes": "Fat-tire pedal e-bike. Specs from the Tuttio Adria26 product page (checked Dec 20, 2026): 5,000W peak dual motor, 210 Nm, 52V 25Ah. Top speed 40 mph and range 32 mi are the spec-table values; the top of the page says 46+ mph and 100 mi (pedal assist). $1,199.99 is the Black/Blue/Orange price; Camo is $1,799.99.",
+      "fitment_sparse": true,
+      "size": "light"
     }
   ]
 }

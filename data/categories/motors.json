@@ -1370,6 +1370,16 @@
         "https://ebmx.com.au/product/apx80-surron-ultra-bee-motor/"
       ],
       "notes": "Not confirmed per variant: CCW, Darwin EV, GritShift and EBMX list the AP_X80 for the \"Sur-Ron Ultra Bee (2023 to current)\" without naming the HD model. Needs the EBMX X-9000 controller (EBMX: will not work with the OEM controller). The OEM battery is not powerful enough; an aftermarket battery is required (EBMX: 44-50 kW on 22S, 55-60 kW on 24S, up to 70 kW on 26S). Pre-order, ships early December. Prices: CCW $1,149 pre-order; Darwin EV $1,149 is a launch price ending Nov 30, 2026, regular $1,249; GritShift $1,249 (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-motor",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-motor"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. Listed price is the The Front Motor option. (checked Dec 20, 2026)"
     }
   ],
   "products": [
@@ -2940,6 +2950,39 @@
         }
       ],
       "image": "img/parts/ebmx-ap-x80-ultrabee.webp"
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-motor",
+      "name": "Tuttio Adria26 Ebike Motor",
+      "brand": "Tuttio",
+      "category": "motor",
+      "price_usd": 259.0,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-motor",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. Listed price is the The Front Motor option.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-motor"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-motor"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 259.0,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-motor"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-motor.webp"
     }
   ]
 }

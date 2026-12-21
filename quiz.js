@@ -133,7 +133,7 @@ var QUIZ_RANGE = {
   'falcon-pro':35, 'falcon-gt':40,
   'rtr-lite':25, 'rtr-lite-2-0':25, 'rtr-sport':30,
   'rtr-alpha':40, 'rtr-xl':35, 'rtr-xl-alpha':40,
-  'yozma-in10':30, 'yozma-in10-pro':30, 'tuttio-soleil01':22,
+  'yozma-in10':30, 'yozma-in10-pro':30, 'tuttio-soleil01':22, 'tuttio-soleil01-pro':75, 'tuttio-soleil01-plus':75, 'tuttio-adria26':32,
   'yvolt-surge-v':55, 'supermach-sm01':45, 'supermach-sm62':45,
   'altis-omega':null, 'altis-delta':null, 'rawrr-mantis-mini-r':null,
   'segway-x160':null, 'segway-x260':null, 'talaria-xxx':null

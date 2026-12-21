@@ -5739,6 +5739,39 @@
           "buy_url": "https://lithiumpowersports.com/products/surron-storm-bee-oem-terminal-box-cover"
         }
       ]
+    },
+    {
+      "id": "tuttio-tuttio-adria26-ebike-fender",
+      "name": "Tuttio Adria26 Ebike Fender",
+      "brand": "Tuttio",
+      "category": "plastics",
+      "price_usd": 119.99,
+      "vendor": "Tuttio",
+      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-fender",
+      "tier": "OEM",
+      "is_upgrade": false,
+      "stock_status": "in_stock",
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. Listed price is the The Front Fender option.",
+      "source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-fender"
+      ],
+      "last_checked": "2026-12-20",
+      "weight_kg": null,
+      "power_change_kw": null,
+      "_fit": {
+        "Tuttio Adria26": "direct_fit"
+      },
+      "_fit_src": {
+        "tuttio-adria26": "https://tuttiosport.com/products/tuttio-adria26-ebike-fender"
+      },
+      "vendors": [
+        {
+          "vendor": "Tuttio",
+          "price_usd": 119.99,
+          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-fender"
+        }
+      ],
+      "image": "img/parts/tuttio-tuttio-adria26-ebike-fender.webp"
     }
   ],
   "compatibility": [
@@ -8528,6 +8561,16 @@
         "https://lithiumpowersports.com/products/surron-storm-bee-oem-terminal-box-cover"
       ],
       "notes": "Lithium Powersports lists it as a Sur-Ron Storm Bee OEM part: the product title names the Storm Bee (checked Nov 28, 2026)"
+    },
+    {
+      "product_id": "tuttio-tuttio-adria26-ebike-fender",
+      "bike_id": "tuttio-adria26",
+      "status": "confirmed_direct_fit",
+      "required_adapters": [],
+      "fitment_source_urls": [
+        "https://tuttiosport.com/products/tuttio-adria26-ebike-fender"
+      ],
+      "notes": "Store: Tuttio factory store (HK-registered, USD, ships from US/NJ) | Product page names the Adria26. Listed price is the The Front Fender option. (checked Dec 20, 2026)"
     }
   ]
 }
