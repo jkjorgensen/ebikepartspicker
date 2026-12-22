@@ -530,25 +530,16 @@
       "name": "Altis Sigma OEM Brake Pads",
       "brand": "OEM",
       "category": "brakes",
-      "price_usd": 16.0,
-      "vendor": "VORO Motors",
-      "buy_url": "https://voromotors.com/products/brake-pads-for-altis-sigma",
+      "price_usd": null,
+      "vendor": null,
+      "buy_url": null,
       "tier": "OEM",
       "is_upgrade": false,
-      "stock_status": "in_stock",
+      "stock_status": "unknown",
       "notes": "OEM pads.",
-      "source_urls": [
-        "https://voromotors.com/products/brake-pads-for-altis-sigma"
-      ],
+      "source_urls": [],
       "last_checked": "2026-10-15",
-      "vendors": [
-        {
-          "vendor": "VORO Motors",
-          "price_usd": 16.0,
-          "buy_url": "https://voromotors.com/products/brake-pads-for-altis-sigma",
-          "affiliate": false
-        }
-      ],
+      "vendors": [],
       "image": "img/parts/voro-altis-sigma-brake-pads.webp"
     },
     {
@@ -7301,9 +7292,7 @@
     },
     {
       "bike_id": "altis-sigma",
-      "fitment_source_urls": [
-        "https://voromotors.com/products/brake-pads-for-altis-sigma"
-      ],
+      "fitment_source_urls": [],
       "notes": "VORO Motors lists fitment",
       "product_id": "voro-altis-sigma-brake-pads",
       "required_adapters": [],

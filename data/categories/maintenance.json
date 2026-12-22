@@ -3259,24 +3259,16 @@
       "name": "Jackshaft Bolt Surron",
       "brand": "Prickly Motorsports",
       "category": "maintenance",
-      "price_usd": 80.0,
-      "vendor": "Charged Cycle Works",
-      "buy_url": "https://chargedcycleworks.com/products/prickly-4340-steel-jackshaft-bolt-surron",
+      "price_usd": null,
+      "vendor": null,
+      "buy_url": null,
       "tier": "midrange",
       "is_upgrade": true,
-      "stock_status": "in_stock",
+      "stock_status": "unknown",
       "notes": "Added v4.17.16 from the Nov 22, 2026 Segway/Talaria XXX fitment research; price shown is the 'Stainless Steel Flange Nut' option",
-      "source_urls": [
-        "https://chargedcycleworks.com/products/prickly-4340-steel-jackshaft-bolt-surron"
-      ],
+      "source_urls": [],
       "last_checked": "2026-11-22",
-      "vendors": [
-        {
-          "vendor": "Charged Cycle Works",
-          "price_usd": 80.0,
-          "buy_url": "https://chargedcycleworks.com/products/prickly-4340-steel-jackshaft-bolt-surron"
-        }
-      ],
+      "vendors": [],
       "image": "img/parts/chargedcycleworks-prickly-4340-steel-jackshaft-bolt-surron.webp"
     },
     {
@@ -11361,20 +11353,16 @@
       "bike_id": "segway-x160",
       "status": "confirmed_direct_fit",
       "required_adapters": [],
-      "fitment_source_urls": [
-        "https://chargedcycleworks.com/products/prickly-4340-steel-jackshaft-bolt-surron"
-      ],
-      "notes": "CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/prickly-4340-steel-jackshaft-bolt-surron"
+      "fitment_source_urls": [],
+      "notes": "CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026)."
     },
     {
       "product_id": "chargedcycleworks-prickly-4340-steel-jackshaft-bolt-surron",
       "bike_id": "segway-x260",
       "status": "confirmed_direct_fit",
       "required_adapters": [],
-      "fitment_source_urls": [
-        "https://chargedcycleworks.com/products/prickly-4340-steel-jackshaft-bolt-surron"
-      ],
-      "notes": "CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/prickly-4340-steel-jackshaft-bolt-surron"
+      "fitment_source_urls": [],
+      "notes": "CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026)."
     },
     {
       "product_id": "chargedcycleworks-surron-light-bee-oem-rear-shock-triangle-need-bearing",

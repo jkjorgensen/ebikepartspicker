@@ -100,25 +100,16 @@
       "name": "E Ride Pro SS OEM LCD Display (E7023)",
       "brand": "OEM",
       "category": "electrical",
-      "price_usd": 169.95,
-      "vendor": "VORO Motors",
-      "buy_url": "https://voromotors.com/products/lcd-display-for-e-ride-pro-ss",
+      "price_usd": null,
+      "vendor": null,
+      "buy_url": null,
       "tier": "OEM",
       "is_upgrade": false,
-      "stock_status": "in_stock",
+      "stock_status": "unknown",
       "notes": "",
-      "source_urls": [
-        "https://voromotors.com/products/lcd-display-for-e-ride-pro-ss"
-      ],
+      "source_urls": [],
       "last_checked": "2026-10-15",
-      "vendors": [
-        {
-          "vendor": "VORO Motors",
-          "price_usd": 169.95,
-          "buy_url": "https://voromotors.com/products/lcd-display-for-e-ride-pro-ss",
-          "affiliate": false
-        }
-      ],
+      "vendors": [],
       "image": "img/parts/voro-eride-ss-lcd-display.webp"
     },
     {
@@ -4271,9 +4262,7 @@
     },
     {
       "bike_id": "ss20",
-      "fitment_source_urls": [
-        "https://voromotors.com/products/lcd-display-for-e-ride-pro-ss"
-      ],
+      "fitment_source_urls": [],
       "notes": "VORO Motors lists fitment",
       "product_id": "voro-eride-ss-lcd-display",
       "required_adapters": [],
@@ -4281,9 +4270,7 @@
     },
     {
       "bike_id": "ss30",
-      "fitment_source_urls": [
-        "https://voromotors.com/products/lcd-display-for-e-ride-pro-ss"
-      ],
+      "fitment_source_urls": [],
       "notes": "Voro lists E Ride Pro SS; confirm for SS 3.0",
       "product_id": "voro-eride-ss-lcd-display",
       "required_adapters": null,

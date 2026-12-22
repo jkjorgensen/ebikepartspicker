@@ -1240,8 +1240,7 @@
       "stock_status": "in_stock",
       "notes": "500A phase / 350A battery FOC controller. Up to 17kW stock motor, 30kW with TM25 (80V battery). 60-80V nominal (up to 22S). Kit includes controller, harness and cover; tune via TORP mobile app. NOT compatible with the 2026 72V Light Bee (harness differs). Official webshop price is location-dependent (~EUR 861 incl. VAT).",
       "source_urls": [
-        "https://www.torpmotors.com/shop/tc500-2x-controller-kit-for-surron-light-bee/",
-        "https://e-motousa.com/product/torp-tc500-2-x-controller-kit-for-surron-talaria/"
+        "https://www.torpmotors.com/shop/tc500-2x-controller-kit-for-surron-light-bee/"
       ],
       "last_checked": "2026-10-12",
       "weight_kg": null,
@@ -1251,11 +1250,6 @@
           "vendor": "TORP Motors",
           "price_usd": 929.99,
           "buy_url": "https://www.torpmotors.com/shop/tc500-2x-controller-kit-for-surron-light-bee/"
-        },
-        {
-          "vendor": "E-Moto USA",
-          "price_usd": 929.99,
-          "buy_url": "https://e-motousa.com/product/torp-tc500-2-x-controller-kit-for-surron-talaria/"
         }
       ],
       "weight_delta_kg": null,
