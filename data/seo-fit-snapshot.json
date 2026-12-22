@@ -940,12 +940,6 @@
      "img": "img/parts/vtb-28kw-light.webp",
      "prices": [
       {
-       "v": "Charged Cycle Works",
-       "p": 799,
-       "url": "https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor",
-       "chk": "2026-12-09"
-      },
-      {
        "v": "GritShift",
        "p": 799.99,
        "url": "https://gritshift.com/products/ventus-28kw-motor",
@@ -4921,12 +4915,6 @@
        "p": 929.99,
        "url": "https://www.torpmotors.com/shop/tc500-2x-controller-kit-for-surron-light-bee/",
        "chk": "2026-12-22"
-      },
-      {
-       "v": "E-Moto USA",
-       "p": 929.99,
-       "url": "https://e-motousa.com/product/torp-tc500-2-x-controller-kit-for-surron-talaria/",
-       "chk": "2026-11-23"
       }
      ],
      "fit": {
@@ -42782,14 +42770,7 @@
      "pid": "voro-altis-sigma-brake-pads",
      "name": "Altis Sigma OEM Brake Pads",
      "img": "img/parts/voro-altis-sigma-brake-pads.webp",
-     "prices": [
-      {
-       "v": "VORO Motors",
-       "p": 16,
-       "url": "https://voromotors.com/products/brake-pads-for-altis-sigma",
-       "chk": "2026-12-02"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -42844,8 +42825,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "unknown"
      },
-     "stock": "out_of_stock",
-     "stockChk": "2026-12-02",
+     "stock": "unknown",
+     "stockChk": "2026-12-21",
      "tier": "OEM",
      "badge": "OEM",
      "spec": {
@@ -42858,7 +42839,7 @@
       "battMaxKw": null
      },
      "why": {
-      "altis-sigma": "VORO Motors lists fitment"
+      "altis-sigma": "The seller listing names this bike as compatible."
      }
     },
     {
@@ -89794,14 +89775,7 @@
      "pid": "chargedcycleworks-prickly-direct-mount-riser-surron",
      "name": "Direct Mount Riser",
      "img": "img/parts/chargedcycleworks-prickly-direct-mount-riser-surron.webp",
-     "prices": [
-      {
-       "v": "Charged Cycle Works",
-       "p": 40,
-       "url": "https://chargedcycleworks.com/products/prickly-direct-mount-riser-surron",
-       "chk": "2026-12-09"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -89856,8 +89830,8 @@
       "segway-x260": "confirmed",
       "talaria-xxx": "unknown"
      },
-     "stock": "out_of_stock",
-     "stockChk": "2026-12-09",
+     "stock": "unknown",
+     "stockChk": "2026-12-21",
      "tier": "budget",
      "badge": "",
      "spec": {
@@ -89870,8 +89844,8 @@
       "battMaxKw": null
      },
      "why": {
-      "segway-x160": "CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/prickly-direct-mount-riser-surron",
-      "segway-x260": "CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/prickly-direct-mount-riser-surron"
+      "segway-x160": "The seller listing names this bike as compatible.",
+      "segway-x260": "The seller listing names this bike as compatible."
      }
     },
     {
@@ -108190,14 +108164,7 @@
      "pid": "drivetrain-eride-belt",
      "name": "E7006 Drive Belt - Pro-S / SS2.0",
      "img": "img/parts/drivetrain-eride-belt.webp",
-     "prices": [
-      {
-       "v": "VORO Motors",
-       "p": 64.95,
-       "url": "https://voromotors.com/products/drive-belt-for-e-ride-pro-ss",
-       "chk": "2026-12-03"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -108252,8 +108219,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "unknown"
      },
-     "stock": "out_of_stock",
-     "stockChk": "2026-12-03",
+     "stock": "unknown",
+     "stockChk": "2026-12-21",
      "tier": "OEM",
      "badge": "",
      "spec": {
@@ -108266,7 +108233,7 @@
       "battMaxKw": null
      },
      "why": {
-      "ss20": "Seller listing names the E Ride Pro SS 2.0 (fitment audit Oct 18, 2026)",
+      "ss20": "The seller listing names this bike as compatible.",
       "ss40": "E7006 is ProS/SS2.0 16mm belt; SS 4.0 belt widened to 18mm (CCW chart; GritShift sells 18mm SS 3.0/4.0 belt) (checked 2026-11-17)",
       "zero-xe": "E Ride Pro belt; Zero XE is chain drive",
       "arctic-leopard-xe-pro-s-enduro": "Drive belt part vs Enduro chain direct-drive"
@@ -124531,14 +124498,7 @@
      "pid": "voro-eride-ss-lcd-display",
      "name": "E Ride Pro SS OEM LCD Display (E7023)",
      "img": "img/parts/voro-eride-ss-lcd-display.webp",
-     "prices": [
-      {
-       "v": "VORO Motors",
-       "p": 169.95,
-       "url": "https://voromotors.com/products/lcd-display-for-e-ride-pro-ss",
-       "chk": "2026-12-03"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -124546,7 +124506,7 @@
       "lightbee2": "unknown",
       "ultrabee": "unknown",
       "ss20": "confirmed",
-      "ss30": "likely_verify",
+      "ss30": "unknown",
       "ss40": "unknown",
       "sr": "unknown",
       "mx4": "unknown",
@@ -124593,8 +124553,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "unknown"
      },
-     "stock": "out_of_stock",
-     "stockChk": "2026-12-03",
+     "stock": "unknown",
+     "stockChk": "2026-12-21",
      "tier": "OEM",
      "badge": "OEM",
      "spec": {
@@ -124607,8 +124567,7 @@
       "battMaxKw": null
      },
      "why": {
-      "ss20": "VORO Motors lists fitment",
-      "ss30": "Voro lists \"E Ride Pro SS\" — confirm for SS 3.0"
+      "ss20": "The seller listing names this bike as compatible."
      }
     },
     {
@@ -155204,14 +155163,7 @@
      "pid": "chargedcycleworks-prickly-4340-steel-jackshaft-bolt-surron",
      "name": "Jackshaft Bolt Surron",
      "img": "img/parts/chargedcycleworks-prickly-4340-steel-jackshaft-bolt-surron.webp",
-     "prices": [
-      {
-       "v": "Charged Cycle Works",
-       "p": 80,
-       "url": "https://chargedcycleworks.com/products/prickly-4340-steel-jackshaft-bolt-surron",
-       "chk": "2026-12-09"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -155266,8 +155218,8 @@
       "segway-x260": "confirmed",
       "talaria-xxx": "unknown"
      },
-     "stock": "in_stock",
-     "stockChk": "2026-12-09",
+     "stock": "unknown",
+     "stockChk": "2026-12-21",
      "tier": "midrange",
      "badge": "",
      "spec": {
@@ -155280,8 +155232,8 @@
       "battMaxKw": null
      },
      "why": {
-      "segway-x160": "CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/prickly-4340-steel-jackshaft-bolt-surron",
-      "segway-x260": "CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/prickly-4340-steel-jackshaft-bolt-surron"
+      "segway-x160": "The seller listing names this bike as compatible.",
+      "segway-x260": "The seller listing names this bike as compatible."
      }
     },
     {

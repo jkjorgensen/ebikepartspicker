@@ -123,7 +123,7 @@
       "bike_id": "lightbee",
       "status": "confirmed_direct_fit",
       "fitment_source_urls": [
-        "https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor"
+        "https://gritshift.com/products/ventus-28kw-motor"
       ],
       "notes": "Seller listing names the Sur-Ron Light Bee X (fitment audit Oct 18, 2026)",
       "required_adapters": []
@@ -133,7 +133,7 @@
       "bike_id": "ss20",
       "status": "confirmed_direct_fit",
       "fitment_source_urls": [
-        "https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor"
+        "https://gritshift.com/products/ventus-28kw-motor"
       ],
       "notes": "Seller listing names the E Ride Pro SS 2.0 (fitment audit Oct 18, 2026)",
       "required_adapters": []
@@ -143,7 +143,7 @@
       "bike_id": "ss30",
       "status": "confirmed_direct_fit",
       "fitment_source_urls": [
-        "https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor"
+        "https://gritshift.com/products/ventus-28kw-motor"
       ],
       "notes": "",
       "required_adapters": null
@@ -930,9 +930,9 @@
       "status": "confirmed_direct_fit",
       "required_adapters": [],
       "fitment_source_urls": [
-        "https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor"
+        "https://gritshift.com/products/ventus-28kw-motor"
       ],
-      "notes": "CCW fitment text names the 79Bike Falcon GT (Falcon M/Pro marked \"does not fit stock motor\"; aftermarket controller required) (checked 2026-11-11). Live URL https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor"
+      "notes": "CCW fitment text names the 79Bike Falcon GT (Falcon M/Pro marked \"does not fit stock motor\"; aftermarket controller required) (checked 2026-11-11)"
     },
     {
       "product_id": "eco-rtr-alpha-revolver-motor-70h",
@@ -1026,7 +1026,6 @@
       "status": "confirmed_direct_fit",
       "required_adapters": [],
       "fitment_source_urls": [
-        "https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor",
         "https://gritshift.com/products/ventus-28kw-motor"
       ],
       "notes": "Needs aftermarket VTB V9600 controller; does not fit stock motor (per CCW fitment text). CCW + GritShift name Falcon Pro. Caveat: REV Rides notes newer 79 Bike LED motors may not be compatible"
@@ -1565,7 +1564,7 @@
     {
       "id": "vtb-28kw-light",
       "_fit_src": {
-        "falcon-gt": "https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor"
+        "falcon-gt": "https://gritshift.com/products/ventus-28kw-motor"
       },
       "_fit": {
         "79BIKE Falcon GT": "direct_fit"
@@ -1573,15 +1572,10 @@
       "name": "VTB 28kW Light E-moto Motor",
       "brand": "VTB",
       "category": "motor",
-      "price_usd": 799.0,
-      "vendor": "Charged Cycle Works",
-      "buy_url": "https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor",
+      "price_usd": 799.99,
+      "vendor": "GritShift",
+      "buy_url": "https://gritshift.com/products/ventus-28kw-motor",
       "vendors": [
-        {
-          "vendor": "Charged Cycle Works",
-          "price_usd": 799.0,
-          "buy_url": "https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor"
-        },
         {
           "vendor": "GritShift",
           "price_usd": 799.99,
@@ -1596,7 +1590,6 @@
       "weight_kg": null,
       "notes": "Aftermarket controller required (VTB V9600 / Aetos Gen.2). 850A phase; 10.9 kg; 48-100V. Sold by TB Electric Moto as the Ventus 28 kW light e-moto motor.",
       "source_urls": [
-        "https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor",
         "https://tbelectricmoto.com/products/ventus-28-kw-light-emoto-motor"
       ],
       "last_checked": "2026-11-13",

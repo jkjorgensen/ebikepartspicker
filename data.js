@@ -225,7 +225,7 @@ var CATEGORIES = [
     },
     {name:'VTB 28kW Light E-moto Motor', pid:'vtb-28kw-light', tier:'budget',
      prices:[
-      {v:'Charged Cycle Works', p:799, url:'https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor', chk:'2026-12-09', stock:'out_of_stock'},
+      /* Dec 21, 2026: Charged Cycle Works offer removed - product page returns 404, no live exact-match replacement found */
       {v:'GritShift', p:799.99, url:'https://gritshift.com/products/ventus-28kw-motor', chk:'2026-12-22', stock:'in_stock'},
       /* AFFILIATE: replace with affiliate link */
      ],
@@ -594,8 +594,7 @@ var CATEGORIES = [
      prices:[
       {v:'TORP Motors', p:929.99, url:'https://www.torpmotors.com/shop/tc500-2x-controller-kit-for-surron-light-bee/', chk:'2026-12-22', stock:'in_stock'},
       /* AFFILIATE: replace with affiliate link */
-      {v:'E-Moto USA', p:929.99, url:'https://e-motousa.com/product/torp-tc500-2-x-controller-kit-for-surron-talaria/', chk:'2026-11-23', stock:'in_stock'},
-      /* AFFILIATE: replace with affiliate link */
+      /* Dec 21, 2026: E-Moto USA offer removed - product page returns 404, no live exact-match replacement found */
      ],
      fits:['lightbee','mx4','mx5'], likely:['arctic-xd','bonnell-805rx','ss30','sr','ss20','ventus-plus','ventus-evo'], no:['ss40'],
      ctrlMaxKw:30, stock:'in_stock', stockChk:'2026-12-22', img:'img/parts/torp-tc500-2x.jpg'
@@ -3835,10 +3834,10 @@ var CATEGORIES = [
     },
     {name:"Altis Sigma OEM Brake Pads", pid:'voro-altis-sigma-brake-pads', tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:16.0, url:'https://voromotors.com/products/brake-pads-for-altis-sigma', chk:'2026-12-02', stock:'out_of_stock'},
+      /* Dec 21, 2026: VORO Motors offer removed - product page returns 404 and is gone from the VORO catalog */
      ],
      fits:["altis-sigma"], likely:[], no:[],
-     badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-02', img:'img/parts/voro-altis-sigma-brake-pads.webp'
+     badge:'OEM', stock:'unknown', stockChk:'2026-12-21', img:'img/parts/voro-altis-sigma-brake-pads.webp'
     },
     {name:"Brake Pads — Arctic Leopard XE Pro R / Sur-Ron Ultra Bee", pid:'voro-xepror-ultrabee-brake-pads', tier:'OEM',
      prices:[
@@ -7774,9 +7773,9 @@ var CATEGORIES = [
     },
     {name:'Direct Mount Riser', pid:'chargedcycleworks-prickly-direct-mount-riser-surron', tier:'budget',
      prices:[
-      {v:'Charged Cycle Works', p:40, url:'https://chargedcycleworks.com/products/prickly-direct-mount-riser-surron', chk:'2026-12-09', stock:'out_of_stock'},
+      /* Dec 21, 2026: Charged Cycle Works offer removed - product page returns 404, no live exact-match replacement found */
      ],
-     fits:['segway-x160', 'segway-x260'], likely:[], no:[], stock:'out_of_stock', stockChk:'2026-12-09', img:'img/parts/chargedcycleworks-prickly-direct-mount-riser-surron.webp'
+     fits:['segway-x160', 'segway-x260'], likely:[], no:[], stock:'unknown', stockChk:'2026-12-21', img:'img/parts/chargedcycleworks-prickly-direct-mount-riser-surron.webp'
     },
     {name:'Surron Storm Bee OEM Handle Grip LEFT', pid:'lithiumpowersports-surron-storm-bee-oem-handle-grip-left', tier:'OEM',
      prices:[
@@ -9317,11 +9316,11 @@ var CATEGORIES = [
     },
     {name:'E7006 Drive Belt - Pro-S / SS2.0', pid:'drivetrain-eride-belt', tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:64.95, url:'https://voromotors.com/products/drive-belt-for-e-ride-pro-ss', chk:'2026-12-03', stock:'out_of_stock'},
+      /* Dec 21, 2026: VORO Motors offer removed - product page returns 404 and is gone from the VORO catalog */
       /* AFFILIATE: replace with affiliate link */
      ],
      fits:['ss20'], likely:['lightbee','ultrabee','storm-bee','ventus-plus','ventus-evo','ss30','sr','mx4','mx5','komodo','bonnell-805rx','arctic-xd'], no:['ss40'],
-     stock:'out_of_stock', stockChk:'2026-12-03', img:'img/parts/drivetrain-eride-belt.webp'
+     stock:'unknown', stockChk:'2026-12-21', img:'img/parts/drivetrain-eride-belt.webp'
     },
     {name:'O-ring Chain 520-108 — Komodo OEM', pid:'komodo-chain-520', tier:'OEM',
      prices:[
@@ -10677,10 +10676,10 @@ var CATEGORIES = [
     },
     {name:"E Ride Pro SS OEM LCD Display (E7023)", pid:'voro-eride-ss-lcd-display', tier:'OEM',
      prices:[
-      {v:'VORO Motors', p:169.95, url:'https://voromotors.com/products/lcd-display-for-e-ride-pro-ss', chk:'2026-12-03', stock:'out_of_stock'},
+      /* Dec 21, 2026: VORO Motors offer removed - product page returns 404 and is gone from the VORO catalog */
      ],
      fits:["ss20"], likely:["ss30"], no:[],
-     badge:'OEM', stock:'out_of_stock', stockChk:'2026-12-03', img:'img/parts/voro-eride-ss-lcd-display.webp'
+     badge:'OEM', stock:'unknown', stockChk:'2026-12-21', img:'img/parts/voro-eride-ss-lcd-display.webp'
     },
     {name:"E Ride Pro SS OEM LED Headlight Bar (E7045)", pid:'voro-eride-ss-headlight-bar', tier:'OEM',
      prices:[
@@ -13277,9 +13276,9 @@ var CATEGORIES = [
     },
     {name:'Jackshaft Bolt Surron', pid:'chargedcycleworks-prickly-4340-steel-jackshaft-bolt-surron', tier:'midrange',
      prices:[
-      {v:'Charged Cycle Works', p:80, url:'https://chargedcycleworks.com/products/prickly-4340-steel-jackshaft-bolt-surron', chk:'2026-12-09', stock:'in_stock'},
+      /* Dec 21, 2026: Charged Cycle Works offer removed - product page returns 404, no live exact-match replacement found */
      ],
-     fits:['segway-x160', 'segway-x260'], likely:[], no:[], stock:'in_stock', stockChk:'2026-12-09', img:'img/parts/chargedcycleworks-prickly-4340-steel-jackshaft-bolt-surron.webp'
+     fits:['segway-x160', 'segway-x260'], likely:[], no:[], stock:'unknown', stockChk:'2026-12-21', img:'img/parts/chargedcycleworks-prickly-4340-steel-jackshaft-bolt-surron.webp'
     },
     {name:'Prickly Titanium Nut - Rear Axle', pid:'chargedcycleworks-titanium-nut-rear-axle', tier:'budget',
      prices:[
@@ -18873,15 +18872,15 @@ Object.assign(FITMENT, { /* later research batch (supersedes entries above) */
   'voro-altis-sigma-tire|altis-sigma':{s:'confirmed_direct_fit',n:'VORO Motors lists fitment',u:['https://voromotors.com/products/outer-tire-for-altis-sigma']},
   'voro-eride-ss20-brake-pads|ss20':{s:'confirmed_direct_fit',n:'VORO Motors lists fitment',u:['https://voromotors.com/products/brake-pad-kit-for-e-ride-pro-ss']},
   'voro-eride-ss30-brake-pads|ss30':{s:'confirmed_direct_fit',n:'VORO Motors lists fitment',u:['https://voromotors.com/products/brake-pad-kit-for-e-ride-pro-ss-3-0']},
-  'voro-altis-sigma-brake-pads|altis-sigma':{s:'confirmed_direct_fit',n:'VORO Motors lists fitment',u:['https://voromotors.com/products/brake-pads-for-altis-sigma']},
+  'voro-altis-sigma-brake-pads|altis-sigma':{s:'confirmed_direct_fit',n:'VORO Motors lists fitment',u:[]},
   'voro-xepror-ultrabee-brake-pads|arctic-leopard-xe-pro-r':{s:'confirmed_direct_fit',n:'VORO Motors lists fitment',u:['https://voromotors.com/products/brake-pads-for-xe-pro-r']},
   'voro-xepror-ultrabee-brake-pads|ultrabee':{s:'confirmed_direct_fit',n:'VORO Motors lists fitment',u:['https://voromotors.com/products/brake-pads-for-xe-pro-r']},
   'voro-ultrabee-side-fairings|ultrabee':{s:'confirmed_direct_fit',n:'VORO Motors lists fitment',u:['https://voromotors.com/products/side-fairings-for-ultra-bee']},
   'voro-ultrabee-decal-set|ultrabee':{s:'confirmed_direct_fit',n:'VORO Motors lists fitment',u:['https://voromotors.com/products/decal-set-for-ultra-bee']},
   'voro-eride-ss-seat|ss20':{s:'confirmed_direct_fit',n:'VORO Motors lists fitment',u:['https://voromotors.com/products/seat-for-e-ride-pro-ss']},
   'voro-eride-ss-seat|ss30':{s:'verify',n:'Voro lists "E Ride Pro SS" — confirm for SS 3.0',u:['https://voromotors.com/products/seat-for-e-ride-pro-ss']},
-  'voro-eride-ss-lcd-display|ss20':{s:'confirmed_direct_fit',n:'VORO Motors lists fitment',u:['https://voromotors.com/products/lcd-display-for-e-ride-pro-ss']},
-  'voro-eride-ss-lcd-display|ss30':{s:'verify',n:'Voro lists "E Ride Pro SS" — confirm for SS 3.0',u:['https://voromotors.com/products/lcd-display-for-e-ride-pro-ss']},
+  'voro-eride-ss-lcd-display|ss20':{s:'confirmed_direct_fit',n:'VORO Motors lists fitment',u:[]},
+  'voro-eride-ss-lcd-display|ss30':{s:'verify',n:'Voro lists "E Ride Pro SS" — confirm for SS 3.0',u:[]},
   'voro-eride-ss-headlight-bar|ss20':{s:'confirmed_direct_fit',n:'VORO Motors lists fitment',u:['https://voromotors.com/products/headlight-led-light-bar-for-e-ride-pro-ss']},
   'voro-eride-ss-headlight-bar|ss30':{s:'verify',n:'Voro lists "E Ride Pro SS" — confirm for SS 3.0',u:['https://voromotors.com/products/headlight-led-light-bar-for-e-ride-pro-ss']},
   'voro-eride-ss-twist-throttle|ss20':{s:'confirmed_direct_fit',n:'VORO Motors lists fitment',u:['https://voromotors.com/products/twist-throttle-for-e-ride-pro-ss']},
@@ -18997,8 +18996,8 @@ Object.assign(FITMENT, { /* later research batch (supersedes entries above) */
   'sotion-fw01|ultrabee':{s:'confirmed_direct_fit',n:'Seller listing names the Sur-Ron Ultra Bee 24.5kW (fitment audit Oct 18, 2026)',u:['https://darwinev.com/products/sotion-motor-upgrade-sur-ron-electric-motorbikes']},
   'ebmx-xta-60|mx5':{s:'confirmed_direct_fit',n:'Seller listing names the Talaria Sting MX5 Pro (fitment audit Oct 18, 2026)',u:['https://chargedcycleworks.com/products/ebmx-xta-60-talaria-motor-kit']},
   'sotion-fw02|mx4':{s:'confirmed_direct_fit',n:'Seller listing names the Talaria Sting R MX4 (fitment audit Oct 18, 2026)',u:['https://tbelectricmoto.com/products/sotion-motor-upgrade-for-talaria-sting-e-moto-24kw-god-mode']},
-  'vtb-28kw-light|lightbee':{s:'confirmed_direct_fit',n:'Seller listing names the Sur-Ron Light Bee X (fitment audit Oct 18, 2026)',u:['https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor']},
-  'vtb-28kw-light|ss20':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SS 2.0 (fitment audit Oct 18, 2026)',u:['https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor']},
+  'vtb-28kw-light|lightbee':{s:'confirmed_direct_fit',n:'Seller listing names the Sur-Ron Light Bee X (fitment audit Oct 18, 2026)',u:['https://gritshift.com/products/ventus-28kw-motor']},
+  'vtb-28kw-light|ss20':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SS 2.0 (fitment audit Oct 18, 2026)',u:['https://gritshift.com/products/ventus-28kw-motor']},
   'ventus-ryuga-81kw|ultrabee':{s:'confirmed_direct_fit',n:'Seller listing names the Sur-Ron Ultra Bee 24.5kW (fitment audit Oct 18, 2026)',u:['https://chargedcycleworks.com/products/ventus-ryuga-81kw-motor']},
   'ventus-ryuga-52kw|lightbee':{s:'confirmed_direct_fit',n:'Seller listing names the Sur-Ron Light Bee X (fitment audit Oct 18, 2026)',u:['https://tbelectricmoto.com/products/ventus-ryuga-52kw-motor-1']},
   'torp-tm25|lightbee':{s:'confirmed_direct_fit',n:'Seller listing names the Sur-Ron Light Bee X (fitment audit Oct 18, 2026)',u:['https://chargedcycleworks.com/products/torp-tm25-motor']},
@@ -19267,7 +19266,7 @@ Object.assign(FITMENT, { /* later research batch (supersedes entries above) */
   'drivetrain-eride-chain-kit|ss20':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SS 2.0 (fitment audit Oct 18, 2026)',u:['https://www.eridepro.com/products/she8011-420-chain-drive-set-ss2-0-3-0-sr']},
   'drivetrain-eride-chain-kit|ss30':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SS 3.0 (fitment audit Oct 18, 2026)',u:['https://www.eridepro.com/products/she8011-420-chain-drive-set-ss2-0-3-0-sr']},
   'drivetrain-eride-belt-pulley|ss20':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SS 2.0 (fitment audit Oct 18, 2026)',u:['https://voromotors.com/products/drive-belt-pulley-for-e-ride-pro-ss']},
-  'drivetrain-eride-belt|ss20':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SS 2.0 (fitment audit Oct 18, 2026)',u:['https://voromotors.com/products/drive-belt-for-e-ride-pro-ss']},
+  'drivetrain-eride-belt|ss20':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SS 2.0 (fitment audit Oct 18, 2026)',u:[]},
   'komodo-chain-520|komodo':{s:'confirmed_direct_fit',n:'Seller listing names the Talaria Komodo (fitment audit Oct 18, 2026)',u:['https://emotobykes.com/parts/talaria/chn120/']},
   'electrical-surron-oem-dashboard|lightbee':{s:'confirmed_direct_fit',n:'Seller listing names the Sur-Ron Light Bee X (fitment audit Oct 18, 2026)',u:['https://shop.sur-ron.com/products/light-bee-replacement-dashboard']},
   'guards-eride-motor-guard|ss20':{s:'confirmed_direct_fit',n:'Seller listing names the E Ride Pro SS 2.0 (fitment audit Oct 18, 2026)',u:['https://voromotors.com/products/motor-protection-guard-for-e-ride-pro-ss']},
@@ -19417,7 +19416,7 @@ Object.assign(FITMENT,{
   'ebmx-xta-60|zero-xe':{s:'not_compatible',n:'Evidence listing is Talaria platform motor',u:['https://chargedcycleworks.com/products/ebmx-xta-60-talaria-motor-kit']},
   'sotion-fw02|zero-xe':{s:'not_compatible',n:'Evidence listing is for Talaria Sting only',u:['https://tbelectricmoto.com/products/sotion-motor-upgrade-for-talaria-sting-e-moto-24kw-god-mode']},
   'vtb-41kw-ultra-bee|zero-xe':{s:'not_compatible',n:'Evidence listing is Ultra Bee specific motor',u:['https://chargedcycleworks.com/products/ventus-41-kw-ultra-bee-motor']},
-  'vtb-28kw-light|zero-xe':{s:'not_compatible',n:'Evidence listing is light e-moto/LBX-class motor',u:['https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor']},
+  'vtb-28kw-light|zero-xe':{s:'not_compatible',n:'Evidence listing is light e-moto/LBX-class motor',u:['https://gritshift.com/products/ventus-28kw-motor']},
   'ventus-ryuga-81kw|zero-xe':{s:'not_compatible',n:'Evidence listing is Ventus platform motor',u:['https://chargedcycleworks.com/products/ventus-ryuga-81kw-motor']},
   'ventus-ryuga-52kw|zero-xe':{s:'not_compatible',n:'Evidence listing is Ventus platform motor',u:['https://tbelectricmoto.com/products/ventus-ryuga-52kw-motor-1']},
   'torp-tm25|zero-xe':{s:'not_compatible',n:'Report evidence lists motor for Sur-Ron Light Bee platform',u:['https://chargedcycleworks.com/products/torp-tm25-motor']},
@@ -21963,8 +21962,8 @@ Object.assign(FITMENT, { /* CCW sweep 2026-11-11 - Ventus One Plus EVO (merged f
 });
 
 Object.assign(FITMENT, { /* Grok motor research 2026-11-11 - exact-model motors (merged final) (supersedes entries above) */
-  'vtb-28kw-light|falcon-pro':{s:'confirmed_direct_fit',n:'Needs aftermarket VTB V9600 controller; does not fit stock motor (per CCW fitment text). CCW + GritShift name Falcon Pro. Caveat: REV Rides notes newer 79 Bike LED motors may not be compatible',u:['https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor','https://gritshift.com/products/ventus-28kw-motor']},
-  'vtb-28kw-light|falcon-gt':{s:'confirmed_direct_fit',n:'Needs aftermarket VTB V9600 controller; does not fit stock motor (per CCW fitment text). CCW + GritShift name Falcon GT. Caveat: REV Rides notes newer 79 Bike LED motors may not be compatible',u:['https://chargedcycleworks.com/products/ventus-28-kw-light-emoto-motor','https://gritshift.com/products/ventus-28kw-motor']},
+  'vtb-28kw-light|falcon-pro':{s:'confirmed_direct_fit',n:'Needs aftermarket VTB V9600 controller; does not fit stock motor (per CCW fitment text). CCW + GritShift name Falcon Pro. Caveat: REV Rides notes newer 79 Bike LED motors may not be compatible',u:['https://gritshift.com/products/ventus-28kw-motor']},
+  'vtb-28kw-light|falcon-gt':{s:'confirmed_direct_fit',n:'Needs aftermarket VTB V9600 controller; does not fit stock motor (per CCW fitment text). CCW + GritShift name Falcon GT. Caveat: REV Rides notes newer 79 Bike LED motors may not be compatible',u:['https://gritshift.com/products/ventus-28kw-motor']},
   'ventus-ryuga-52kw|ventus-plus':{s:'confirmed_direct_fit',n:'Needs VTB Aetos/V9600 controller. TBEM + GritShift fitment lists name the Ventus One Plus',u:['https://tbelectricmoto.com/products/ventus-ryuga-52kw-motor-1','https://gritshift.com/products/ventus-vtb-ryuga-52kw-motor-upgrade']},
   'ventus-ryuga-52kw|falcon-pro':{s:'confirmed_direct_fit',n:'Needs VTB Aetos/V9600 controller. Pinned Electric fitment lists 79 Bike Falcon M, Pro & GT; TBEM + GritShift tags name Falcon Pro. Caveat: REV Rides notes newer 79 Bike LED motors may not be compatible',u:['https://pinnedelectric.com/products/ventus-vtb-motor-ryuga-52kw-for-surron-lightbee-79bike-or-eridepro-hairpin','https://tbelectricmoto.com/products/ventus-ryuga-52kw-motor-1','https://gritshift.com/products/ventus-vtb-ryuga-52kw-motor-upgrade']},
   'ventus-ryuga-52kw|falcon-gt':{s:'confirmed_direct_fit',n:'Needs VTB Aetos/V9600 controller. Pinned Electric fitment lists 79 Bike Falcon M, Pro & GT; TBEM + GritShift tags name Falcon GT. Caveat: REV Rides notes newer 79 Bike LED motors may not be compatible',u:['https://pinnedelectric.com/products/ventus-vtb-motor-ryuga-52kw-for-surron-lightbee-79bike-or-eridepro-hairpin','https://tbelectricmoto.com/products/ventus-ryuga-52kw-motor-1','https://gritshift.com/products/ventus-vtb-ryuga-52kw-motor-upgrade']},
@@ -24985,8 +24984,8 @@ Object.assign(FITMENT, {
   'chargedcycleworks-warp9-stainless-steel-e-moto-sprocket-54t|talaria-xxx':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/warp-9-stainless-steel-e-moto-sprocket-54t',u:['https://chargedcycleworks.com/products/warp-9-stainless-steel-e-moto-sprocket-54t']},
   'chargedcycleworks-talaria-altis-sigma-elite-foot-pegs|talaria-xxx':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/talaria-altis-sigma-elite-foot-pegs',u:['https://chargedcycleworks.com/products/talaria-altis-sigma-elite-foot-pegs']},
   'chargedcycleworks-stem-lock|talaria-xxx':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/stem-lock',u:['https://chargedcycleworks.com/products/stem-lock']},
-  'chargedcycleworks-prickly-direct-mount-riser-surron|segway-x160':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/prickly-direct-mount-riser-surron',u:['https://chargedcycleworks.com/products/prickly-direct-mount-riser-surron']},
-  'chargedcycleworks-prickly-direct-mount-riser-surron|segway-x260':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/prickly-direct-mount-riser-surron',u:['https://chargedcycleworks.com/products/prickly-direct-mount-riser-surron']},
+  'chargedcycleworks-prickly-direct-mount-riser-surron|segway-x160':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026).',u:[]},
+  'chargedcycleworks-prickly-direct-mount-riser-surron|segway-x260':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026).',u:[]},
   'chargedcycleworks-ebmx-extended-swingarm|segway-x160':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/ebmx-extended-swingarm',u:['https://chargedcycleworks.com/products/ebmx-extended-swingarm']},
   'chargedcycleworks-ebmx-extended-swingarm|segway-x260':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/ebmx-extended-swingarm',u:['https://chargedcycleworks.com/products/ebmx-extended-swingarm']},
   'chargedcycleworks-bik-dual-bore-rear-brake-kit|talaria-xxx':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/bik-dual-bore-rear-brake-kit',u:['https://chargedcycleworks.com/products/bik-dual-bore-rear-brake-kit']},
@@ -25034,8 +25033,8 @@ Object.assign(FITMENT, {
   'chargedcycleworks-titanium-rear-axle-for-surron-light-bee|segway-x260':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/titanium-rear-axle-for-surron-light-bee',u:['https://chargedcycleworks.com/products/titanium-rear-axle-for-surron-light-bee']},
   'chargedcycleworks-gritshift-belt-change-multi-tool|segway-x160':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/gritshift-belt-change-multi-tool',u:['https://chargedcycleworks.com/products/gritshift-belt-change-multi-tool']},
   'chargedcycleworks-gritshift-belt-change-multi-tool|segway-x260':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/gritshift-belt-change-multi-tool',u:['https://chargedcycleworks.com/products/gritshift-belt-change-multi-tool']},
-  'chargedcycleworks-prickly-4340-steel-jackshaft-bolt-surron|segway-x160':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/prickly-4340-steel-jackshaft-bolt-surron',u:['https://chargedcycleworks.com/products/prickly-4340-steel-jackshaft-bolt-surron']},
-  'chargedcycleworks-prickly-4340-steel-jackshaft-bolt-surron|segway-x260':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/prickly-4340-steel-jackshaft-bolt-surron',u:['https://chargedcycleworks.com/products/prickly-4340-steel-jackshaft-bolt-surron']},
+  'chargedcycleworks-prickly-4340-steel-jackshaft-bolt-surron|segway-x160':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026).',u:[]},
+  'chargedcycleworks-prickly-4340-steel-jackshaft-bolt-surron|segway-x260':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026).',u:[]},
   'chargedcycleworks-titanium-nut-rear-axle|talaria-xxx':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/titanium-nut-rear-axle',u:['https://chargedcycleworks.com/products/titanium-nut-rear-axle']},
   'chargedcycleworks-quick-release-pin-assembly-m6x40mm-talaria-xxx-x3|talaria-xxx':{s:'confirmed_direct_fit',n:'CCW title names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/quick-release-pin-assembly-m6x40mm-talaria-xxx-x3',u:['https://chargedcycleworks.com/products/quick-release-pin-assembly-m6x40mm-talaria-xxx-x3']},
   'chargedcycleworks-surron-light-bee-oem-rear-shock-triangle-need-bearing|segway-x160':{s:'confirmed_direct_fit',n:'CCW fitment text names the exact model (CCW/seller fitment research, checked Nov 22, 2026). Live URL https://chargedcycleworks.com/products/surron-light-bee-oem-rear-shock-triangle-need-bearing',u:['https://chargedcycleworks.com/products/surron-light-bee-oem-rear-shock-triangle-need-bearing']},
