@@ -1,7 +1,7 @@
 """Generate static crawlable pages from the app data. Run: python scripts/seo_extract.py /tmp/seo.json && python scripts/build_seo.py /tmp/seo.json"""
 import json,sys,os,html,shutil,urllib.parse,re,glob as _glob
 D=json.load(open(sys.argv[1])); ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE='https://ebikepartspicker.net'; V='4.17.70'; IMGV='4.5.0'; TODAY='2026-12-22'; STOCK_CHECKED='Dec 21, 2026'
+BASE='https://ebikepartspicker.net'; V='4.17.71'; IMGV='4.5.0'; TODAY='2026-12-22'; STOCK_CHECKED='Dec 21, 2026'
 # PWA service-worker registration snippet (plain string, NOT an f-string:
 # its braces would break the page() f-string below).
 SWREG="<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>"
@@ -214,6 +214,95 @@ for g in D['guides']: guides_by_bike.setdefault(g['bike'],[]).append(g)
 power_bikes={pw['bike'] for pw in D['power']}
 seo_bikes=[b for b in D['bikes'] if len(b['parts'])>=3 or os.path.exists(os.path.join(ROOT,'bikes',b['id'],'index.html'))]
 # bike pages
+BIKE_GUIDES=[
+ {'bike':'bonnell-805rx','slug':'bonnell-805rx-upgrades',
+  'title':'Best Upgrades for the Bonnell 805 RX: Fit-Checked | eBikePartsPicker',
+  'desc':'Best upgrades for the Bonnell 805 RX: EBMX controller, Sirris springs, supermoto wheels, chain conversion, levers and guards. Confirmed fits, checked prices.',
+  'specs':[('Peak power','42 kW (56 hp)'),('Rear wheel torque','805 Nm'),('Weight','218 lb'),('Suspension','Sirris F43 fork and R46 shock, 245 mm travel'),('Wheels','21 in front / 18 in rear'),('Drivetrain','Belt primary drive standard; optional 520 chain kit')],
+  'spec_src':'https://ridebonnell.com/products/805',
+  'sections':[
+   ('Power and controller',[
+     ('controller','ebmx-x-9000-v3','Aftermarket controller kit. The listing describes the full kit as the controller plus a plug-and-play harness and mount kit, heatsink, SW102T display, thumb throttle and Bluetooth module, and says a bike-specific kit is required.')]),
+   ('Suspension',[
+     ('fork','fork-sirris-f43-fork-spring-single','Replacement spring for the stock Sirris F43 fork, sold individually. Charged Cycle Works lists it in its Bonnell 805 Upgrades collection.'),
+     ('shock','shock-sirris-r46-rear-shock-spring','Replacement spring for the stock Sirris R46 rear shock. Charged Cycle Works lists spring rates from 75 to 115 N/mm and gives 105 N/mm as the stock spring.')]),
+   ('Wheels and tires',[
+     ('wheels','wheels-bonnell-805-rx-17-17-supermoto-wheel-set','Bonnell 17"/17" supermoto wheel set listed for the Bonnell 805.'),
+     ('tires','tire-nuetech-nitro-mousse-foam-tube-for-surron-segway-talaria','Foam tube insert listed in Charged Cycle Works\' Bonnell 805 Upgrades collection, in 21 in and 18 in sizes.'),
+     ('tires','tire-warp9-titanium-pro-rim-lock','Titanium rim lock listed for the Bonnell 805 RX.')]),
+   ('Drivetrain',[
+     ('drivetrain','drivetrain-bonnell-805-rx-520-primary-chain-conversion-kit','Bonnell\'s own kit to swap the standard belt primary drive to a 520 chain. Charged Cycle Works notes that chain drive conversion kits increase friction, noise and heat.'),
+     ('drivetrain','drivetrain-renthal-sprocket-bonnell-805-902','Blue anodized 7075-T6 rear sprocket for 520 chain, sizes 48-52T. Charged Cycle Works lists 52T as stock on the 805 RX.'),
+     ('drivetrain','drivetrain-renthal-twinring-sprocket-bonnell-805-902','Renthal TwinRing rear sprocket listed for the Bonnell 805/902.'),
+     ('drivetrain','drivetrain-dirt-tricks-zirconium-rear-sprocket-stark-varg','Dirt Tricks rear sprocket listed as compatible with the Bonnell 805 and 902, 520 chain.')]),
+   ('Brakes',[
+     ('brakes','brakes-warp9-folding-lever','Folding brake lever sold per side; the left lever includes a parking brake.'),
+     ('brakes','brakes-asv-f4-type2-lever-set','Blue anodized F4 Type 2 front and rear lever set. Charged Cycle Works lists Bonnell 805 fitment and says it mounts to the stock master cylinders.')]),
+   ('Cockpit and protection',[
+     ('handlebar','handlebar-bonnell-805-rx-high-bend-handlebar','Bonnell bend handlebar offered in high and low bends.'),
+     ('cockpit','cockpit-warp9-e-moto-handguards','Warp9 handguards listed in Charged Cycle Works\' Bonnell 805 Upgrades collection.'),
+     ('cockpit','cockpit-acerbis-x-ultimate-handguards','Acerbis handguards listed in Charged Cycle Works\' Bonnell 805 Upgrades collection.'),
+     ('cockpit','cockpit-acerbis-x-factory-handguards','Acerbis handguards listed in Charged Cycle Works\' Bonnell 805 Upgrades collection.'),
+     ('guards','guards-bonnell-805-rx-welded-bashguard','Bonnell welded bashguard listed for the Bonnell 805.'),
+     ('guards','guards-bonnell-805-rx-bash-guard','Bonnell 805 bash guard.')]),
+   ('Looks and hardware',[
+     ('plastics','plastics-outlaw','Graphics wrap listed for Stark or Bonnell. Seven other wrap designs for Stark or Bonnell are on the bike page.'),
+     ('titanium','titanium-bonnell-805-rx-titanium-bolt-kit','Bonnell titanium bolt kit listed for the Bonnell 805.'),
+     ('electrical','electrical-bonnell-805-rx-large-display','Bonnell large display listed for the Bonnell 805.')]),
+  ]},
+ # v4.17.67: Sur-Ron Ultra Bee (catalog bike 'ultrabee' = 24.5kW). Only confirmed direct fits for that exact bike.
+ {'bike':'ultrabee','slug':'ultrabee-upgrades','short':'Sur-Ron Ultra Bee',
+  'title':'Best Upgrades for the Sur-Ron Ultra Bee | eBikePartsPicker',
+  'desc':'Best upgrades for the Sur-Ron Ultra Bee: EBMX controller, motors, 80V battery, forks, shocks, 18/21 and 17/17 wheels, brakes and pegs. Confirmed fits.',
+  'specs':[('Peak power','24.5 kW'),('Weight','195 lb'),('Wheels','19 in front / 18 in rear')],
+  'spec_src':'https://96powerparts.com/en/products/sur-ron-ultra-bee-stock-l3e-24-5kw-2026-wheelie-control-traction-control-239.html',
+  'spec_src_name':'retailer listing',
+  'setup':('Check fitment for your model year','Our catalog lists the Ultra Bee as two bikes, the 24.5kW and the 21kW, and fitment is confirmed separately for each. This guide covers the 24.5kW. If you ride the 21kW, check the <a href="/bikes/ultrabee-21kw/">Sur-Ron Ultra Bee 21kW parts page</a> before ordering.'),
+  'sections':[
+   ('Power, controller and battery',[
+     ('controller','ebmx-x-9000-v3','Aftermarket controller kit. The listing describes the full kit as the controller plus a plug-and-play harness and mount kit, heatsink, SW102T display, thumb throttle and Bluetooth module, and says a bike-specific kit is required and V2 wiring harnesses do not fit V3.'),
+     ('controller','chargedcycleworks-ebmx-x-9000-v3-controller-race-harness-for-ultra-bee','EBMX X-9000-V3 race harness listed for the Ultra Bee.'),
+     ('motor','ventus-ryuga-81kw','Ventus Ryuga motor. The catalog notes say it is direct plug-and-play for the Ultra Bee and requires the VTB AETOS V9600 controller for 81+ kW.'),
+     ('motor','torp-tm40-pro','TORP TM40 Pro motor. The catalog notes list 50 kW peak and say a full bike upgrade (chain, sprocket, belt, brakes, high-discharge battery) is required.'),
+     ('motor','sotion-fw01','Sotion FW01 motor. The catalog notes list 26 kW peak.'),
+     ('batteries','chargedcycleworks-ultra-bee-80v-76ah-battery-lid-charger-bundle-ewatt','eWatt 80V 76Ah battery bundle for the Ultra Bee, listed with lid and charger.')]),
+   ('Suspension',[
+     ('fork','sirris-f43-ultra-bee','Sirris F43 fork for the Ultra Bee. The catalog notes list 246 mm travel and plug-and-play fit with the headset bearing pre-installed.'),
+     ('fork','rfloxa-ultra43','RFLOXA Ultra43 fork. The catalog notes list 251 mm travel and 43 mm tubes, with spring weight chosen for rider weight at checkout.'),
+     ('fork','pure-traxion','PURE Racing TRAXION fork. The catalog notes list 260 mm travel and dual closed cartridges, and say stanchion guards are not included (reuse the stock Ultra Bee guards).'),
+     ('fork','ext-ferro','EXT Ferro E-MX fork; the Ultra Bee tune is picked at checkout.'),
+     ('shock','sirris-r46-ultrabee','Sirris R46 rear shock for the Ultra Bee. The listing says it bolts directly onto a stock Ultra Bee and highly recommends the Sirris rear triangle for guaranteed fitment.'),
+     ('shock','rfloxa-raf55rv-ultrabee','RFloXa RAF55RV rear shock for the Ultra Bee, offered in 450, 550 and 650 lb spring variants.'),
+     ('shock','chargedcycleworks-ext-rea-mx-rear-shock-for-surron-ultra-bee','EXT Rea MX rear shock listed for the Ultra Bee.'),
+     ('linkage','chargedcycleworks-sirris-triangle-for-r46-shock-on-surron-ultra-bee-1','Sirris rear triangle listed for the R46 shock on the Ultra Bee.')]),
+   ('Wheels and tires',[
+     ('wheels','ion-18-21-ultrabee','ION 18/21" wheelset for the Ultra Bee. The listing says it fits the Ultra Bee 2023-2026 and reuses the stock rotors and sprocket.'),
+     ('wheels','charged-21-front-wheel-ultrabee','Single 21" front wheel upgrade for the Ultra Bee, sold by brand with optional tire.'),
+     ('wheels','chargedcycleworks-ion-17-17-supermoto-street-wheelset-for-surron-ultra-bee','ION 17/17" supermoto/street wheelset listed for the Ultra Bee.'),
+     ('wheels','chargedcycleworks-warp9-titanium-front-axle-surron-ultra-bee','Warp9 titanium front axle listed for the Ultra Bee.'),
+     ('tires','tire-irc-ve33-ccw','IRC VE33 rear tire (100/100-18) for hard terrain.'),
+     ('tires','chargedcycleworks-shinko-777-cruiser-hd-front-100-90-19','Shinko 777 front tire, 100/90-19, listed for the Ultra Bee.')]),
+   ('Drivetrain',[
+     ('drivetrain','chargedcycleworks-dirtybike-420-gold-series-primary-belt-to-chain-conversion-kit-sealed-x-ring-surron-lbx','DirtyBike 420 primary belt-to-chain conversion kit, listed by Charged Cycle Works for the Ultra Bee.'),
+     ('drivetrain','chargedcycleworks-heavy-hitter-520-ultra-bee-sprocket','Heavy Hitter 520 rear sprocket listed for the Ultra Bee.'),
+     ('drivetrain','chargedcycleworks-kke-rear-53t-aluminum-sprocket-for-surron-ultra-bee-electric-bike-collective','KKE 53T aluminum rear sprocket listed for the Ultra Bee.')]),
+   ('Brakes',[
+     ('brakes','chargedcycleworks-300mm-rotor-and-caliper-bracket-for-surron-ultra-bee','Warp9 300 mm rotor and caliper bracket listed for the Ultra Bee.'),
+     ('brakes','warp9-260mm-bracket-ultrabee','Warp9 260 mm front brake bracket. The listing says it is for OEM Ultra Bee forks only and replaces the OEM 240 mm bracket.'),
+     ('brakes','chargedcycleworks-ultra-bee-competition-folder-lever-set','ZAP Competition folding lever set, listed by Charged Cycle Works for the Ultra Bee.'),
+     ('brakes','chargedcycleworks-warp9-ultra-bee-brake-lever','Warp9 brake lever listed for the Ultra Bee.')]),
+   ('Cockpit, pegs and protection',[
+     ('handlebar','chargedcycleworks-kke-ultra-bee-steering-stabilizer','Steering stabilizer listed for the Ultra Bee.'),
+     ('pegs','chargedcycleworks-surron-ultra-bee-foot-pegs','Warp9 Elite foot pegs listed for the Ultra Bee.'),
+     ('pegs','chargedcycleworks-kyvex-billet-wide-foot-pegs-ultra-bee-compatible','KyVex billet wide foot pegs listed for the Ultra Bee.'),
+     ('guards','chargedcycleworks-uhmw-skid-plate-by-sxs-for-surron-segway','SXS UHMW skid plate, listed by Charged Cycle Works for the Ultra Bee.'),
+     ('swingarm','chargedcycleworks-kyvex-billet-swingarm-compatible-w-surron-ultra-bee','KyVex billet swingarm listed for the Ultra Bee.')]),
+   ('Looks and hardware',[
+     ('plastics','plastics-ultrabee-graphics','Pre-designed Ultra Bee graphics kit for the plastics. The listing says it covers the rear fender, side fenders and battery-lid plastics.'),
+     ('titanium','ti-full-kit-ultrabee','Titanium Surron full-body bolt kit for the Ultra Bee, 113 pieces or 133 with the fork kit.'),
+     ('seats','chargedcycleworks-thrill-seekers-seat-cover-for-surron-ultra-bee','Thrill Seekers seat cover listed for the Ultra Bee.')]),
+  ]},
+]
 for b in seo_bikes:
   bid=b['id']; parts=b['parts']; cats=[]
   for c in D['cats']:
@@ -235,7 +324,7 @@ for b in seo_bikes:
   bikebuy=bike_buy_html(bid, b['name'])
   faqh,faqld=G.bike_faq(b,D,ROOT,BUY_URLS,bike_price,{c['id']:c['name'] for c in D['cats']},lambda d: os.path.isdir(os.path.join(ROOT,'compare',d)),BASE)
   gl=''.join(f'<li><a href="/guides/{bid}-{g["tier"]}/">{e(b["name"])} {e(TIER.get(g["tier"],g["tier"]))} build</a></li>' for g in guides_by_bike.get(bid,[]))
-  extra=(f'<h2>Build guides</h2><ul class="seo-links">{gl}</ul>' if gl else '')+(f'<p><a href="/power/#{bid}">Power upgrades for the {e(b["name"])}</a></p>' if bid in power_bikes else '')+(f'<p><a href="/guides/bonnell-805rx-upgrades/">Best upgrades for the {e(b["name"])}: guide</a></p>' if bid=='bonnell-805rx' else '')+('<p><a href="/guides/">All build guides</a></p>')
+  extra=(f'<h2>Build guides</h2><ul class="seo-links">{gl}</ul>' if gl else '')+(f'<p><a href="/power/#{bid}">Power upgrades for the {e(b["name"])}</a></p>' if bid in power_bikes else '')+''.join(f'<p><a href="/guides/{_bg["slug"]}/">Best upgrades for the {e(b["name"])}: guide</a></p>' for _bg in BIKE_GUIDES if _bg['bike']==bid)
   toc=' '.join(f'<a href="#{c["id"]}">{e(c["name"])}</a>' for c,_ in cats)
   secs=''.join(f'<section id="{c["id"]}" class="bk-sec" style="--n:{len(ps)}"><h2>{e(c["name"])} for the {e(b["name"])}</h2><ul class="sp-list" data-ux-fitlist>{"".join(partrow(p,bid) for p in ps)}</ul></section>' for c,ps in cats)
   body=f"""<h1>{e(b['name'])} upgrades &amp; parts</h1>
@@ -428,43 +517,6 @@ open(os.path.join(ROOT,'search-index.json'),'w').write(json.dumps(SI,separators=
 # Generated here so the page, its prices/stock and its sitemap entry survive every regen.
 # Only parts that are confirmed direct fits for the exact bike (snapshot fit == 'confirmed',
 # which requires a confirmed_direct_fit FITMENT entry), in stock, with a real photo and a part page.
-BIKE_GUIDES=[
- {'bike':'bonnell-805rx','slug':'bonnell-805rx-upgrades',
-  'title':'Best Upgrades for the Bonnell 805 RX: Fit-Checked | eBikePartsPicker',
-  'desc':'Best upgrades for the Bonnell 805 RX: EBMX controller, Sirris springs, supermoto wheels, chain conversion, levers and guards. Confirmed fits, checked prices.',
-  'specs':[('Peak power','42 kW (56 hp)'),('Rear wheel torque','805 Nm'),('Weight','218 lb'),('Suspension','Sirris F43 fork and R46 shock, 245 mm travel'),('Wheels','21 in front / 18 in rear'),('Drivetrain','Belt primary drive standard; optional 520 chain kit')],
-  'spec_src':'https://ridebonnell.com/products/805',
-  'sections':[
-   ('Power and controller',[
-     ('controller','ebmx-x-9000-v3','Aftermarket controller kit. The listing describes the full kit as the controller plus a plug-and-play harness and mount kit, heatsink, SW102T display, thumb throttle and Bluetooth module, and says a bike-specific kit is required.')]),
-   ('Suspension',[
-     ('fork','fork-sirris-f43-fork-spring-single','Replacement spring for the stock Sirris F43 fork, sold individually. Charged Cycle Works lists it in its Bonnell 805 Upgrades collection.'),
-     ('shock','shock-sirris-r46-rear-shock-spring','Replacement spring for the stock Sirris R46 rear shock. Charged Cycle Works lists spring rates from 75 to 115 N/mm and gives 105 N/mm as the stock spring.')]),
-   ('Wheels and tires',[
-     ('wheels','wheels-bonnell-805-rx-17-17-supermoto-wheel-set','Bonnell 17"/17" supermoto wheel set listed for the Bonnell 805.'),
-     ('tires','tire-nuetech-nitro-mousse-foam-tube-for-surron-segway-talaria','Foam tube insert listed in Charged Cycle Works\' Bonnell 805 Upgrades collection, in 21 in and 18 in sizes.'),
-     ('tires','tire-warp9-titanium-pro-rim-lock','Titanium rim lock listed for the Bonnell 805 RX.')]),
-   ('Drivetrain',[
-     ('drivetrain','drivetrain-bonnell-805-rx-520-primary-chain-conversion-kit','Bonnell\'s own kit to swap the standard belt primary drive to a 520 chain. Charged Cycle Works notes that chain drive conversion kits increase friction, noise and heat.'),
-     ('drivetrain','drivetrain-renthal-sprocket-bonnell-805-902','Blue anodized 7075-T6 rear sprocket for 520 chain, sizes 48-52T. Charged Cycle Works lists 52T as stock on the 805 RX.'),
-     ('drivetrain','drivetrain-renthal-twinring-sprocket-bonnell-805-902','Renthal TwinRing rear sprocket listed for the Bonnell 805/902.'),
-     ('drivetrain','drivetrain-dirt-tricks-zirconium-rear-sprocket-stark-varg','Dirt Tricks rear sprocket listed as compatible with the Bonnell 805 and 902, 520 chain.')]),
-   ('Brakes',[
-     ('brakes','brakes-warp9-folding-lever','Folding brake lever sold per side; the left lever includes a parking brake.'),
-     ('brakes','brakes-asv-f4-type2-lever-set','Blue anodized F4 Type 2 front and rear lever set. Charged Cycle Works lists Bonnell 805 fitment and says it mounts to the stock master cylinders.')]),
-   ('Cockpit and protection',[
-     ('handlebar','handlebar-bonnell-805-rx-high-bend-handlebar','Bonnell bend handlebar offered in high and low bends.'),
-     ('cockpit','cockpit-warp9-e-moto-handguards','Warp9 handguards listed in Charged Cycle Works\' Bonnell 805 Upgrades collection.'),
-     ('cockpit','cockpit-acerbis-x-ultimate-handguards','Acerbis handguards listed in Charged Cycle Works\' Bonnell 805 Upgrades collection.'),
-     ('cockpit','cockpit-acerbis-x-factory-handguards','Acerbis handguards listed in Charged Cycle Works\' Bonnell 805 Upgrades collection.'),
-     ('guards','guards-bonnell-805-rx-welded-bashguard','Bonnell welded bashguard listed for the Bonnell 805.'),
-     ('guards','guards-bonnell-805-rx-bash-guard','Bonnell 805 bash guard.')]),
-   ('Looks and hardware',[
-     ('plastics','plastics-outlaw','Graphics wrap listed for Stark or Bonnell. Seven other wrap designs for Stark or Bonnell are on the bike page.'),
-     ('titanium','titanium-bonnell-805-rx-titanium-bolt-kit','Bonnell titanium bolt kit listed for the Bonnell 805.'),
-     ('electrical','electrical-bonnell-805-rx-large-display','Bonnell large display listed for the Bonnell 805.')]),
-  ]},
-]
 SNAPOPT={(c['id'],o['pid']):o for c in SNAP['cats'] for o in c['opts']}
 CATNAME={c['id']:c['name'] for c in SNAP['cats']}
 for bg in BIKE_GUIDES:
@@ -488,12 +540,12 @@ for bg in BIKE_GUIDES:
     if rows: secs+=f'<h2>{e(h)}</h2><ul class="sp-list">{rows}</ul>'
   specs=''.join(f'<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in bg['specs'])
   body=(f'<h1>Best upgrades for the {e(b["name"])}</h1>'
-    f'<p class="seo-lede">Looking for the best upgrades for your Bonnell 805 RX? Every part below is a confirmed direct fit for the {e(b["name"])}: the seller or manufacturer listing names this exact bike. Each one is in stock with a real product photo, and every price was checked on the retailer\u2019s page (stock last checked {e(STOCK_CHECKED)}). Our catalog has {nconf} confirmed-fit {e(b["name"])} parts in total, including OEM replacement parts; this guide picks out the upgrades.</p>'
+    f'<p class="seo-lede">Looking for the best upgrades for your {e(bg.get("short",b["name"]))}? Every part below is a confirmed direct fit for the {e(b["name"])}: the seller or manufacturer listing names this exact bike. Each one is in stock with a real product photo, and every price was checked on the retailer\u2019s page (stock last checked {e(STOCK_CHECKED)}). Our catalog has {nconf} confirmed-fit {e(b["name"])} parts in total, including OEM replacement parts; this guide picks out the upgrades.</p>'
     f'<figure class="seo-hero"><img src="/img/bikes/{bid}-800.webp?v={IMGV}" srcset="/img/bikes/{bid}-800.webp?v={IMGV} 800w, /img/bikes/{bid}.webp?v={IMGV} 1600w" sizes="(max-width: 900px) 100vw, 720px" fetchpriority="high" decoding="async" alt="{e(b["name"])} electric dirt bike" width="800" height="500"></figure>'
     f'<p class="seo-cta"><a class="cta" href="{e(builder(bid))}">Open the {e(b["name"])} in the builder</a> <a href="/bikes/{bid}/">All {nconf} confirmed {e(b["name"])} parts</a></p>'
     f'<h2>{e(b["name"])} stock specs</h2><dl class="seo-specs">{specs}</dl>'
-    f'<p class="sp-chk">Specs from <a href="{e(bg["spec_src"])}" rel="noopener" target="_blank">Bonnell</a>; price {e(bike_price(b))}.</p>'
-    f'<h2>Start with setup before buying parts</h2><p>The stock Sirris suspension is fully adjustable for compression, rebound and preload, and Sirris publishes a setup chart by rider weight in its Bonnell owner\u2019s guide. Setting sag and clickers for your weight costs nothing. If the fork or shock still feels too soft or too stiff for your weight, the Sirris spring swaps below are the next step.</p>'
+    f'<p class="sp-chk">Specs from <a href="{e(bg["spec_src"])}" rel="noopener" target="_blank">{e(bg.get("spec_src_name","Bonnell"))}</a>; price {e(bike_price(b))}.</p>'
+    + (f'<h2>{bg["setup"][0]}</h2><p>{bg["setup"][1]}</p>' if 'setup' in bg else f'<h2>Start with setup before buying parts</h2><p>The stock Sirris suspension is fully adjustable for compression, rebound and preload, and Sirris publishes a setup chart by rider weight in its Bonnell owner\u2019s guide. Setting sag and clickers for your weight costs nothing. If the fork or shock still feels too soft or too stiff for your weight, the Sirris spring swaps below are the next step.</p>')
     + secs +
     f'<h2>Build your {e(b["name"])}</h2><p>Use the <a href="{e(builder(bid))}">{e(b["name"])} builder</a> to add parts and see your build total, or browse <a href="/bikes/{bid}/">every confirmed {e(b["name"])} part</a>, including replacement parts. <a href="/fitment-methodology">How we confirm fitment</a>.</p>')
   art={"@context":"https://schema.org","@type":"Article","headline":f"Best upgrades for the {b['name']}","mainEntityOfPage":BASE+path,"image":BASE+f"/img/og/{bid}.jpg","dateModified":TODAY}
