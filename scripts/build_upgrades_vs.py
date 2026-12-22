@@ -28,6 +28,40 @@ e=lambda s: html.escape(str(s if s is not None else ''),quote=True)
 money=lambda p: '${:,.0f}'.format(p) if p is not None else 'Not verified'
 UP=['lightbee','ss20','mx4','ultrabee','ss30','mx5','sr','ventus-plus','komodo']
 VS=[('lightbee','mx4'),('ultrabee','mx5'),('lightbee','ss20'),('sr','ultrabee'),('ultrabee','ss30'),('mx5','ss30'),('lightbee','sr'),('ss20','mx4'),('ultrabee','komodo'),('ventus-plus','ultrabee'),('storm-bee','ultrabee'),('mx4','ss30')]
+# v4.17.68: extra compare pairs, picked automatically from real catalog data only.
+# A bike qualifies only if it has a real price, peak kW, weight and wheel sizes, a real photo, an indexable bike page
+# and at least 10 fit-checked catalog parts. Pairs must be the same wheel tier (mini front <=17in vs dirt bike),
+# the same or an adjacent size class, and close in peak kW (<=1.6x) and price (<=1.5x). Each qualifying bike is paired
+# with its 3 closest qualifying bikes (kW, price, weight distance); existing pairs and reverse duplicates are skipped.
+import math,itertools
+_ORDER={b['id']:i for i,b in enumerate(D['bikes'])}
+def _nparts(bid): return sum(1 for c in D['cats'] for o in c['opts'] if o['fit'].get(bid) in('confirmed','requires_mod') and o['prices'])
+def _wheels(bid): return BJ.get(bid,{}).get('stock_specs',{})
+def _qualifies(bid):
+  b=BK[bid]; s=_wheels(bid); bp=f'{R}/bikes/{bid}/index.html'
+  if not all([b.get('price'),b.get('kw'),b.get('weight'),s.get('front_wheel_in'),s.get('rear_wheel_in')]): return False
+  if not os.path.exists(f'{R}/img/bikes/{bid}-800.webp') or not os.path.exists(bp): return False
+  if 'noindex' in open(bp).read(): return False
+  return _nparts(bid)>=10
+def extra_pairs():
+  E=[b['id'] for b in D['bikes'] if _qualifies(b['id'])]
+  tier=lambda b:'mini' if _wheels(b)['front_wheel_in']<=17 else 'dirt'
+  SZ={'light':0,'mid':1,'full':2}; ex={frozenset(x) for x in VS}
+  dist=lambda a,c: sum(math.log(BK[a][k]/BK[c][k])**2 for k in ('kw','price','weight'))
+  cand={}
+  for a,c in itertools.combinations(E,2):
+    A,C=BK[a],BK[c]
+    if tier(a)!=tier(c) or abs(SZ.get(A.get('size'),9)-SZ.get(C.get('size'),-9))>1: continue
+    if max(A['kw'],C['kw'])/min(A['kw'],C['kw'])>1.6 or max(A['price'],C['price'])/min(A['price'],C['price'])>1.5: continue
+    cand[(a,c)]=dist(a,c)
+  sel=set()
+  for b in E: sel.update(sorted([p for p in cand if b in p],key=lambda p:(cand[p],p))[:3])
+  out=[]
+  for a,c in sel:
+    if frozenset((a,c)) in ex: continue
+    x,y=sorted((a,c),key=lambda b:_ORDER[b]); out.append((x,y))
+  return sorted(out,key=lambda p:(_ORDER[p[0]],_ORDER[p[1]]))
+VS_BASE=list(VS); VS=VS+extra_pairs()
 GOAL={'motor':'Power','controllers':'Power','controller':'Power','batteries':'Power','battery':'Power',
  'forks':'Suspension','fork':'Suspension','shocks':'Suspension','shock':'Suspension','linkage':'Suspension',
  'brakes':'Brakes','tires':'Wheels & tires','wheels':'Wheels & tires'}
@@ -55,7 +89,7 @@ def head(title,desc,path,img):
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="eBikePartsPicker">
-<link rel="stylesheet" href="/styles.css?v=4.17.71">
+<link rel="stylesheet" href="/styles.css?v=4.17.72">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap">
@@ -68,7 +102,7 @@ FOOT='''<p class="seo-fine">Prices were checked on the retailer’s page on the 
 <footer class="sitefoot tp-foot"><nav class="tp-nav"><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms of use</a><a href="/affiliate-disclosure">Affiliate disclosure</a><a href="/fitment-methodology">Fitment methodology</a><a href="/report-a-part">Report a part</a></nav></footer>
 <script src="/track.js?v=1" defer></script>
 <script src="/view.js?v=1" defer></script>
-<script src="/ux.js?v=4.17.71" defer></script>
+<script src="/ux.js?v=4.17.72" defer></script>
 <!-- PWA install banner off for now (Josh, Nov 17). Manifest + service worker stay so it can come back later. Suppress the browser native prompt; do not call prompt(). -->
 <script>window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();});</script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>
@@ -132,3 +166,16 @@ _lm=_re.search(r'<lastmod>([^<]+)</lastmod>',sm); _lm=f'<lastmod>{_lm.group(1)}<
 add=''.join(f'  <url><loc>{BASE}{p}</loc>{_lm}</url>\n' for p in pages if f'<loc>{BASE}{p}</loc>' not in sm)
 open(R+'/sitemap.xml','w').write(sm.replace('</urlset>',add+'</urlset>'))
 print(len(pages),'pages')
+
+# v4.17.68: internal links. Every bike page gets a "Compare" list of the compare pages that include that bike
+# (build_seo.py rewrites bike pages, so this runs after it). Existing links are not duplicated.
+for bid in BK:
+  cs=[(a,c) for a,c in VS if bid in (a,c)]
+  f=f'{R}/bikes/{bid}/index.html'
+  if not cs or not os.path.exists(f): continue
+  s=open(f).read()
+  cs=[(a,c) for a,c in cs if f'href="/compare/{a}-vs-{c}/"' not in s]
+  if not cs or '<p class="seo-fine">' not in s: continue
+  s=s.replace('<p class="seo-fine">','<h2>Compare</h2><ul>'+''.join(f'<li><a href="/compare/{a}-vs-{c}/">{e(BK[a]["name"])} vs {e(BK[c]["name"])}</a></li>' for a,c in cs)+'</ul><p class="seo-fine">',1)
+  open(f,'w').write(s)
+print(len(VS)-len(VS_BASE),'new compare pairs:',', '.join(f'{a}-vs-{c}' for a,c in VS[len(VS_BASE):]))
