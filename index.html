@@ -22,9 +22,9 @@
 <meta name="twitter:title" content="eBikePartsPicker — E-Moto Parts Builder">
 <meta name="twitter:description" content="Build your e-moto part by part. Compare real parts, prices, weight and power in one place.">
 <meta name="twitter:image" content="https://ebikepartspicker.net/img/bikes/og-ventus-plus.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 2 4 14h6l-1 8 9-12h-6l1-8z' fill='%23c8f04a'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 2 4 14h6l-1 8 9-12h-6l1-8z' fill='%23ff5a1f'/%3E%3C/svg%3E">
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#0b0d10">
+<meta name="theme-color" content="#0a0c10">
 <link rel="apple-touch-icon" href="/img/icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -48,41 +48,84 @@
   });
 })();
 </script>
-<link rel="stylesheet" href="styles.css?v=4.17.74">
+<link rel="stylesheet" href="styles.css?v=4.17.75">
 <link rel="stylesheet" href="motion.css?v=6.0.3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
 </head>
 <body>
 <div id="polishProgress" aria-hidden="true"></div>
 
 <!-- START PAGE -->
 <div id="start" class="start">
-  <div class="ux-strip"><a class="logo ux-logo" href="/" aria-label="eBikePartsPicker home"><span class="logo-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" fill="currentColor"/></svg></span><span class="wordmark">ebikepartspicker</span></a><div class="ux-tools"><button type="button" class="ux-sbtn" data-ux-search aria-label="Search parts, bikes and categories"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ux-sbtn-t">Search</span><kbd>/</kbd></button><button type="button" class="ux-bike" data-ux-bike><span class="ux-bike-t">Pick your bike</span></button></div></div>
-  <div class="eyebrow">The e-moto parts builder</div>
-  <h1 class="display">Build your e-moto, <span>part by part.</span></h1>
-  <p class="tagline">Real parts, real prices, real fitment. Free, no sign-up.</p>
-  <p class="home-intro">eBikePartsPicker is a free e-moto parts builder. It covers 52 bikes and 2,617 aftermarket parts in 23 categories. Every part has a fit status — Confirmed, Likely, Needs mod, Doesn’t fit, or Unknown — with a source. <a href="/fitment-methodology">How fitment is confirmed</a>. Stock was last checked <span id="homeCheckedDate">Dec 23, 2026</span>. Prices are estimates — verify price, stock and fitment with the seller before you buy.</p>
-    <div class="start-cta-row">
-    <span class="havebike">Already have a bike?</span>
-    <div class="combobox start-combo">
-      <input id="startBikeInput" type="text" placeholder="Type your bike…" autocomplete="off" aria-label="Type to find your bike">
-      <div class="combo-list" id="startBikeList" hidden></div>
+  <header class="ux-strip"><a class="logo ux-logo" href="/" aria-label="eBikePartsPicker home"><span class="logo-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" fill="currentColor"/></svg></span><span class="wordmark">ebikepartspicker</span></a><nav class="ux-nav" aria-label="Primary"><a href="/bikes/">Bikes</a><a href="/parts/">Parts</a><a href="/compare/">Compare</a><a href="/power/">Power</a><a href="/upcoming/">Upcoming</a></nav><div class="ux-tools"><button type="button" class="ux-sbtn" data-ux-search aria-label="Search parts, bikes and categories"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ux-sbtn-t">Search</span><kbd>/</kbd></button><button type="button" class="ux-bike" data-ux-bike><span class="ux-bike-t">My bike</span></button></div></header>
+  <section class="v2-hero" aria-label="Start building">
+    <div class="v2-hero-copy">
+      <div class="eyebrow">52 E-Motos · 2,617 Verified Parts</div>
+      <h1 class="display">Build your e-moto. <span class="hl">Zero guesswork.</span></h1>
+      <p class="tagline">Pick your bike, compare real aftermarket upgrades with confirmed fitment, and see live total price, weight, and power.</p>
+      <div class="start-cta-row">
+        <span class="havebike">Your bike</span>
+        <div class="combobox start-combo">
+          <input id="startBikeInput" type="text" placeholder="Search 52 e-motos (Ultra Bee, Light Bee, Bonnell)…" autocomplete="off" aria-label="Type to find your bike">
+          <div class="combo-list" id="startBikeList" hidden></div>
+        </div>
+        <button id="btnStart" class="cta">Start building</button>
+      </div>
+      <div class="v2-quickbikes" aria-label="Popular bike shortcuts">
+        <span class="v2-qb-lbl">Popular:</span>
+        <a href="/bikes/ultrabee/">Ultra Bee 24.5kW</a>
+        <a href="/bikes/lightbee/">Light Bee X</a>
+        <a href="/bikes/bonnell-805rx/">Bonnell 805 RX</a>
+        <a href="/bikes/sr/">E Ride Pro SR</a>
+        <a href="/bikes/komodo/">Talaria Komodo</a>
+      </div>
+      <div class="newhere">
+        <button id="btnQuiz" class="quizlink">Shopping your first e-moto? <span>Take the 9-question Bike Finder →</span></button>
+      </div>
+      <div class="sizechips" id="startSizeChips" aria-label="Filter bikes by size"></div>
     </div>
-    <button id="btnStart" class="cta">Start building</button>
-  </div>
-  <div class="newhere">
-    <button id="btnQuiz" class="quizlink">Shopping your first e-moto? <span>Answer 9 quick questions — find my e-moto →</span></button>
-  </div>
-  <div class="sizechips" id="startSizeChips" aria-label="Filter bikes by size"></div>
-  <div class="stats">
-    <div class="stat"><strong id="statBikes">52</strong><small>bikes</small></div>
-    <div class="stat"><strong id="statParts">2617</strong><small>parts</small></div>
-    <div class="stat"><strong id="statCats">23</strong><small>categories</small></div>
-  </div>
+    <div class="v2-hero-media">
+      <div class="v2-stage-card">
+        <div class="v2-stage-top">
+          <span class="v2-live-badge"><i aria-hidden="true"></i> Stock checked <span id="homeCheckedDate">Dec 23, 2026</span></span>
+          <span class="v2-spec-tag">42 kW · 805 Nm</span>
+        </div>
+        <img src="img/bikes/bonnell-805rx-800.webp?v=4.5.0" srcset="img/bikes/bonnell-805rx-800.webp?v=4.5.0 800w, img/bikes/bonnell-805rx.webp?v=4.5.0 1600w" sizes="(max-width: 900px) 92vw, 600px" alt="Bonnell 805 RX electric dirt bike" width="1600" height="1000" fetchpriority="high" decoding="async">
+        <div class="v2-stage-foot">
+          <div>
+            <strong>Bonnell 805 RX</strong>
+            <span>138 confirmed upgrades</span>
+          </div>
+          <a class="v2-stage-link" href="/bikes/bonnell-805rx/">Explore parts →</a>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong id="statBikes">52</strong><small>bikes</small></div>
+        <div class="stat"><strong id="statParts">2,617</strong><small>parts</small></div>
+        <div class="stat"><strong id="statCats">23</strong><small>categories</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="v2-how" aria-label="How it works">
+    <div class="v2-how-step">
+      <span class="v2-how-num">01</span>
+      <div><strong>Pick your bike</strong><p>Filter 52 Sur-Ron, Talaria, E Ride Pro, Bonnell, and Altis models.</p></div>
+    </div>
+    <div class="v2-how-step">
+      <span class="v2-how-num">02</span>
+      <div><strong>Check verified fitment</strong><p>Every part shows Confirmed, Likely, or Needs mod with its source.</p></div>
+    </div>
+    <div class="v2-how-step">
+      <span class="v2-how-num">03</span>
+      <div><strong>Price &amp; buy direct</strong><p>Track total cost, weight, and kW, then buy from trusted e-moto stores.</p></div>
+    </div>
+  </section>
+  <p class="home-intro">Every part carries a sourced fit status — Confirmed, Likely, Needs mod, Doesn’t fit, or Unknown. <a href="/fitment-methodology">How fitment is confirmed →</a> · Prices are estimates; verify price, stock and fitment with the seller before buying.</p>
   <div class="hero-pin"><div class="herostage"><div class="hz-glow" aria-hidden="true"></div><img class="hero" id="heroImg" src="img/bikes/ventus-plus.webp?v=4.8.1" srcset="img/bikes/ventus-plus-800.webp?v=4.8.1 800w, img/bikes/ventus-plus.webp?v=4.8.1 1600w" sizes="(max-width: 900px) 100vw, 900px" decoding="async" alt="Ventus One Plus electric dirt bike" width="1600" height="1000" fetchpriority="high"><div class="hz-floor" aria-hidden="true"></div></div></div>
   <section class="popular" aria-labelledby="popTitle">
     <h2 id="popTitle" class="pop-title">Popular bikes</h2>
@@ -97,6 +140,82 @@
       <a class="pop-card" href="/bikes/altis-sigma/"><img src="img/bikes/altis-sigma-800.webp?v=4.5.0" alt="Altis Sigma electric dirt bike" width="800" height="500" loading="lazy" decoding="async"><strong>Altis Sigma</strong><small>$5,299 · 25 kW</small></a>
     </div>
   </section>
+  <section class="v2-upgrades" aria-labelledby="popUpgradesTitle">
+    <div class="v2-sec-head">
+      <div>
+        <span class="v2-sec-eyebrow">Top Aftermarket Picks</span>
+        <h2 id="popUpgradesTitle">Popular upgrades</h2>
+      </div>
+      <a class="v2-sec-all" href="/parts/">Browse all 23 categories →</a>
+    </div>
+    <div class="v2-up-grid">
+      <a class="v2-up-card" href="/parts/controller/ebmx-x-9000-v3/">
+        <div class="v2-up-img"><img src="img/parts/ebmx-x-9000-v3.webp" alt="EBMX X-9000 V3" loading="lazy" decoding="async" width="320" height="240"></div>
+        <div class="v2-up-body">
+          <span class="v2-up-cat">Controller</span>
+          <strong>EBMX X-9000 V3</strong>
+          <div class="v2-up-chips"><span class="v2-price-chip">$1,048</span><span class="v2-store-chip">Charged Cycle Works</span></div>
+        </div>
+      </a>
+      <a class="v2-up-card" href="/parts/motor/ebmx-xlb-60/">
+        <div class="v2-up-img"><img src="img/parts/ebmx-xlb-60.webp" alt="EBMX XLB-60 Motor" loading="lazy" decoding="async" width="320" height="240"></div>
+        <div class="v2-up-body">
+          <span class="v2-up-cat">Motor</span>
+          <strong>EBMX XLB-60 Motor</strong>
+          <div class="v2-up-chips"><span class="v2-price-chip">$1,000</span><span class="v2-store-chip">TB Electric Moto</span></div>
+        </div>
+      </a>
+      <a class="v2-up-card" href="/parts/batteries/dhs-80v-45ah-lbx/">
+        <div class="v2-up-img"><img src="img/parts/dhs-80v-45ah-lbx.webp" alt="DHS 80V 45Ah Race Battery (44kW)" loading="lazy" decoding="async" width="320" height="240"></div>
+        <div class="v2-up-body">
+          <span class="v2-up-cat">Battery</span>
+          <strong>DHS 80V 45Ah Race Battery (44kW)</strong>
+          <div class="v2-up-chips"><span class="v2-price-chip">$2,299</span><span class="v2-store-chip">Charged Cycle Works</span></div>
+        </div>
+      </a>
+      <a class="v2-up-card" href="/parts/fork/fastace-20/">
+        <div class="v2-up-img"><img src="img/parts/fastace-20.webp" alt="Fastace Fork 2.0" loading="lazy" decoding="async" width="320" height="240"></div>
+        <div class="v2-up-body">
+          <span class="v2-up-cat">Fork</span>
+          <strong>Fastace Fork 2.0</strong>
+          <div class="v2-up-chips"><span class="v2-price-chip">$775</span><span class="v2-store-chip">Luna Cycle</span></div>
+        </div>
+      </a>
+      <a class="v2-up-card" href="/parts/wheels/wheels-kke-lightbee-16-19/">
+        <div class="v2-up-img"><img src="img/parts/wheels-kke-lightbee-16-19.webp" alt="KKE Light Bee 16/19-Inch Wheel Rim Kit" loading="lazy" decoding="async" width="320" height="240"></div>
+        <div class="v2-up-body">
+          <span class="v2-up-cat">Wheels</span>
+          <strong>KKE Light Bee 16/19" Wheel Kit</strong>
+          <div class="v2-up-chips"><span class="v2-price-chip">$569</span><span class="v2-store-chip">Charged Cycle Works</span></div>
+        </div>
+      </a>
+      <a class="v2-up-card" href="/parts/handlebar/warp9-3in-rise/">
+        <div class="v2-up-img"><img src="img/parts/warp9-3in-rise.webp" alt="Warp 9 3-inch Rise Handlebar" loading="lazy" decoding="async" width="320" height="240"></div>
+        <div class="v2-up-body">
+          <span class="v2-up-cat">Handlebar</span>
+          <strong>Warp 9 3" Rise Handlebar</strong>
+          <div class="v2-up-chips"><span class="v2-price-chip">$87</span><span class="v2-store-chip">Charged Cycle Works</span></div>
+        </div>
+      </a>
+      <a class="v2-up-card" href="/parts/brakes/warp9-260mm-bracket-ultrabee/">
+        <div class="v2-up-img"><img src="img/parts/warp9-260mm-bracket-ultrabee.webp" alt="Warp9 Surron Ultra Bee 260mm Front Brake Bracket" loading="lazy" decoding="async" width="320" height="240"></div>
+        <div class="v2-up-body">
+          <span class="v2-up-cat">Brakes</span>
+          <strong>Warp9 Ultra Bee 260mm Brake Bracket</strong>
+          <div class="v2-up-chips"><span class="v2-price-chip">$42</span><span class="v2-store-chip">Charged Cycle Works</span></div>
+        </div>
+      </a>
+      <a class="v2-up-card" href="/parts/shock/chargedcycleworks-fastace-gravitee-ahx12rv-warp-9-triple-clamps-suspension-bundle/">
+        <div class="v2-up-img"><img src="img/parts/chargedcycleworks-fastace-gravitee-ahx12rv-warp-9-triple-clamps-suspension-bundle.webp" alt="FastAce Gravitee AHX12RV + Warp 9 Triple Clamps" loading="lazy" decoding="async" width="320" height="240"></div>
+        <div class="v2-up-body">
+          <span class="v2-up-cat">Suspension</span>
+          <strong>FastAce Gravitee + Warp 9 Clamps</strong>
+          <div class="v2-up-chips"><span class="v2-price-chip">$750</span><span class="v2-store-chip">Charged Cycle Works</span></div>
+        </div>
+      </a>
+    </div>
+  </section>
+
   <div id="uxShelf" class="ux-shelf" hidden></div>
   <div class="volt-pin"><section class="voltband">
     <div class="volt-eyebrow">No guessing.</div>
@@ -151,7 +270,7 @@
       <button id="tabUsed" class="tab">Used Parts</button>
       <a class="tab" href="mailto:ebikepartspicker@gmail.com?subject=eBikePartsPicker">Contact</a>
     </nav>
-    <div class="ux-tools"><button type="button" class="ux-sbtn" data-ux-search aria-label="Search parts, bikes and categories"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ux-sbtn-t">Search</span><kbd>/</kbd></button><button type="button" class="ux-bike" data-ux-bike><span class="ux-bike-t">Pick your bike</span></button></div>
+    <div class="ux-tools"><button type="button" class="ux-sbtn" data-ux-search aria-label="Search parts, bikes and categories"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ux-sbtn-t">Search</span><kbd>/</kbd></button><button type="button" class="ux-bike" data-ux-bike><span class="ux-bike-t">My bike</span></button></div>
     <button id="btnSuggest" class="suggestbtn">Submit your part</button>
   </header>
 
@@ -359,29 +478,56 @@
     </div>
   </div>
 </div>
-<footer class="sitefoot">
-  <span>Built by Josh in St. George, UT</span>
-  <span class="dot">·</span>
-  <a href="mailto:ebikepartspicker@gmail.com?subject=eBikePartsPicker">ebikepartspicker@gmail.com</a>
-  <span class="dot">·</span>
-  <span class="fineprint">Some links may be <a href="/affiliate-disclosure">affiliate links</a>. Prices are estimates, verify before buying.</span>
-  <nav class="tp-nav"><a href="/bikes/">Parts by bike</a><a href="/parts/">Parts by category</a><a href="/power/">Power upgrades</a><a href="/compare/">Compare bikes</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms of use</a><a href="/affiliate-disclosure">Affiliate disclosure</a><a href="/fitment-methodology">Fitment methodology</a><a href="/report-a-part">Report a part</a><a href="/submission-guidelines">Submission guidelines</a></nav>
-</footer>
 <section class="alerts-box" aria-labelledby="alTitle"><h2 id="alTitle">Bike price-drop alerts</h2>
 <p class="form-note">Get an email when your bike's price drops. No account. Unsubscribe any time.</p>
 <form class="eform" data-form="alert" data-ok="You're on the list. We'll only email you when your bike's price drops.">
-<label>Email<input type="email" name="email" required maxlength="200" autocomplete="email"></label>
+<label>Email<input type="email" name="email" required maxlength="200" autocomplete="email" placeholder="you@email.com"></label>
 <input type="hidden" name="bike" id="alBike"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button type="submit">Get alerts</button><p class="form-msg" role="status" aria-live="polite" style="grid-column:1/-1"></p></form></section>
-<script src="data.js?v=4.17.74" defer></script>
-<script src="upcoming.js?v=4.17.74" defer></script>
-<script src="builds.js?v=4.17.74" defer></script>
-<script src="buy.js?v=4.17.74" defer></script>
-<script src="ux.js?v=4.17.74" defer></script>
-<script src="app.js?v=4.17.74" defer></script>
-<script src="quiz.js?v=4.17.74" defer></script>
-<script src="compare.js?v=4.17.74" defer></script>
-<script src="used.js?v=4.17.74" defer></script>
+<footer class="sitefoot sitefoot-pro">
+  <div class="sf-inner">
+    <div class="sf-brand">
+      <a class="logo" href="/"><span class="logo-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" fill="currentColor"/></svg></span><span class="wordmark">ebikepartspicker</span></a>
+      <p>Built by Josh in St. George, UT. Sourced e-moto fitment, real retailer prices, zero sign-up.</p>
+      <a class="sf-mail" href="mailto:ebikepartspicker@gmail.com?subject=eBikePartsPicker">ebikepartspicker@gmail.com</a>
+    </div>
+    <div class="sf-col">
+      <h3>Browse</h3>
+      <a href="/bikes/">Parts by bike</a>
+      <a href="/parts/">Parts by category</a>
+      <a href="/power/">Power upgrades</a>
+      <a href="/compare/">Compare bikes</a>
+      <a href="/upcoming/">Upcoming bikes</a>
+    </div>
+    <div class="sf-col">
+      <h3>Community</h3>
+      <a href="/submit-build">Submit a build</a>
+      <a href="/report-a-part">Report a part</a>
+      <a href="/submission-guidelines">Submission guidelines</a>
+      <a href="/contact">Contact</a>
+    </div>
+    <div class="sf-col">
+      <h3>Trust &amp; Legal</h3>
+      <a href="/fitment-methodology">Fitment methodology</a>
+      <a href="/affiliate-disclosure">Affiliate disclosure</a>
+      <a href="/about">About</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms of use</a>
+    </div>
+  </div>
+  <div class="sf-bot">
+    <span>Some links may be <a href="/affiliate-disclosure">affiliate links</a>. Prices are estimates — verify price, stock and fitment with the seller before buying.</span>
+  </div>
+</footer>
+<script src="data.js?v=4.17.75" defer></script>
+<script src="upcoming.js?v=4.17.75" defer></script>
+<script src="builds.js?v=4.17.75" defer></script>
+<script src="buy.js?v=4.17.75" defer></script>
+<script src="ux.js?v=4.17.75" defer></script>
+<script src="app.js?v=4.17.75" defer></script>
+<script src="quiz.js?v=4.17.75" defer></script>
+<script src="compare.js?v=4.17.75" defer></script>
+<script src="used.js?v=4.17.75" defer></script>
 <script src="polish.js?v=4" defer></script>
 <script src="home.js?v=1" defer></script>
 <script src="vendor/gsap.min.js?v=3.15.1" defer></script>
