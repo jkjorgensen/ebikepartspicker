@@ -592,7 +592,14 @@ function renderPick(c, b, host){
     var co = catOption(c), bb = best(co);
     var row = document.createElement('div'); row.className='prow';
     var pl = document.createElement('div'); pl.className='pprice';
-    pl.appendChild(document.createTextNode(bb ? money(bb.p) : 'Included'));
+    var prChip = document.createElement('span'); prChip.className='pr-chip';
+    prChip.textContent = bb ? money(bb.p) : 'Included';
+    pl.appendChild(prChip);
+    if(bb && bb.v){
+      var stChip = document.createElement('span'); stChip.className='store-chip';
+      stChip.textContent = bb.v;
+      pl.appendChild(stChip);
+    }
     if(co.tier){
       var tt = document.createElement('span'); tt.className='tier'; tt.textContent=co.tier;
       pl.appendChild(tt);
@@ -611,7 +618,7 @@ function renderPick(c, b, host){
     row.appendChild(pl);
     if(bb && bb.url){
       var a = document.createElement('a'); a.className='buy'; a.href=bb.url;
-      a.target='_blank'; a.rel='noopener'+(isAff(bb)?' sponsored':''); a.textContent='Buy this part';
+      a.target='_blank'; a.rel='noopener'+(isAff(bb)?' sponsored':''); a.textContent=(bb.v ? 'Buy at '+bb.v+' →' : 'Buy part →');
       row.appendChild(a);
     }
     wrap.appendChild(row);

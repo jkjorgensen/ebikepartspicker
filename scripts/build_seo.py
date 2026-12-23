@@ -1,7 +1,7 @@
 """Generate static crawlable pages from the app data. Run: python scripts/seo_extract.py /tmp/seo.json && python scripts/build_seo.py /tmp/seo.json"""
 import json,sys,os,html,shutil,urllib.parse,re,glob as _glob
 D=json.load(open(sys.argv[1])); ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE='https://ebikepartspicker.net'; V='4.17.73'; IMGV='4.5.0'; TODAY='2026-12-22'; STOCK_CHECKED='Dec 22, 2026'
+BASE='https://ebikepartspicker.net'; V='4.17.75'; IMGV='4.5.0'; TODAY='2026-12-23'; STOCK_CHECKED='Dec 23, 2026'
 # PWA service-worker registration snippet (plain string, NOT an f-string:
 # its braces would break the page() f-string below).
 SWREG="<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>"
@@ -40,7 +40,7 @@ def bike_buy_html(bid, name):
   out.append('</div>')
   return ''.join(out)
 
-FONTQ='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap'
+FONTQ='https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap'
 FONTS=(\
 '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
 '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
@@ -157,9 +157,9 @@ def page(path,title,desc,body,crumbs,img=None,ld_extra=None,preload='',robots=No
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="eBikePartsPicker"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{e(img)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{e(img)}">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 2 4 14h6l-1 8 9-12h-6l1-8z' fill='%23c8f04a'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 2 4 14h6l-1 8 9-12h-6l1-8z' fill='%23ff5a1f'/%3E%3C/svg%3E">
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#0b0d10">
+<meta name="theme-color" content="#0a0c10">
 <link rel="apple-touch-icon" href="/img/icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -206,9 +206,11 @@ def bike_price(b):
   return money(b['price'])+t
 def partrow(p,bid):
   pr=p['price']; img=img96(p["img"], f'{p["name"]} for the {BK[bid]["name"]}') if p['img'] else '<span class="sp-noimg"></span>'
-  st='<span class="sp-mod">Requires modification</span>' if p['status']!='confirmed' else ('<span class="sp-uni">Universal fit</span>' if 'universal' in p.get('note','').lower() else '')
-  price=f'<span class="sp-price">{money(pr["p"])}</span>{G.drop_html(pr,TODAY)}<span class="sp-chk">{e(pr.get("v") or "")}{(", checked "+e(pr["chk"])) if pr.get("chk") else ""}</span>' if pr and pr.get('p') is not None else '<span class="sp-chk">Price not listed</span>'
-  return f'<li class="sp-row">{img}<div class="sp-info"><strong><a class="sp-pl" href="{e(ppath(p["cat"],p["pid"]))}">{e(p["name"])}</a></strong>{st}<div>{price}</div></div><div class="sp-act">{buy(pr)}<a class="sp-open" href="{e(builder(bid,{p["cat"]:p["pid"]}))}">Add to build</a></div></li>'
+  st='<span class="sp-mod">Needs mod</span>' if p['status']!='confirmed' else ('<span class="sp-uni">Universal fit</span>' if 'universal' in p.get('note','').lower() else '<span class="sp-ok">Confirmed fit</span>')
+  vendor=f'<span class="sp-store">{e(pr.get("v"))}</span>' if pr and pr.get("v") else ''
+  chk=f'<span class="sp-chk">Checked {e(pr["chk"])}</span>' if pr and pr.get("chk") else ''
+  price=f'<span class="sp-price">{money(pr["p"])}</span>{G.drop_html(pr,TODAY)}{vendor}' if pr and pr.get('p') is not None else f'{vendor}<span class="sp-chk">Price not listed</span>'
+  return f'<li class="sp-row"><div class="sp-media">{img}{st}</div><div class="sp-info"><strong><a class="sp-pl" href="{e(ppath(p["cat"],p["pid"]))}">{e(p["name"])}</a></strong><div class="sp-chips">{price}</div>{chk}</div><div class="sp-act">{buy(pr)}<a class="sp-open" href="{e(builder(bid,{p["cat"]:p["pid"]}))}">Add to build</a></div></li>'
 guides_by_bike={}
 for g in D['guides']: guides_by_bike.setdefault(g['bike'],[]).append(g)
 power_bikes={pw['bike'] for pw in D['power']}

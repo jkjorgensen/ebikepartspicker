@@ -1157,406 +1157,666 @@ html.ux-lock,html.ux-lock body{overflow:hidden}
 .seo-faq h3{font-size:16px;margin:18px 0 6px}
 .seo-faq p{color:var(--muted);margin:0 0 6px;line-height:1.55}
 
-
 /* ==========================================================================
-   PRO DESIGN & FLOW OVERHAUL (v4.17.73)
-   Inspired by Linear, Stripe, Vercel, PCPartPicker, RevZilla, Rivian/Stark
+   V2 BOLD REDESIGN — MOTORSPORT STUDIO & PRO E-COMMERCE (v4.17.75)
+   Display: Barlow Condensed | UI: Plus Jakarta Sans | Data: JetBrains Mono
+   Palette: Deep Carbon (#0A0C10) + Electric Signal Orange (#FF5A1F) + Emerald Fit (#22C55E)
    ========================================================================== */
 :root{
-  --bg:#090b0f;
-  --bg2:#0e1218;
-  --panel:#11161f;
-  --panel2:#161d28;
-  --line:rgba(255,255,255,.08);
-  --line2:rgba(255,255,255,.14);
-  --text:#f4f7f5;
-  --muted:#9aa5b1;
-  --faint:#65707d;
+  --bg:#0a0c10;
+  --bg2:#10141c;
+  --panel:#131822;
+  --panel2:#1a2130;
+  --line:rgba(255,255,255,.09);
+  --line2:rgba(255,255,255,.16);
+  --text:#f8fafc;
+  --muted:#9aa6b5;
+  --faint:#667385;
+  --accent:#ff5a1f;
+  --accent-hi:#ff743d;
+  --accent-ink:#ffffff;
+  --accent-soft:rgba(255,90,31,.14);
+  --ok:#22c55e;
+  --ok-soft:rgba(34,197,94,.14);
+  --display:'Barlow Condensed','Plus Jakarta Sans',-apple-system,sans-serif;
+  --body:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
 }
+
 body{
+  font:15px/1.58 var(--body);
+  color:var(--text);
   background:
-    radial-gradient(64% 36% at 50% -4%, rgba(182,230,29,.08) 0%, transparent 68%),
-    radial-gradient(60% 42% at 88% 108%, rgba(56,98,138,.16) 0%, transparent 62%),
+    radial-gradient(65% 38% at 72% 0%, rgba(255,90,31,.13) 0%, transparent 65%),
+    radial-gradient(55% 40% at 10% 100%, rgba(37,99,235,.10) 0%, transparent 60%),
     var(--bg);
 }
 
-/* Tabular numerals everywhere numbers matter (Stripe / PCPartPicker) */
-.stat strong,.metric strong,.sp-price,.seo-specs dd,.pop-card small,.tp-table td{
+/* Tabular mono numbers everywhere prices & specs appear */
+.stat strong,.metric strong,.sp-price,.seo-specs dd,.pop-card small,.tp-table td,.v2-price-chip,.pr-chip{
+  font-family:var(--mono);
   font-variant-numeric:tabular-nums;
 }
 
-/* ---------- 1. UNIFIED GLASS HEADER (Home, Builder, Static SEO pages) ---------- */
+/* Global accent overrides for primary buttons & brand mark */
+.logo-mark{
+  background:linear-gradient(180deg,var(--accent-hi),var(--accent));
+  color:#fff;
+  box-shadow:0 4px 16px rgba(255,90,31,.38);
+  border-radius:10px;
+}
+.wordmark{
+  font:800 21px/1 var(--display);
+  letter-spacing:.4px;
+  text-transform:uppercase;
+}
+.cta,.buybtn,.buy,.sbuy-voro,.eform button,.tp-back{
+  background:linear-gradient(180deg,var(--accent-hi),var(--accent))!important;
+  color:#ffffff!important;
+  box-shadow:0 8px 24px rgba(255,90,31,.30),inset 0 1px 0 rgba(255,255,255,.28)!important;
+  border:0;
+}
+.cta:hover,.buybtn:hover,.buy:hover,.sbuy-voro:hover,.eform button:hover,.tp-back:hover{
+  filter:brightness(1.08);
+  transform:translateY(-1px);
+  box-shadow:0 12px 30px rgba(255,90,31,.40),inset 0 1px 0 rgba(255,255,255,.32)!important;
+}
+.tab.on,.stepnum,.sizechip.on,.ux-pick-o.on{
+  background:var(--accent)!important;
+  color:#ffffff!important;
+  border-color:var(--accent)!important;
+  box-shadow:0 4px 16px rgba(255,90,31,.34)!important;
+}
+#polishProgress{background:linear-gradient(90deg,var(--accent),var(--accent-hi))}
+.voltband{
+  background:linear-gradient(135deg,#ff5a1f 0%,#e03e09 100%);
+  color:#fff;
+  border-radius:24px;
+  box-shadow:0 24px 60px rgba(255,90,31,.24);
+}
+.voltband h2,.voltband p,.volt-eyebrow{color:#fff}
+
+/* ---------- 1. UNIFIED STICKY HEADER (Home, Builder, Static SEO) ---------- */
+.ux-strip,.topbar,.tp-head{
+  background:rgba(10,12,16,.86);
+  -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--line);
+}
 .ux-strip{
   position:fixed;top:0;left:0;right:0;z-index:40;
-  background:rgba(9,11,15,.82);
-  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
-  border-bottom:1px solid var(--line);
-  padding:calc(11px + env(safe-area-inset-top)) clamp(16px,4vw,40px) 11px;
+  padding:calc(12px + env(safe-area-inset-top)) clamp(16px,4vw,44px) 12px;
   gap:16px;
 }
-.ux-nav,.tp-topnav{
-  display:flex;align-items:center;gap:4px;margin-left:18px;
-}
+.ux-nav,.tp-topnav{display:flex;align-items:center;gap:4px;margin-left:20px}
 .ux-nav a,.tp-topnav a{
   color:var(--muted);text-decoration:none;font:600 13.5px/1 var(--body);
-  padding:8px 12px;border-radius:999px;transition:color .14s,background .14s;
-  white-space:nowrap;
+  padding:9px 13px;border-radius:10px;transition:color .14s,background .14s;white-space:nowrap;
 }
-.ux-nav a:hover,.tp-topnav a:hover{
-  color:var(--text);background:rgba(255,255,255,.06);
-}
-.topbar{
-  background:rgba(9,11,15,.84);
-  border-bottom:1px solid var(--line);
-  padding:11px clamp(16px,4vw,40px);
-}
-.tabs{
-  background:rgba(255,255,255,.035);
-  border:1px solid var(--line);
-  padding:3px;gap:2px;
-}
-.tab{
-  font:600 13.5px var(--body);padding:8px 15px;
-}
+.ux-nav a:hover,.tp-topnav a:hover{color:var(--text);background:rgba(255,255,255,.07)}
 .ux-sbtn,.ux-bike{
-  height:36px;padding:0 13px;font-size:13px;
-  background:rgba(255,255,255,.04);border:1px solid var(--line2);
+  height:38px;padding:0 14px;font:600 13px var(--body);border-radius:10px;
+  background:rgba(255,255,255,.05);border:1px solid var(--line2);color:var(--text);
 }
-.ux-sbtn:hover,.ux-bike:hover{
-  background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.24);
-}
+.ux-sbtn:hover,.ux-bike:hover{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.28)}
 .ux-bike:not(.set){
-  border-color:rgba(182,230,29,.42);background:rgba(182,230,29,.08);color:var(--accent-hi);
+  border-color:rgba(255,90,31,.55);background:rgba(255,90,31,.12);color:#ff946b;
 }
+.topbar{padding:11px clamp(16px,4vw,40px)}
+.tabs{background:rgba(255,255,255,.04);border:1px solid var(--line);padding:3px;gap:2px;border-radius:12px}
+.tab{font:600 13.5px var(--body);padding:8px 14px;border-radius:9px}
 .suggestbtn{
-  height:36px;padding:0 14px;border-radius:999px;font-size:13px;
-  border:1px solid var(--line2);background:rgba(255,255,255,.04);color:var(--text);
+  height:38px;padding:0 14px;border-radius:10px;font:600 13px var(--body);
+  border:1px solid var(--line2);background:rgba(255,255,255,.05);color:var(--text);
 }
-.suggestbtn:hover{border-color:rgba(255,255,255,.28);background:rgba(255,255,255,.08)}
-
-/* Static SEO / trust header unified with Home & Builder */
 .tp-head{
   position:sticky;top:0;z-index:40;width:100%;max-width:none;margin:0;
-  padding:11px clamp(16px,4vw,40px);
-  background:rgba(9,11,15,.84);
-  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
-  border-bottom:1px solid var(--line);
-  display:flex;align-items:center;gap:14px;flex-wrap:nowrap;
+  padding:11px clamp(16px,4vw,40px);display:flex;align-items:center;gap:14px;flex-wrap:nowrap;
 }
-.tp-brand.logo{
-  display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);flex:none;
-}
+.tp-brand.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);flex:none}
 .tp-head .ux-tools{margin-left:auto}
 .tp-back{
-  flex:none;display:inline-flex;align-items:center;height:36px;padding:0 14px;
-  border-radius:999px;background:var(--accent);color:var(--accent-ink)!important;
-  font:700 13px/1 var(--body);text-decoration:none!important;white-space:nowrap;
-  transition:filter .14s,transform .14s;
+  flex:none;display:inline-flex;align-items:center;height:38px;padding:0 16px;
+  border-radius:10px;font:700 13px/1 var(--body);text-decoration:none!important;white-space:nowrap;
 }
-.tp-back:hover{filter:brightness(1.06);transform:translateY(-1px)}
-
-@media(max-width:980px){
-  .ux-nav,.tp-topnav{display:none}
-}
+@media(max-width:980px){.ux-nav,.tp-topnav{display:none}}
 @media(max-width:640px){
   .ux-strip,.tp-head{padding:10px 14px;gap:8px}
-  .ux-sbtn{width:36px;height:36px;padding:0}
-  .ux-bike{max-width:160px;height:36px;padding:0 11px;font-size:12.5px}
-  .tp-back{height:36px;padding:0 11px;font-size:12.5px}
-  .tp-head .wordmark{font-size:15.5px}
+  .ux-sbtn{width:40px;height:40px;padding:0;justify-content:center}
+  .ux-bike{max-width:155px;height:40px;padding:0 12px;font-size:13px}
+  .tp-back{height:40px;padding:0 13px;font-size:13px}
   .topbar .tabs{
-    -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 90%,transparent 100%);
-    mask-image:linear-gradient(90deg,#000 0%,#000 90%,transparent 100%);
-    padding-right:24px;
+    -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 88%,transparent 100%);
+    mask-image:linear-gradient(90deg,#000 0%,#000 88%,transparent 100%);
+    padding-right:26px;
   }
 }
-@media(max-width:420px){
-  .ux-bike{max-width:148px}
-  .tp-head .wordmark{display:none}
-}
+@media(max-width:420px){.tp-head .wordmark{display:none}}
 
-/* ---------- 2. HERO TYPOGRAPHY, COMMAND BAR & TRUST STRIP (Linear / Rivian / Stripe) ---------- */
+/* ---------- 2. BOLD FULL-WIDTH VISUAL HERO (Home — Desktop & Mobile-First) ---------- */
 .start{
-  padding-top:clamp(94px,11vh,124px);
+  padding:clamp(84px,10vh,112px) clamp(16px,4vw,44px) 0;
+  text-align:left;
+  align-items:center;
 }
+.v2-hero{
+  width:min(1240px,100%);
+  display:grid;
+  grid-template-columns:minmax(0,1.08fr) minmax(0,.96fr);
+  gap:clamp(28px,4.5vw,60px);
+  align-items:center;
+  margin:0 auto clamp(32px,5vh,52px);
+}
+.v2-hero-copy{display:flex;flex-direction:column;align-items:flex-start}
 .start .eyebrow{
   display:inline-flex;align-items:center;gap:8px;
-  padding:6px 14px;border-radius:999px;
-  background:rgba(182,230,29,.08);border:1px solid rgba(182,230,29,.22);
-  color:var(--accent-hi);font:700 11px/1 var(--body);letter-spacing:2.2px;
-  margin-bottom:20px;
+  padding:7px 14px;border-radius:8px;
+  background:var(--accent-soft);border:1px solid rgba(255,90,31,.34);
+  color:#ff8c61;font:700 11.5px/1 var(--mono);letter-spacing:1.2px;
+  text-transform:uppercase;margin:0 0 18px;
 }
 body .start .display{
-  color:#f5f7fa;
-  font:700 clamp(38px,6vw,72px)/1.03 var(--display);
-  letter-spacing:-.035em;
-  max-width:18ch;
-  margin:0 auto 16px;
+  color:#f8fafc;
+  font:800 clamp(46px,6.4vw,84px)/.95 var(--display);
+  letter-spacing:-.015em;
+  text-transform:uppercase;
+  max-width:13ch;
+  margin:0 0 16px;
+  text-align:left;
 }
-body .start .display span{
-  color:inherit;
-  background:none;
-  padding-bottom:0;
-}
+body .start .display span{color:inherit;background:none;padding-bottom:0}
 body .start .display .hl,
-body .start .display .hl span{
-  color:var(--accent-hi);
-}
+body .start .display .hl span{color:var(--accent-hi)}
 .start .tagline{
-  margin:0 auto 28px;max-width:540px;
-  font-size:clamp(15.5px,1.8vw,18.5px);line-height:1.5;color:#a8b3bf;
+  margin:0 0 26px;max-width:520px;text-align:left;
+  font-size:clamp(15.5px,1.5vw,17.5px);line-height:1.58;color:#a8b4c4;
 }
 
-/* Elevated bike-picker command bar */
+/* Elevated Bike Search Command Bar */
 .start-cta-row{
-  align-items:center;gap:8px;
-  width:min(680px,94vw);margin:0 auto 16px;padding:7px 7px 7px 16px;
-  background:var(--panel);border:1px solid var(--line2);border-radius:18px;
-  box-shadow:0 20px 54px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.05);
-}
-.start-cta-row .havebike{
-  font:600 12.5px/1 var(--body);color:var(--faint);text-transform:uppercase;
-  letter-spacing:.8px;white-space:nowrap;margin:0;
-}
-.start-cta-row .start-combo input{
-  background:transparent;border:0;box-shadow:none;padding:12px 34px 12px 8px;
-  font-size:15px;color:var(--text);
-}
-.start-cta-row .start-combo input:focus{
-  box-shadow:none;outline:none;
+  width:100%;max-width:580px;margin:0 0 16px;
+  display:flex;align-items:center;gap:8px;padding:7px 7px 7px 16px;
+  background:var(--panel);border:1px solid var(--line2);border-radius:16px;
+  box-shadow:0 22px 54px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.06);
 }
 .start-cta-row:focus-within{
-  border-color:rgba(182,230,29,.55);
-  box-shadow:0 0 0 3px rgba(182,230,29,.14),0 20px 54px rgba(0,0,0,.5);
+  border-color:var(--accent);
+  box-shadow:0 0 0 3px rgba(255,90,31,.22),0 22px 54px rgba(0,0,0,.55);
 }
+.start-cta-row .havebike{
+  font:700 11px/1 var(--mono);color:var(--faint);text-transform:uppercase;
+  letter-spacing:1px;white-space:nowrap;
+}
+.start-cta-row .start-combo input{
+  background:transparent;border:0;box-shadow:none;padding:13px 32px 13px 8px;
+  font:600 15px var(--body);color:var(--text);
+}
+.start-cta-row .start-combo input:focus{outline:none;box-shadow:none}
 .start-cta-row .cta{
-  border-radius:12px;padding:13px 26px;font-size:14.5px;
-  box-shadow:0 4px 18px rgba(182,230,29,.25),inset 0 1px 0 rgba(255,255,255,.45);
-}
-@media(max-width:640px){
-  .start-cta-row{
-    flex-direction:column;align-items:stretch;padding:10px;gap:8px;border-radius:16px;
-  }
-  .start-cta-row .havebike{text-align:left;padding:2px 4px 0}
-  .start-cta-row .start-combo input{
-    background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:11px;padding:12px 34px 12px 12px;
-  }
-  .start-cta-row .cta{width:100%}
+  border-radius:11px;padding:14px 24px;font:700 15px/1 var(--body);
+  min-height:48px;white-space:nowrap;
 }
 
-.newhere{margin:0 auto 22px}
-.quizlink{
-  font-size:13.5px;color:var(--muted);padding:6px 12px;border-radius:999px;
-  transition:background .14s;
+/* Quick-pick popular bike shortcuts */
+.v2-quickbikes{
+  display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:0 0 16px;
 }
-.quizlink:hover{background:rgba(255,255,255,.04)}
+.v2-qb-lbl{font:600 12px var(--mono);color:var(--faint);text-transform:uppercase;margin-right:2px}
+.v2-quickbikes a{
+  font:600 12.5px/1 var(--body);color:#cbd5e1;text-decoration:none;
+  padding:7px 11px;border-radius:8px;background:rgba(255,255,255,.04);
+  border:1px solid var(--line);transition:all .14s;
+}
+.v2-quickbikes a:hover{
+  border-color:var(--accent);color:#fff;background:var(--accent-soft);
+}
+.newhere{margin:0 0 16px;text-align:left}
+.quizlink{padding:4px 0;font-size:13.5px;color:var(--muted);text-align:left}
+.quizlink span{color:var(--accent-hi);font-weight:700}
+.start .sizechips{justify-content:flex-start;margin:0}
 
-/* Compact, scannable stat strip */
-.start .stats{
-  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
-  gap:1px;width:min(680px,94vw);margin:14px auto 16px;
-  background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;
+/* Hero Right Column: Real Studio Bike Showcase Card */
+.v2-hero-media{display:flex;flex-direction:column;gap:14px}
+.v2-stage-card{
+  position:relative;overflow:hidden;border-radius:24px;
+  border:1px solid var(--line2);
+  background:
+    radial-gradient(85% 65% at 50% 42%, rgba(255,90,31,.16) 0%, rgba(26,33,48,.75) 58%, #10141c 100%);
+  padding:18px 20px 18px;
+  box-shadow:0 28px 70px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08);
 }
-.start .stat{
-  background:var(--panel);padding:14px 10px;gap:4px;align-items:center;
+.v2-stage-top{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  margin-bottom:6px;
 }
-.start .stat strong{
-  font:700 clamp(20px,2.5vw,26px)/1.1 var(--display);letter-spacing:-.5px;color:var(--text);
+.v2-live-badge{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:6px 11px;border-radius:8px;
+  background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.32);
+  color:#86efac;font:600 12px/1 var(--mono);
 }
-.start .stat.stat-trust strong{
-  font-size:clamp(14px,1.7vw,17px);color:var(--accent-hi);padding-top:4px;
+.v2-live-badge i{
+  width:7px;height:7px;border-radius:50%;background:#22c55e;
+  box-shadow:0 0 10px #22c55e;display:inline-block;
 }
-.start .stat small{
-  font:600 10.5px/1 var(--body);letter-spacing:1.4px;color:var(--faint);
+.v2-spec-tag{
+  padding:6px 11px;border-radius:8px;
+  background:rgba(255,255,255,.06);border:1px solid var(--line);
+  color:#e2e8f0;font:600 12px/1 var(--mono);
 }
-@media(max-width:560px){
-  .start .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.v2-stage-card img{
+  display:block;width:100%;height:auto;max-height:330px;object-fit:contain;
+  margin:4px auto 10px;filter:drop-shadow(0 20px 28px rgba(0,0,0,.55));
 }
+.v2-stage-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding-top:12px;border-top:1px solid var(--line);
+}
+.v2-stage-foot strong{
+  display:block;font:700 20px/1.1 var(--display);letter-spacing:.3px;
+  text-transform:uppercase;color:#fff;
+}
+.v2-stage-foot span{font:500 12.5px var(--body);color:var(--muted)}
+.v2-stage-link{
+  font:700 13px/1 var(--body);color:#fff;text-decoration:none;
+  padding:10px 14px;border-radius:10px;background:rgba(255,255,255,.07);
+  border:1px solid var(--line2);white-space:nowrap;transition:all .14s;
+}
+.v2-stage-link:hover{border-color:var(--accent);background:var(--accent-soft);color:#fff}
 
-/* Subtle editorial trust line instead of hero wall-of-text */
+.v2-hero-media .stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:10px;margin:0;width:100%;
+}
+.v2-hero-media .stat{
+  background:var(--panel);border:1px solid var(--line);border-radius:14px;
+  padding:14px 12px;align-items:center;text-align:center;gap:4px;
+}
+.v2-hero-media .stat strong{font:700 22px/1.1 var(--mono);color:#fff;letter-spacing:-.5px}
+.v2-hero-media .stat small{font:600 10.5px/1 var(--body);letter-spacing:1.4px;color:var(--faint)}
+
+/* ---------- 3. HOW IT WORKS STRIP ---------- */
+.v2-how{
+  width:min(1240px,100%);
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;margin:0 auto 18px;
+}
+.v2-how-step{
+  display:flex;align-items:flex-start;gap:14px;
+  padding:18px 20px;border-radius:16px;
+  background:var(--panel);border:1px solid var(--line);
+}
+.v2-how-num{
+  flex:none;display:inline-flex;align-items:center;justify-content:center;
+  width:34px;height:34px;border-radius:10px;
+  background:var(--accent-soft);border:1px solid rgba(255,90,31,.35);
+  color:var(--accent-hi);font:700 13px/1 var(--mono);
+}
+.v2-how-step strong{display:block;font:700 15.5px/1.25 var(--body);color:#fff;margin-bottom:4px}
+.v2-how-step p{margin:0;font-size:13.5px;line-height:1.48;color:var(--muted)}
 .home-intro{
-  max-width:660px;margin:0 auto 14px;padding:0 8px;
-  font-size:12.5px;line-height:1.55;color:var(--faint);
+  width:min(1240px,100%);margin:0 auto 22px;font-size:12.5px;color:var(--faint);text-align:center;
 }
 .home-intro a{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
-.home-intro a:hover{color:var(--accent-hi)}
 
-/* ---------- 3. POPULAR BIKES CARDS (Apple / Stark Future) ---------- */
-.pop-grid{gap:16px}
+@media(max-width:960px){
+  .v2-hero{grid-template-columns:1fr;gap:24px}
+  .v2-how{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .start{padding-top:78px}
+  .v2-hero{gap:20px;margin-bottom:24px}
+  body .start .display{font-size:clamp(42px,12vw,56px)}
+  .start-cta-row{flex-direction:column;align-items:stretch;padding:10px;gap:8px;max-width:none}
+  .start-cta-row .havebike{padding:2px 4px 0}
+  .start-cta-row .start-combo input{
+    background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:10px;padding:13px 34px 13px 12px;
+  }
+  .start-cta-row .cta{width:100%;min-height:50px;font-size:15.5px}
+  .v2-stage-card{padding:14px}
+  .v2-stage-card img{max-height:210px}
+}
+
+/* ---------- 4. POPULAR BIKES & POPULAR UPGRADES VISUAL CARD GRIDS ---------- */
+.popular,.v2-upgrades{width:min(1240px,100%);margin:36px auto 12px;text-align:left}
+.pop-title,.v2-sec-head h2{
+  font:800 clamp(28px,3.8vw,42px)/1 var(--display);
+  letter-spacing:.3px;text-transform:uppercase;color:#fff;margin:0 0 18px;
+}
+.v2-sec-head{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  margin-bottom:18px;
+}
+.v2-sec-eyebrow{
+  display:block;font:700 11.5px/1 var(--mono);letter-spacing:1.4px;
+  text-transform:uppercase;color:var(--accent-hi);margin-bottom:6px;
+}
+.v2-sec-head h2{margin:0}
+.v2-sec-all{
+  font:600 13.5px var(--body);color:#fff;text-decoration:none;
+  padding:9px 14px;border-radius:10px;background:var(--panel);border:1px solid var(--line2);
+  transition:all .14s;
+}
+.v2-sec-all:hover{border-color:var(--accent);background:var(--accent-soft)}
+
+.pop-grid{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;
+}
 .pop-card{
-  background:linear-gradient(180deg,#131923 0%,#0f141c 100%);
+  background:linear-gradient(180deg,#151b26 0%,#10141d 100%);
   border:1px solid var(--line);border-radius:18px;padding:16px;
-  transition:border-color .18s,transform .18s,box-shadow .18s;
+  display:flex;flex-direction:column;gap:8px;text-decoration:none;
+  transition:border-color .16s,transform .16s,box-shadow .16s;
 }
 .pop-card:hover{
-  border-color:rgba(182,230,29,.45);
-  box-shadow:0 16px 40px rgba(0,0,0,.45),0 0 0 1px rgba(182,230,29,.18);
+  border-color:rgba(255,90,31,.65);
+  box-shadow:0 18px 44px rgba(0,0,0,.5),0 0 0 1px rgba(255,90,31,.25);
+  transform:translateY(-2px);
 }
-.pop-card strong{font:700 16px/1.25 var(--display);letter-spacing:-.2px;color:var(--text)}
+.pop-card img{
+  border-radius:12px;background:radial-gradient(circle at 50% 45%,#222a3a 0%,#121620 100%);
+  padding:8px;aspect-ratio:16/10;object-fit:contain;
+}
+.pop-card strong{font:700 17px/1.15 var(--body);color:#fff}
 .pop-card small{
-  display:inline-flex;align-items:center;margin-top:6px;
-  font:600 12.5px/1 var(--body);color:var(--muted);
-  background:rgba(255,255,255,.04);border:1px solid var(--line);
-  border-radius:999px;padding:5px 10px;width:max-content;
+  display:inline-flex;align-items:center;padding:6px 10px;border-radius:8px;
+  background:rgba(255,255,255,.05);border:1px solid var(--line);
+  color:#e2e8f0;font-size:12px;font-weight:600;width:max-content;
 }
 
-/* ---------- 4. BUILDER FLOW: QUICK-JUMP PILLS, COLLAPSIBLE TIPS, CRISP METRICS (PCPartPicker / Linear) ---------- */
+.v2-up-grid{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;
+}
+.v2-up-card{
+  display:flex;flex-direction:column;text-decoration:none;overflow:hidden;
+  background:var(--panel);border:1px solid var(--line);border-radius:18px;
+  transition:border-color .16s,transform .16s,box-shadow .16s;
+}
+.v2-up-card:hover{
+  border-color:rgba(255,90,31,.65);transform:translateY(-2px);
+  box-shadow:0 18px 42px rgba(0,0,0,.48);
+}
+.v2-up-img{
+  aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:16px;
+  background:radial-gradient(circle at 50% 50%,#1e2636 0%,#10141c 100%);
+  border-bottom:1px solid var(--line);
+}
+.v2-up-img img{max-width:100%;max-height:100%;object-fit:contain}
+.v2-up-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.v2-up-cat{
+  font:700 11px/1 var(--mono);letter-spacing:1.1px;text-transform:uppercase;
+  color:var(--accent-hi);
+}
+.v2-up-body strong{
+  font:700 15px/1.3 var(--body);color:#fff;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+}
+.v2-up-chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:auto;padding-top:4px}
+.v2-price-chip{
+  padding:5px 9px;border-radius:7px;font-size:13px;font-weight:700;
+  background:var(--accent-soft);border:1px solid rgba(255,90,31,.38);color:#ff9b73;
+}
+.v2-store-chip{
+  padding:5px 9px;border-radius:7px;font:600 11.5px/1 var(--body);
+  background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--muted);
+}
+
+@media(max-width:1020px){
+  .pop-grid,.v2-up-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:500px){
+  .pop-grid,.v2-up-grid{gap:12px}
+  .pop-card,.v2-up-body{padding:12px}
+  .pop-card strong,.v2-up-body strong{font-size:14px}
+}
+
+/* ---------- 5. BUILDER: PCPARTPICKER / E-COMMERCE CARD UX ---------- */
 .metric{
   background:var(--panel);border:1px solid var(--line);border-radius:14px;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.04);
 }
-.metric small{letter-spacing:1.3px;color:var(--faint)}
-.metric strong{letter-spacing:-.6px}
-
+.metric:first-child strong{color:var(--accent-hi)}
+.metric small{font:700 10.5px/1 var(--mono);letter-spacing:1.2px;color:var(--faint)}
 .step-pills{
-  display:flex;gap:6px;overflow-x:auto;padding:10px 0 4px;margin-top:6px;
+  display:flex;gap:7px;overflow-x:auto;padding:10px 0 6px;margin-top:6px;
   scrollbar-width:none;-ms-overflow-style:none;
 }
 .step-pills::-webkit-scrollbar{display:none}
 .step-pill{
-  flex:none;display:inline-flex;align-items:center;gap:6px;
-  padding:7px 12px;border-radius:999px;cursor:pointer;
+  flex:none;display:inline-flex;align-items:center;gap:7px;
+  min-height:40px;padding:0 13px;border-radius:10px;cursor:pointer;
   background:var(--panel);border:1px solid var(--line);color:var(--muted);
-  font:600 12.5px/1 var(--body);transition:all .14s;white-space:nowrap;
+  font:600 13px/1 var(--body);transition:all .14s;white-space:nowrap;
 }
-.step-pill:hover{border-color:var(--line2);color:var(--text);background:var(--panel2)}
+.step-pill:hover{border-color:var(--line2);color:#fff;background:var(--panel2)}
 .step-pill .sp-n{
   display:inline-flex;align-items:center;justify-content:center;
-  width:18px;height:18px;border-radius:50%;font-size:11px;
-  background:rgba(255,255,255,.07);color:var(--muted);
+  width:20px;height:20px;border-radius:6px;font:700 11px var(--mono);
+  background:rgba(255,255,255,.08);color:var(--muted);
 }
-.step-pill.has{border-color:rgba(182,230,29,.35);color:var(--text)}
+.step-pill.has{border-color:rgba(34,197,94,.45);color:#fff}
 .step-pill .sp-c{
-  font-style:normal;font-size:11px;font-weight:700;padding:2px 6px;border-radius:999px;
-  background:rgba(182,230,29,.16);color:var(--accent-hi);
+  font-style:normal;font:700 11px var(--mono);padding:2px 6px;border-radius:6px;
+  background:var(--ok-soft);color:#86efac;
 }
-.step-pill.on{
-  background:var(--accent);border-color:var(--accent);color:var(--accent-ink);
-}
-.step-pill.on .sp-n{background:rgba(0,0,0,.16);color:var(--accent-ink)}
-.step-pill.on .sp-c{background:rgba(0,0,0,.18);color:var(--accent-ink)}
+.step-pill.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.step-pill.on .sp-n{background:rgba(0,0,0,.22);color:#fff}
+.step-pill.on .sp-c{background:rgba(0,0,0,.24);color:#fff}
 
-/* Collapsible category tips so part picker stays above the fold */
+/* Category Slot Cards inside Builder */
+.csec{
+  background:var(--panel);border:1px solid var(--line);border-radius:18px;
+  padding:18px;margin-bottom:16px;
+  box-shadow:0 12px 30px rgba(0,0,0,.26);
+}
+.cname{
+  font:800 20px/1.1 var(--display);letter-spacing:.6px;text-transform:uppercase;
+  color:var(--accent-hi);margin-bottom:6px;
+}
+.cblurb{font-size:13.5px;color:var(--muted);margin-bottom:10px}
 .ctips-wrap{
-  margin:6px 0 10px;border:1px solid var(--line);border-radius:10px;
-  background:rgba(255,255,255,.02);padding:7px 12px;
+  margin:0 0 12px;border:1px solid var(--line);border-radius:10px;
+  background:rgba(255,255,255,.025);padding:8px 12px;
 }
 .ctips-wrap summary{
   cursor:pointer;font:600 12.5px/1.3 var(--body);color:var(--muted);
   list-style:none;display:flex;align-items:center;justify-content:space-between;
 }
 .ctips-wrap summary::-webkit-details-marker{display:none}
-.ctips-wrap summary::after{content:"▾";font-size:12px;color:var(--faint);transition:transform .16s}
+.ctips-wrap summary::after{content:"▾";font-size:12px;color:var(--faint)}
 .ctips-wrap[open] summary::after{transform:rotate(180deg)}
-.ctips-wrap .ctips{margin:8px 0 2px;padding-left:16px}
 
-/* ---------- 5. STATIC SEO PAGES: WIDER CONTAINER, 2-COL BIKE HERO, REFINED PART ROWS (Apple / RevZilla) ---------- */
-.tp-main{
-  width:min(1080px,94vw);margin:24px auto 56px;
+/* E-commerce style dropdown button & options */
+.dd-btn{
+  min-height:58px;border-radius:13px;padding:10px 14px;
+  background:var(--panel2);border:1px solid var(--line2);
 }
+.dd-thumb{
+  width:46px;height:46px;border-radius:10px;padding:4px;
+  background:#0e121a;border:1px solid var(--line);object-fit:contain;
+}
+.dd-opt{
+  padding:12px 14px;gap:12px;border-bottom:1px solid var(--line);
+}
+.dd-opt .pr{
+  padding:5px 9px;border-radius:7px;font:700 13px var(--mono);
+  background:var(--accent-soft);color:#ff9b73;border:1px solid rgba(255,90,31,.32);
+}
+.prow{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  margin-top:12px;padding:12px 14px;border-radius:13px;
+  background:rgba(255,255,255,.03);border:1px solid var(--line);
+}
+.pprice{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+.pr-chip{
+  padding:6px 10px;border-radius:8px;font-size:14.5px;font-weight:700;
+  background:var(--accent-soft);border:1px solid rgba(255,90,31,.36);color:#ff9b73;
+}
+.store-chip{
+  padding:6px 10px;border-radius:8px;font:600 12px/1 var(--body);
+  background:rgba(255,255,255,.06);border:1px solid var(--line);color:#e2e8f0;
+}
+.prow .buy{
+  padding:10px 16px;border-radius:10px;font:700 13.5px/1 var(--body);
+  text-decoration:none;white-space:nowrap;
+}
+
+@media(max-width:640px){
+  .wrap{padding:16px 14px 96px}
+  .stage img{max-height:200px}
+  .metrics{gap:8px}
+  .metric{padding:10px 12px}
+  .metric strong{font-size:19px}
+  .csec{padding:14px}
+  .prow .buy{width:100%;text-align:center;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+}
+
+/* ---------- 6. BIKE SEO PAGES: BIG HERO + SPEC CHIPS + UPGRADES CARD GRID ---------- */
+.tp-main{width:min(1180px,94vw);margin:22px auto 60px}
 .seo-bike-hero{
-  display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);
-  gap:clamp(22px,3.6vw,44px);align-items:center;
-  margin:14px 0 32px;padding:clamp(18px,2.5vw,28px);
-  background:linear-gradient(180deg,#121720 0%,#0d1118 100%);
-  border:1px solid var(--line);border-radius:22px;
-  box-shadow:0 24px 60px rgba(0,0,0,.38);
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);
+  gap:clamp(22px,4vw,48px);align-items:center;
+  margin:14px 0 28px;padding:clamp(20px,3vw,34px);
+  background:
+    radial-gradient(70% 60% at 25% 45%, rgba(255,90,31,.13) 0%, transparent 65%),
+    linear-gradient(180deg,#151b26 0%,#0f131b 100%);
+  border:1px solid var(--line2);border-radius:24px;
+  box-shadow:0 28px 70px rgba(0,0,0,.46);
 }
 .seo-bike-hero .seo-hero{margin:0}
+.seo-bike-hero .seo-hero img{
+  border-radius:16px;filter:drop-shadow(0 18px 28px rgba(0,0,0,.5));
+}
 .seo-bike-meta h1{
-  font:700 clamp(26px,3.4vw,38px)/1.1 var(--display);letter-spacing:-.03em;
-  margin:0 0 12px;color:var(--text);
+  font:800 clamp(32px,4.2vw,52px)/.98 var(--display);
+  letter-spacing:.2px;text-transform:uppercase;color:#fff;margin:0 0 12px;
 }
-.seo-bike-meta .seo-lede{
-  font-size:14.5px;line-height:1.58;color:var(--muted);margin:0 0 18px;
-}
+.seo-bike-meta .seo-lede{font-size:15px;line-height:1.58;color:var(--muted);margin:0 0 18px}
 .seo-bike-meta .seo-specs{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
-  gap:10px;margin:0 0 18px;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px;margin:0 0 20px;
 }
 .seo-bike-meta .seo-specs > div{
-  background:rgba(255,255,255,.03);border:1px solid var(--line);
-  border-radius:12px;padding:10px 12px;
+  background:rgba(255,255,255,.04);border:1px solid var(--line);
+  border-radius:12px;padding:11px 13px;
 }
 .seo-bike-meta .seo-specs dt{
-  font:600 11px/1 var(--body);text-transform:uppercase;letter-spacing:1.1px;
+  font:700 10.5px/1 var(--mono);text-transform:uppercase;letter-spacing:1.1px;
   color:var(--faint);margin-bottom:5px;
 }
-.seo-bike-meta .seo-specs dd{
-  margin:0;font:700 15.5px/1.2 var(--display);color:var(--text);
-}
+.seo-bike-meta .seo-specs dd{margin:0;font-size:15.5px;font-weight:700;color:#fff}
 .seo-hero-acts{display:flex;flex-direction:column;gap:10px}
-.seo-hero-acts .buybox{margin:0}
+.seo-hero-acts .buybtn{min-height:48px;border-radius:12px;font-size:15px}
 .seo-open-builder{
-  display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  padding:12px 18px;border-radius:12px;text-decoration:none!important;
-  background:rgba(255,255,255,.04);border:1px solid var(--line2);
-  color:var(--text)!important;font:600 14px/1 var(--body);
-  transition:border-color .14s,background .14s;
+  display:inline-flex;align-items:center;justify-content:center;min-height:46px;
+  padding:0 18px;border-radius:12px;text-decoration:none!important;
+  background:rgba(255,255,255,.06);border:1px solid var(--line2);
+  color:#fff!important;font:700 14px/1 var(--body);transition:all .14s;
 }
-.seo-open-builder:hover{
-  border-color:var(--accent);background:rgba(182,230,29,.08);color:var(--accent-hi)!important;
-}
-@media(max-width:860px){
-  .seo-bike-hero{grid-template-columns:1fr;padding:16px}
-}
+.seo-open-builder:hover{border-color:var(--accent);background:var(--accent-soft)}
+@media(max-width:860px){.seo-bike-hero{grid-template-columns:1fr;padding:18px}}
 
-/* Refined part rows */
-.sp-row{
+/* Category jump chips on bike pages */
+.seo-toc{
+  display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 26px;padding:14px;
   background:var(--panel);border:1px solid var(--line);border-radius:16px;
-  transition:border-color .15s,background .15s;
 }
-.sp-row:hover{border-color:var(--line2);background:var(--panel2)}
+.seo-toc a{
+  font:600 13px/1 var(--body);color:#cbd5e1!important;text-decoration:none!important;
+  padding:9px 13px;border-radius:9px;background:rgba(255,255,255,.05);
+  border:1px solid var(--line);transition:all .14s;
+}
+.seo-toc a:hover{border-color:var(--accent);background:var(--accent-soft);color:#fff!important}
 
-/* ---------- 6. FAQ, PRE-FOOTER ALERTS & STRUCTURED MULTI-COLUMN FOOTER (Stripe / Vercel) ---------- */
-.home-faq{
-  width:min(820px,92vw);margin:36px auto 12px;text-align:left;
+/* Upgrades Grid of E-Commerce Cards on Bike Pages */
+.bk-sec h2{
+  font:800 clamp(24px,3vw,32px)/1.05 var(--display);
+  letter-spacing:.4px;text-transform:uppercase;color:#fff;margin:34px 0 16px;
 }
-.home-faq details{
-  border-bottom:1px solid var(--line);padding:14px 0;
+.bk-sec .sp-list{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));
+  gap:16px;padding:0;list-style:none;
 }
-.home-faq summary{
-  font:600 15.5px/1.4 var(--body);color:var(--text);cursor:pointer;
+.bk-sec .sp-row{
+  display:flex;flex-direction:column;gap:12px;padding:16px;margin:0;
+  background:var(--panel);border:1px solid var(--line);border-radius:18px;
+  transition:border-color .16s,transform .16s,box-shadow .16s;
 }
+.bk-sec .sp-row:hover{
+  border-color:rgba(255,90,31,.55);transform:translateY(-2px);
+  box-shadow:0 16px 38px rgba(0,0,0,.42);
+}
+.sp-media{
+  position:relative;display:flex;align-items:center;justify-content:center;
+  width:100%;height:168px;border-radius:12px;padding:38px 16px 14px;
+  background:radial-gradient(circle at 50% 55%,#1f2838 0%,#10141d 100%);
+  border:1px solid var(--line);
+}
+.sp-media img{max-width:100%;max-height:100%;width:auto!important;height:auto!important;object-fit:contain;border-radius:8px;background:none!important}
+.sp-media .sp-ok,.sp-media .sp-uni,.sp-media .sp-mod{
+  position:absolute;top:9px;left:9px;margin:0;padding:4px 9px;border-radius:7px;
+  font:700 11px/1 var(--mono);letter-spacing:.3px;
+}
+.sp-ok{background:rgba(34,197,94,.16);border:1px solid rgba(34,197,94,.42);color:#86efac}
+.sp-uni{background:rgba(59,130,246,.16);border:1px solid rgba(59,130,246,.42);color:#93c5fd}
+.sp-mod{background:rgba(245,158,11,.16);border:1px solid rgba(245,158,11,.42);color:#fcd34d}
+.bk-sec .sp-info{display:flex;flex-direction:column;gap:8px;flex:1}
+.bk-sec .sp-info strong a{
+  font:700 15.5px/1.32 var(--body);color:#fff!important;text-decoration:none;
+}
+.bk-sec .sp-info strong a:hover{color:var(--accent-hi)!important}
+.sp-chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.sp-chips .sp-price{
+  padding:5px 9px;border-radius:7px;font-size:14px;font-weight:700;
+  background:var(--accent-soft);border:1px solid rgba(255,90,31,.38);color:#ff9b73;
+}
+.sp-store{
+  padding:5px 9px;border-radius:7px;font:600 11.5px/1 var(--body);
+  background:rgba(255,255,255,.06);border:1px solid var(--line);color:#cbd5e1;
+}
+.bk-sec .sp-chk{font-size:11.5px;color:var(--faint)}
+.bk-sec .sp-act{
+  display:grid;grid-template-columns:1fr auto;gap:8px;width:100%;padding:0!important;margin-top:auto;
+}
+.bk-sec .sp-act .sbuy,.bk-sec .sp-act .rb{
+  display:inline-flex;align-items:center;justify-content:center;min-height:42px;
+  padding:0 14px;border-radius:10px;font:700 13.5px/1 var(--body);text-decoration:none!important;
+  background:linear-gradient(180deg,var(--accent-hi),var(--accent))!important;
+  color:#fff!important;border:0!important;
+}
+.bk-sec .sp-act .sp-open{
+  display:inline-flex;align-items:center;justify-content:center;min-height:42px;
+  padding:0 12px;border-radius:10px;font:600 12.5px/1 var(--body);text-decoration:none!important;
+  background:rgba(255,255,255,.05);border:1px solid var(--line2);color:#e2e8f0!important;
+  white-space:nowrap;
+}
+.bk-sec .sp-act .sp-open:hover{border-color:var(--accent);color:#fff!important}
+
+/* ---------- 7. FAQ, ALERTS & STRUCTURED FOOTER ---------- */
+.home-faq{width:min(900px,100%);margin:40px auto 12px;text-align:left}
+.home-faq h2{font:800 30px/1 var(--display);text-transform:uppercase;letter-spacing:.4px;color:#fff;margin-bottom:14px}
+.home-faq details{border-bottom:1px solid var(--line);padding:15px 0}
+.home-faq summary{font:600 15.5px/1.4 var(--body);color:#fff;cursor:pointer}
 .alerts-box{
-  width:min(960px,92vw);margin:36px auto 44px;padding:clamp(20px,3vw,30px);
+  width:min(1040px,94vw);margin:38px auto 48px;padding:clamp(22px,3vw,32px);
   border:1px solid var(--line2);border-radius:20px;
-  background:linear-gradient(180deg,#121822 0%,#0e131b 100%);
-  box-shadow:0 18px 46px rgba(0,0,0,.32);
+  background:linear-gradient(180deg,#151b26 0%,#10141c 100%);
+  box-shadow:0 20px 50px rgba(0,0,0,.36);
 }
-.alerts-box h2{letter-spacing:-.4px}
+.alerts-box h2{font:800 28px/1 var(--display);text-transform:uppercase;letter-spacing:.4px;color:#fff;margin:0 0 6px}
 .sitefoot.sitefoot-pro{
-  display:block;width:100%;margin-top:20px;padding:44px clamp(18px,4vw,44px) 32px;
+  display:block;width:100%;margin-top:20px;padding:48px clamp(18px,4vw,44px) 34px;
   border-top:1px solid var(--line);background:#07090d;text-align:left;
 }
 .sf-inner{
-  max-width:1120px;margin:0 auto 28px;
+  max-width:1180px;margin:0 auto 28px;
   display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));
   gap:28px 36px;
 }
-.sf-brand p{
-  margin:12px 0 10px;max-width:300px;font-size:13.5px;line-height:1.55;color:var(--muted);
-}
-.sf-mail{
-  font:600 13px var(--body);color:var(--accent-hi)!important;
-}
+.sf-brand p{margin:12px 0 10px;max-width:300px;font-size:13.5px;line-height:1.55;color:var(--muted)}
+.sf-mail{font:600 13px var(--mono);color:var(--accent-hi)!important}
 .sf-col{display:flex;flex-direction:column;gap:8px}
-.sf-col h3{
-  margin:0 0 4px;font:700 11.5px/1 var(--body);letter-spacing:1.4px;
-  text-transform:uppercase;color:var(--faint);
-}
-.sf-col a{
-  font:500 13.5px/1.4 var(--body);color:var(--muted);text-decoration:none;
-}
-.sf-col a:hover{color:var(--text)}
-.sf-bot{
-  max-width:1120px;margin:0 auto;padding-top:18px;border-top:1px solid var(--line);
-  font-size:12px;color:var(--faint);
-}
-@media(max-width:780px){
-  .sf-inner{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .sf-brand{grid-column:1/-1}
-}
-@media(max-width:460px){
-  .sf-inner{grid-template-columns:1fr}
-}
+.sf-col h3{margin:0 0 4px;font:700 11.5px/1 var(--mono);letter-spacing:1.4px;text-transform:uppercase;color:var(--faint)}
+.sf-col a{font:500 13.5px/1.4 var(--body);color:var(--muted);text-decoration:none}
+.sf-col a:hover{color:#fff}
+.sf-bot{max-width:1180px;margin:0 auto;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--faint)}
+@media(max-width:780px){.sf-inner{grid-template-columns:repeat(2,minmax(0,1fr))}.sf-brand{grid-column:1/-1}}
+@media(max-width:460px){.sf-inner{grid-template-columns:1fr}}
