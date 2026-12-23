@@ -701,6 +701,33 @@ function renderStep(){
   if(state.step < 0) state.step = 0;
   var host = $('stepBody'); host.innerHTML='';
   var b = bike(), n = GROUPS.length;
+  var sb = document.querySelector('#wizard .stepbar');
+  if(sb){
+    var pills = document.getElementById('stepPills');
+    if(!pills){ pills = document.createElement('div'); pills.id = 'stepPills'; pills.className = 'step-pills'; pills.setAttribute('role','tablist'); sb.appendChild(pills); }
+    pills.innerHTML = '';
+    GROUPS.forEach(function(gr, idx){
+      var cnt = 0;
+      gr.cats.forEach(function(cid){ if(state.sel && state.sel[cid]) cnt++; });
+      var bt = document.createElement('button');
+      bt.type = 'button';
+      bt.className = 'step-pill' + (idx===state.step ? ' on' : '') + (cnt ? ' has' : '');
+      var spn = document.createElement('span'); spn.className='sp-n'; spn.textContent = String(idx+1);
+      bt.appendChild(spn);
+      bt.appendChild(document.createTextNode(' ' + gr.name));
+      if(cnt){ var em = document.createElement('em'); em.className='sp-c'; em.textContent = String(cnt); bt.appendChild(em); }
+      bt.addEventListener('click', function(){ state.step = idx; renderStep(); });
+      pills.appendChild(bt);
+    });
+    var rev = document.createElement('button');
+    rev.type = 'button';
+    rev.className = 'step-pill' + (state.step===n ? ' on' : '');
+    rev.textContent = 'Review';
+    rev.addEventListener('click', function(){ state.step = n; renderStep(); });
+    pills.appendChild(rev);
+    var activePill = pills.querySelector('.step-pill.on');
+    if(activePill && activePill.scrollIntoView) activePill.scrollIntoView({block:'nearest', inline:'nearest'});
+  }
   if(state.step < n){
     var g = GROUPS[state.step];
     var tg = document.createElement('label'); tg.className='showall';
@@ -715,9 +742,13 @@ function renderStep(){
       var nm = document.createElement('div'); nm.className='cname'; nm.textContent = c.name; head.appendChild(nm);
       if(c.blurb){ var bl = document.createElement('div'); bl.className='cblurb'; bl.textContent = c.blurb; head.appendChild(bl); }
       if(c.tips && c.tips.length){
+        var det = document.createElement('details'); det.className='ctips-wrap';
+        var sum = document.createElement('summary'); sum.textContent = 'Fitment & buying tips ('+c.tips.length+')';
+        det.appendChild(sum);
         var ul = document.createElement('ul'); ul.className='ctips';
         c.tips.forEach(function(t){ var li = document.createElement('li'); li.textContent = t; ul.appendChild(li); });
-        head.appendChild(ul);
+        det.appendChild(ul);
+        head.appendChild(det);
       }
       sec.appendChild(head);
       renderPick(c, b, sec);

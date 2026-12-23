@@ -126,10 +126,10 @@ function paintBikeChips(){
     var ic = el('span','ux-bike-ic'); ic.setAttribute('aria-hidden','true');
     ic.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17" r="3.5"/><circle cx="18.5" cy="17" r="3.5"/><path d="M5.5 17 9 9h5l4.5 8M9 9 7.5 6H5m9 3 1.5-3H18"/></svg>';
     b.appendChild(ic);
-    var t = el('span','ux-bike-t', id ? shortName(bikeNameOf(id)) : 'Pick your bike');
+    var t = el('span','ux-bike-t', id ? shortName(bikeNameOf(id)) : 'My bike');
     b.appendChild(t);
     b.classList.toggle('set', !!id);
-    b.setAttribute('aria-label', id ? 'Your bike: '+bikeNameOf(id)+'. Change bike' : 'Pick your bike');
+    b.setAttribute('aria-label', id ? 'Your bike: '+bikeNameOf(id)+'. Change bike' : 'My bike');
   });
 }
 
@@ -201,7 +201,7 @@ function openPicker(fromChip){
   requestAnimationFrame(function(){ pickCard.classList.add('in'); });
 }
 function closePicker(){ if(pickCard){ pickCard.hidden = true; } }
-function maybeFirstVisit(){
+function maybeFirstVisit(){ return; /* user-initiated via My bike pill */ 
   if(myBike() || lsGet('pickDone', 0)) return;
   if(/^#\{|^#%7B/i.test(location.hash)) return; /* opened a shared build: don't interrupt */
   var fired = false;

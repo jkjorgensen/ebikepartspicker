@@ -1156,3 +1156,407 @@ html.ux-lock,html.ux-lock body{overflow:hidden}
 .seo-cmp .pp-tab th[scope=row]{text-align:left;color:var(--muted);font-weight:600}
 .seo-faq h3{font-size:16px;margin:18px 0 6px}
 .seo-faq p{color:var(--muted);margin:0 0 6px;line-height:1.55}
+
+
+/* ==========================================================================
+   PRO DESIGN & FLOW OVERHAUL (v4.17.73)
+   Inspired by Linear, Stripe, Vercel, PCPartPicker, RevZilla, Rivian/Stark
+   ========================================================================== */
+:root{
+  --bg:#090b0f;
+  --bg2:#0e1218;
+  --panel:#11161f;
+  --panel2:#161d28;
+  --line:rgba(255,255,255,.08);
+  --line2:rgba(255,255,255,.14);
+  --text:#f4f7f5;
+  --muted:#9aa5b1;
+  --faint:#65707d;
+}
+body{
+  background:
+    radial-gradient(64% 36% at 50% -4%, rgba(182,230,29,.08) 0%, transparent 68%),
+    radial-gradient(60% 42% at 88% 108%, rgba(56,98,138,.16) 0%, transparent 62%),
+    var(--bg);
+}
+
+/* Tabular numerals everywhere numbers matter (Stripe / PCPartPicker) */
+.stat strong,.metric strong,.sp-price,.seo-specs dd,.pop-card small,.tp-table td{
+  font-variant-numeric:tabular-nums;
+}
+
+/* ---------- 1. UNIFIED GLASS HEADER (Home, Builder, Static SEO pages) ---------- */
+.ux-strip{
+  position:fixed;top:0;left:0;right:0;z-index:40;
+  background:rgba(9,11,15,.82);
+  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--line);
+  padding:calc(11px + env(safe-area-inset-top)) clamp(16px,4vw,40px) 11px;
+  gap:16px;
+}
+.ux-nav,.tp-topnav{
+  display:flex;align-items:center;gap:4px;margin-left:18px;
+}
+.ux-nav a,.tp-topnav a{
+  color:var(--muted);text-decoration:none;font:600 13.5px/1 var(--body);
+  padding:8px 12px;border-radius:999px;transition:color .14s,background .14s;
+  white-space:nowrap;
+}
+.ux-nav a:hover,.tp-topnav a:hover{
+  color:var(--text);background:rgba(255,255,255,.06);
+}
+.topbar{
+  background:rgba(9,11,15,.84);
+  border-bottom:1px solid var(--line);
+  padding:11px clamp(16px,4vw,40px);
+}
+.tabs{
+  background:rgba(255,255,255,.035);
+  border:1px solid var(--line);
+  padding:3px;gap:2px;
+}
+.tab{
+  font:600 13.5px var(--body);padding:8px 15px;
+}
+.ux-sbtn,.ux-bike{
+  height:36px;padding:0 13px;font-size:13px;
+  background:rgba(255,255,255,.04);border:1px solid var(--line2);
+}
+.ux-sbtn:hover,.ux-bike:hover{
+  background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.24);
+}
+.ux-bike:not(.set){
+  border-color:rgba(182,230,29,.42);background:rgba(182,230,29,.08);color:var(--accent-hi);
+}
+.suggestbtn{
+  height:36px;padding:0 14px;border-radius:999px;font-size:13px;
+  border:1px solid var(--line2);background:rgba(255,255,255,.04);color:var(--text);
+}
+.suggestbtn:hover{border-color:rgba(255,255,255,.28);background:rgba(255,255,255,.08)}
+
+/* Static SEO / trust header unified with Home & Builder */
+.tp-head{
+  position:sticky;top:0;z-index:40;width:100%;max-width:none;margin:0;
+  padding:11px clamp(16px,4vw,40px);
+  background:rgba(9,11,15,.84);
+  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:14px;flex-wrap:nowrap;
+}
+.tp-brand.logo{
+  display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);flex:none;
+}
+.tp-head .ux-tools{margin-left:auto}
+.tp-back{
+  flex:none;display:inline-flex;align-items:center;height:36px;padding:0 14px;
+  border-radius:999px;background:var(--accent);color:var(--accent-ink)!important;
+  font:700 13px/1 var(--body);text-decoration:none!important;white-space:nowrap;
+  transition:filter .14s,transform .14s;
+}
+.tp-back:hover{filter:brightness(1.06);transform:translateY(-1px)}
+
+@media(max-width:980px){
+  .ux-nav,.tp-topnav{display:none}
+}
+@media(max-width:640px){
+  .ux-strip,.tp-head{padding:10px 14px;gap:8px}
+  .ux-sbtn{width:36px;height:36px;padding:0}
+  .ux-bike{max-width:160px;height:36px;padding:0 11px;font-size:12.5px}
+  .tp-back{height:36px;padding:0 11px;font-size:12.5px}
+  .tp-head .wordmark{font-size:15.5px}
+  .topbar .tabs{
+    -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 90%,transparent 100%);
+    mask-image:linear-gradient(90deg,#000 0%,#000 90%,transparent 100%);
+    padding-right:24px;
+  }
+}
+@media(max-width:420px){
+  .ux-bike{max-width:148px}
+  .tp-head .wordmark{display:none}
+}
+
+/* ---------- 2. HERO TYPOGRAPHY, COMMAND BAR & TRUST STRIP (Linear / Rivian / Stripe) ---------- */
+.start{
+  padding-top:clamp(94px,11vh,124px);
+}
+.start .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 14px;border-radius:999px;
+  background:rgba(182,230,29,.08);border:1px solid rgba(182,230,29,.22);
+  color:var(--accent-hi);font:700 11px/1 var(--body);letter-spacing:2.2px;
+  margin-bottom:20px;
+}
+body .start .display{
+  color:#f5f7fa;
+  font:700 clamp(38px,6vw,72px)/1.03 var(--display);
+  letter-spacing:-.035em;
+  max-width:18ch;
+  margin:0 auto 16px;
+}
+body .start .display span{
+  color:inherit;
+  background:none;
+  padding-bottom:0;
+}
+body .start .display .hl,
+body .start .display .hl span{
+  color:var(--accent-hi);
+}
+.start .tagline{
+  margin:0 auto 28px;max-width:540px;
+  font-size:clamp(15.5px,1.8vw,18.5px);line-height:1.5;color:#a8b3bf;
+}
+
+/* Elevated bike-picker command bar */
+.start-cta-row{
+  align-items:center;gap:8px;
+  width:min(680px,94vw);margin:0 auto 16px;padding:7px 7px 7px 16px;
+  background:var(--panel);border:1px solid var(--line2);border-radius:18px;
+  box-shadow:0 20px 54px rgba(0,0,0,.48),inset 0 1px 0 rgba(255,255,255,.05);
+}
+.start-cta-row .havebike{
+  font:600 12.5px/1 var(--body);color:var(--faint);text-transform:uppercase;
+  letter-spacing:.8px;white-space:nowrap;margin:0;
+}
+.start-cta-row .start-combo input{
+  background:transparent;border:0;box-shadow:none;padding:12px 34px 12px 8px;
+  font-size:15px;color:var(--text);
+}
+.start-cta-row .start-combo input:focus{
+  box-shadow:none;outline:none;
+}
+.start-cta-row:focus-within{
+  border-color:rgba(182,230,29,.55);
+  box-shadow:0 0 0 3px rgba(182,230,29,.14),0 20px 54px rgba(0,0,0,.5);
+}
+.start-cta-row .cta{
+  border-radius:12px;padding:13px 26px;font-size:14.5px;
+  box-shadow:0 4px 18px rgba(182,230,29,.25),inset 0 1px 0 rgba(255,255,255,.45);
+}
+@media(max-width:640px){
+  .start-cta-row{
+    flex-direction:column;align-items:stretch;padding:10px;gap:8px;border-radius:16px;
+  }
+  .start-cta-row .havebike{text-align:left;padding:2px 4px 0}
+  .start-cta-row .start-combo input{
+    background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:11px;padding:12px 34px 12px 12px;
+  }
+  .start-cta-row .cta{width:100%}
+}
+
+.newhere{margin:0 auto 22px}
+.quizlink{
+  font-size:13.5px;color:var(--muted);padding:6px 12px;border-radius:999px;
+  transition:background .14s;
+}
+.quizlink:hover{background:rgba(255,255,255,.04)}
+
+/* Compact, scannable stat strip */
+.start .stats{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:1px;width:min(680px,94vw);margin:14px auto 16px;
+  background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;
+}
+.start .stat{
+  background:var(--panel);padding:14px 10px;gap:4px;align-items:center;
+}
+.start .stat strong{
+  font:700 clamp(20px,2.5vw,26px)/1.1 var(--display);letter-spacing:-.5px;color:var(--text);
+}
+.start .stat.stat-trust strong{
+  font-size:clamp(14px,1.7vw,17px);color:var(--accent-hi);padding-top:4px;
+}
+.start .stat small{
+  font:600 10.5px/1 var(--body);letter-spacing:1.4px;color:var(--faint);
+}
+@media(max-width:560px){
+  .start .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+/* Subtle editorial trust line instead of hero wall-of-text */
+.home-intro{
+  max-width:660px;margin:0 auto 14px;padding:0 8px;
+  font-size:12.5px;line-height:1.55;color:var(--faint);
+}
+.home-intro a{color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.home-intro a:hover{color:var(--accent-hi)}
+
+/* ---------- 3. POPULAR BIKES CARDS (Apple / Stark Future) ---------- */
+.pop-grid{gap:16px}
+.pop-card{
+  background:linear-gradient(180deg,#131923 0%,#0f141c 100%);
+  border:1px solid var(--line);border-radius:18px;padding:16px;
+  transition:border-color .18s,transform .18s,box-shadow .18s;
+}
+.pop-card:hover{
+  border-color:rgba(182,230,29,.45);
+  box-shadow:0 16px 40px rgba(0,0,0,.45),0 0 0 1px rgba(182,230,29,.18);
+}
+.pop-card strong{font:700 16px/1.25 var(--display);letter-spacing:-.2px;color:var(--text)}
+.pop-card small{
+  display:inline-flex;align-items:center;margin-top:6px;
+  font:600 12.5px/1 var(--body);color:var(--muted);
+  background:rgba(255,255,255,.04);border:1px solid var(--line);
+  border-radius:999px;padding:5px 10px;width:max-content;
+}
+
+/* ---------- 4. BUILDER FLOW: QUICK-JUMP PILLS, COLLAPSIBLE TIPS, CRISP METRICS (PCPartPicker / Linear) ---------- */
+.metric{
+  background:var(--panel);border:1px solid var(--line);border-radius:14px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.04);
+}
+.metric small{letter-spacing:1.3px;color:var(--faint)}
+.metric strong{letter-spacing:-.6px}
+
+.step-pills{
+  display:flex;gap:6px;overflow-x:auto;padding:10px 0 4px;margin-top:6px;
+  scrollbar-width:none;-ms-overflow-style:none;
+}
+.step-pills::-webkit-scrollbar{display:none}
+.step-pill{
+  flex:none;display:inline-flex;align-items:center;gap:6px;
+  padding:7px 12px;border-radius:999px;cursor:pointer;
+  background:var(--panel);border:1px solid var(--line);color:var(--muted);
+  font:600 12.5px/1 var(--body);transition:all .14s;white-space:nowrap;
+}
+.step-pill:hover{border-color:var(--line2);color:var(--text);background:var(--panel2)}
+.step-pill .sp-n{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:18px;height:18px;border-radius:50%;font-size:11px;
+  background:rgba(255,255,255,.07);color:var(--muted);
+}
+.step-pill.has{border-color:rgba(182,230,29,.35);color:var(--text)}
+.step-pill .sp-c{
+  font-style:normal;font-size:11px;font-weight:700;padding:2px 6px;border-radius:999px;
+  background:rgba(182,230,29,.16);color:var(--accent-hi);
+}
+.step-pill.on{
+  background:var(--accent);border-color:var(--accent);color:var(--accent-ink);
+}
+.step-pill.on .sp-n{background:rgba(0,0,0,.16);color:var(--accent-ink)}
+.step-pill.on .sp-c{background:rgba(0,0,0,.18);color:var(--accent-ink)}
+
+/* Collapsible category tips so part picker stays above the fold */
+.ctips-wrap{
+  margin:6px 0 10px;border:1px solid var(--line);border-radius:10px;
+  background:rgba(255,255,255,.02);padding:7px 12px;
+}
+.ctips-wrap summary{
+  cursor:pointer;font:600 12.5px/1.3 var(--body);color:var(--muted);
+  list-style:none;display:flex;align-items:center;justify-content:space-between;
+}
+.ctips-wrap summary::-webkit-details-marker{display:none}
+.ctips-wrap summary::after{content:"▾";font-size:12px;color:var(--faint);transition:transform .16s}
+.ctips-wrap[open] summary::after{transform:rotate(180deg)}
+.ctips-wrap .ctips{margin:8px 0 2px;padding-left:16px}
+
+/* ---------- 5. STATIC SEO PAGES: WIDER CONTAINER, 2-COL BIKE HERO, REFINED PART ROWS (Apple / RevZilla) ---------- */
+.tp-main{
+  width:min(1080px,94vw);margin:24px auto 56px;
+}
+.seo-bike-hero{
+  display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);
+  gap:clamp(22px,3.6vw,44px);align-items:center;
+  margin:14px 0 32px;padding:clamp(18px,2.5vw,28px);
+  background:linear-gradient(180deg,#121720 0%,#0d1118 100%);
+  border:1px solid var(--line);border-radius:22px;
+  box-shadow:0 24px 60px rgba(0,0,0,.38);
+}
+.seo-bike-hero .seo-hero{margin:0}
+.seo-bike-meta h1{
+  font:700 clamp(26px,3.4vw,38px)/1.1 var(--display);letter-spacing:-.03em;
+  margin:0 0 12px;color:var(--text);
+}
+.seo-bike-meta .seo-lede{
+  font-size:14.5px;line-height:1.58;color:var(--muted);margin:0 0 18px;
+}
+.seo-bike-meta .seo-specs{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+  gap:10px;margin:0 0 18px;
+}
+.seo-bike-meta .seo-specs > div{
+  background:rgba(255,255,255,.03);border:1px solid var(--line);
+  border-radius:12px;padding:10px 12px;
+}
+.seo-bike-meta .seo-specs dt{
+  font:600 11px/1 var(--body);text-transform:uppercase;letter-spacing:1.1px;
+  color:var(--faint);margin-bottom:5px;
+}
+.seo-bike-meta .seo-specs dd{
+  margin:0;font:700 15.5px/1.2 var(--display);color:var(--text);
+}
+.seo-hero-acts{display:flex;flex-direction:column;gap:10px}
+.seo-hero-acts .buybox{margin:0}
+.seo-open-builder{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 18px;border-radius:12px;text-decoration:none!important;
+  background:rgba(255,255,255,.04);border:1px solid var(--line2);
+  color:var(--text)!important;font:600 14px/1 var(--body);
+  transition:border-color .14s,background .14s;
+}
+.seo-open-builder:hover{
+  border-color:var(--accent);background:rgba(182,230,29,.08);color:var(--accent-hi)!important;
+}
+@media(max-width:860px){
+  .seo-bike-hero{grid-template-columns:1fr;padding:16px}
+}
+
+/* Refined part rows */
+.sp-row{
+  background:var(--panel);border:1px solid var(--line);border-radius:16px;
+  transition:border-color .15s,background .15s;
+}
+.sp-row:hover{border-color:var(--line2);background:var(--panel2)}
+
+/* ---------- 6. FAQ, PRE-FOOTER ALERTS & STRUCTURED MULTI-COLUMN FOOTER (Stripe / Vercel) ---------- */
+.home-faq{
+  width:min(820px,92vw);margin:36px auto 12px;text-align:left;
+}
+.home-faq details{
+  border-bottom:1px solid var(--line);padding:14px 0;
+}
+.home-faq summary{
+  font:600 15.5px/1.4 var(--body);color:var(--text);cursor:pointer;
+}
+.alerts-box{
+  width:min(960px,92vw);margin:36px auto 44px;padding:clamp(20px,3vw,30px);
+  border:1px solid var(--line2);border-radius:20px;
+  background:linear-gradient(180deg,#121822 0%,#0e131b 100%);
+  box-shadow:0 18px 46px rgba(0,0,0,.32);
+}
+.alerts-box h2{letter-spacing:-.4px}
+.sitefoot.sitefoot-pro{
+  display:block;width:100%;margin-top:20px;padding:44px clamp(18px,4vw,44px) 32px;
+  border-top:1px solid var(--line);background:#07090d;text-align:left;
+}
+.sf-inner{
+  max-width:1120px;margin:0 auto 28px;
+  display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));
+  gap:28px 36px;
+}
+.sf-brand p{
+  margin:12px 0 10px;max-width:300px;font-size:13.5px;line-height:1.55;color:var(--muted);
+}
+.sf-mail{
+  font:600 13px var(--body);color:var(--accent-hi)!important;
+}
+.sf-col{display:flex;flex-direction:column;gap:8px}
+.sf-col h3{
+  margin:0 0 4px;font:700 11.5px/1 var(--body);letter-spacing:1.4px;
+  text-transform:uppercase;color:var(--faint);
+}
+.sf-col a{
+  font:500 13.5px/1.4 var(--body);color:var(--muted);text-decoration:none;
+}
+.sf-col a:hover{color:var(--text)}
+.sf-bot{
+  max-width:1120px;margin:0 auto;padding-top:18px;border-top:1px solid var(--line);
+  font-size:12px;color:var(--faint);
+}
+@media(max-width:780px){
+  .sf-inner{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sf-brand{grid-column:1/-1}
+}
+@media(max-width:460px){
+  .sf-inner{grid-template-columns:1fr}
+}

@@ -1,7 +1,7 @@
 """Generate static crawlable pages from the app data. Run: python scripts/seo_extract.py /tmp/seo.json && python scripts/build_seo.py /tmp/seo.json"""
 import json,sys,os,html,shutil,urllib.parse,re,glob as _glob
 D=json.load(open(sys.argv[1])); ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE='https://ebikepartspicker.net'; V='4.17.72'; IMGV='4.5.0'; TODAY='2026-12-22'; STOCK_CHECKED='Dec 21, 2026'
+BASE='https://ebikepartspicker.net'; V='4.17.73'; IMGV='4.5.0'; TODAY='2026-12-22'; STOCK_CHECKED='Dec 22, 2026'
 # PWA service-worker registration snippet (plain string, NOT an f-string:
 # its braces would break the page() f-string below).
 SWREG="<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>"
@@ -93,7 +93,7 @@ def ppath(cat,pid): return f'/parts/{cat}/{CANONPID.get(pid,pid)}/'
 def fitattrs(pid):
   f=FIT.get(pid,{}); g=lambda st:' '.join(k for k,v in f.items() if v==st)
   return f' data-pid="{e(pid)}" data-fit="{g("confirmed")}" data-mod="{g("requires_mod")}" data-no="{g("no_fit")}"'
-TOOLS='<div class="ux-tools"><button type="button" class="ux-sbtn" data-ux-search aria-label="Search parts, bikes and categories"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ux-sbtn-t">Search</span><kbd>/</kbd></button><button type="button" class="ux-bike" data-ux-bike><span class="ux-bike-t">Pick your bike</span></button></div>'
+TOOLS='<div class="ux-tools"><button type="button" class="ux-sbtn" data-ux-search aria-label="Search parts, bikes and categories"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ux-sbtn-t">Search</span><kbd>/</kbd></button><button type="button" class="ux-bike" data-ux-bike><span class="ux-bike-t">My bike</span></button></div>'
 CAT={c['id']:c for c in D['cats']}; BK={b['id']:b for b in D['bikes']}
 TIER={'budget':'Budget','smart':'Smart money','dream':'Dream'}
 def host(u):
@@ -168,7 +168,7 @@ def page(path,title,desc,body,crumbs,img=None,ld_extra=None,preload='',robots=No
 {FONTS}{preload}
 <script type="application/ld+json">{json.dumps(lds if len(lds)>1 else bl,ensure_ascii=False)}</script>
 </head><body class="tp seo">
-<header class="tp-head"><a class="tp-brand" href="/">eBikePartsPicker</a>{TOOLS}<a class="tp-back" href="/">Open the parts builder \u2192</a></header>
+<header class="tp-head"><a class="tp-brand logo" href="/"><span class="logo-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" fill="currentColor"/></svg></span><span class="wordmark">ebikepartspicker</span></a><nav class="tp-topnav" aria-label="Primary"><a href="/bikes/">Bikes</a><a href="/parts/">Parts</a><a href="/compare/">Compare</a><a href="/power/">Power</a></nav>{TOOLS}<a class="tp-back" href="/">Builder \u2192</a></header>
 <main class="tp-main seo-main"><nav class="crumbs">{cr}</nav>{body}
 <p class="seo-fine">Prices and stock were checked on the retailer\u2019s page on the date shown and can change. Confirm fitment, price and stock before you buy. Some links are affiliate links{AFF}.</p></main>
 <footer class="sitefoot tp-foot"><nav class="tp-nav">{nav}</nav></footer>
@@ -327,12 +327,16 @@ for b in seo_bikes:
   extra=(f'<h2>Build guides</h2><ul class="seo-links">{gl}</ul>' if gl else '')+(f'<p><a href="/power/#{bid}">Power upgrades for the {e(b["name"])}</a></p>' if bid in power_bikes else '')+''.join(f'<p><a href="/guides/{_bg["slug"]}/">Best upgrades for the {e(b["name"])}: guide</a></p>' for _bg in BIKE_GUIDES if _bg['bike']==bid)
   toc=' '.join(f'<a href="#{c["id"]}">{e(c["name"])}</a>' for c,_ in cats)
   secs=''.join(f'<section id="{c["id"]}" class="bk-sec" style="--n:{len(ps)}"><h2>{e(c["name"])} for the {e(b["name"])}</h2><ul class="sp-list" data-ux-fitlist>{"".join(partrow(p,bid) for p in ps)}</ul></section>' for c,ps in cats)
-  body=f"""<h1>{e(b['name'])} upgrades &amp; parts</h1>
+  body=f"""<section class="seo-bike-hero">
+<figure class="seo-hero" data-ux-pagebike="{e(bid)}" data-name="{e(b['name'])}"><img src="/img/bikes/{pimg}-800.webp?v={IMGV}" srcset="/img/bikes/{pimg}-800.webp?v={IMGV} 800w, /img/bikes/{pimg}.webp?v={IMGV} 1600w" sizes="(max-width: 900px) 100vw, 640px" fetchpriority="high" decoding="async" alt="{e(b['name'])} electric dirt bike" width="1600" height="1000"></figure>
+<div class="seo-bike-meta">
+<h1>{e(b['name'])} upgrades &amp; parts</h1>
 <p class="seo-lede">{lede}</p>
-<figure class="seo-hero" data-ux-pagebike="{e(bid)}" data-name="{e(b['name'])}"><img src="/img/bikes/{pimg}-800.webp?v={IMGV}" srcset="/img/bikes/{pimg}-800.webp?v={IMGV} 800w, /img/bikes/{pimg}.webp?v={IMGV} 1600w" sizes="(max-width: 900px) 100vw, 720px" fetchpriority="high" decoding="async" alt="{e(b['name'])} electric dirt bike" width="1600" height="1000"></figure>
 <dl class="seo-specs">{specs}</dl>
-{owner_reports_html(bid)}{mfr_specs_html(bid,b['name'])}{bikebuy}
-<p class="seo-cta"><a class="cta" href="{e(builder(bid))}">Build your {e(b['name'])}</a></p>
+<div class="seo-hero-acts">{bikebuy}<a class="seo-open-builder" href="{e(builder(bid))}">Customize in Parts Builder →</a></div>
+</div>
+</section>
+{owner_reports_html(bid)}{mfr_specs_html(bid,b['name'])}
 {extra}<nav class="seo-toc">{toc}</nav>{secs}
 {faqh}{G.guide_bike_buy(b,BUY_URLS,bike_buy_html)}<p>{FM}<a href="/bikes/">All bikes</a></p>"""
   shown=parts[:100]

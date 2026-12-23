@@ -48,7 +48,7 @@
   });
 })();
 </script>
-<link rel="stylesheet" href="styles.css?v=4.17.72">
+<link rel="stylesheet" href="styles.css?v=4.17.73">
 <link rel="stylesheet" href="motion.css?v=6.0.3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -61,28 +61,29 @@
 
 <!-- START PAGE -->
 <div id="start" class="start">
-  <div class="ux-strip"><a class="logo ux-logo" href="/" aria-label="eBikePartsPicker home"><span class="logo-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" fill="currentColor"/></svg></span><span class="wordmark">ebikepartspicker</span></a><div class="ux-tools"><button type="button" class="ux-sbtn" data-ux-search aria-label="Search parts, bikes and categories"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ux-sbtn-t">Search</span><kbd>/</kbd></button><button type="button" class="ux-bike" data-ux-bike><span class="ux-bike-t">Pick your bike</span></button></div></div>
+  <header class="ux-strip"><a class="logo ux-logo" href="/" aria-label="eBikePartsPicker home"><span class="logo-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" fill="currentColor"/></svg></span><span class="wordmark">ebikepartspicker</span></a><nav class="ux-nav" aria-label="Primary"><a href="/bikes/">Bikes</a><a href="/parts/">Parts</a><a href="/compare/">Compare</a><a href="/power/">Power</a><a href="/upcoming/">Upcoming</a></nav><div class="ux-tools"><button type="button" class="ux-sbtn" data-ux-search aria-label="Search parts, bikes and categories"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ux-sbtn-t">Search</span><kbd>/</kbd></button><button type="button" class="ux-bike" data-ux-bike><span class="ux-bike-t">My bike</span></button></div></header>
   <div class="eyebrow">The e-moto parts builder</div>
-  <h1 class="display">Build your e-moto, <span>part by part.</span></h1>
-  <p class="tagline">Real parts, real prices, real fitment. Free, no sign-up.</p>
-  <p class="home-intro">eBikePartsPicker is a free e-moto parts builder. It covers 52 bikes and 2,617 aftermarket parts in 23 categories. Every part has a fit status — Confirmed, Likely, Needs mod, Doesn’t fit, or Unknown — with a source. <a href="/fitment-methodology">How fitment is confirmed</a>. Stock was last checked <span id="homeCheckedDate">Dec 22, 2026</span>. Prices are estimates — verify price, stock and fitment with the seller before you buy.</p>
-    <div class="start-cta-row">
-    <span class="havebike">Already have a bike?</span>
+  <h1 class="display">Build your e-moto, <span class="hl">part by part.</span></h1>
+  <p class="tagline">Real parts, real prices, verified fitment. Free, no sign-up.</p>
+  <div class="start-cta-row">
+    <span class="havebike">Your bike</span>
     <div class="combobox start-combo">
-      <input id="startBikeInput" type="text" placeholder="Type your bike…" autocomplete="off" aria-label="Type to find your bike">
+      <input id="startBikeInput" type="text" placeholder="Search 52 e-motos (e.g. Ultra Bee, Light Bee, Bonnell)…" autocomplete="off" aria-label="Type to find your bike">
       <div class="combo-list" id="startBikeList" hidden></div>
     </div>
     <button id="btnStart" class="cta">Start building</button>
   </div>
   <div class="newhere">
-    <button id="btnQuiz" class="quizlink">Shopping your first e-moto? <span>Answer 9 quick questions — find my e-moto →</span></button>
+    <button id="btnQuiz" class="quizlink">Shopping your first e-moto? <span>Take the 9-question Bike Finder →</span></button>
   </div>
   <div class="sizechips" id="startSizeChips" aria-label="Filter bikes by size"></div>
   <div class="stats">
     <div class="stat"><strong id="statBikes">52</strong><small>bikes</small></div>
-    <div class="stat"><strong id="statParts">2617</strong><small>parts</small></div>
+    <div class="stat"><strong id="statParts">2,617</strong><small>parts</small></div>
     <div class="stat"><strong id="statCats">23</strong><small>categories</small></div>
+    <div class="stat stat-trust"><strong id="homeCheckedDate">Dec 22, 2026</strong><small>stock checked</small></div>
   </div>
+  <p class="home-intro">Every part carries a sourced fit status — Confirmed, Likely, Needs mod, Doesn’t fit, or Unknown. <a href="/fitment-methodology">How fitment is confirmed →</a> · Prices are estimates; verify price, stock and fitment with the seller before buying.</p>
   <div class="hero-pin"><div class="herostage"><div class="hz-glow" aria-hidden="true"></div><img class="hero" id="heroImg" src="img/bikes/ventus-plus.webp?v=4.8.1" srcset="img/bikes/ventus-plus-800.webp?v=4.8.1 800w, img/bikes/ventus-plus.webp?v=4.8.1 1600w" sizes="(max-width: 900px) 100vw, 900px" decoding="async" alt="Ventus One Plus electric dirt bike" width="1600" height="1000" fetchpriority="high"><div class="hz-floor" aria-hidden="true"></div></div></div>
   <section class="popular" aria-labelledby="popTitle">
     <h2 id="popTitle" class="pop-title">Popular bikes</h2>
@@ -151,7 +152,7 @@
       <button id="tabUsed" class="tab">Used Parts</button>
       <a class="tab" href="mailto:ebikepartspicker@gmail.com?subject=eBikePartsPicker">Contact</a>
     </nav>
-    <div class="ux-tools"><button type="button" class="ux-sbtn" data-ux-search aria-label="Search parts, bikes and categories"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ux-sbtn-t">Search</span><kbd>/</kbd></button><button type="button" class="ux-bike" data-ux-bike><span class="ux-bike-t">Pick your bike</span></button></div>
+    <div class="ux-tools"><button type="button" class="ux-sbtn" data-ux-search aria-label="Search parts, bikes and categories"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ux-sbtn-t">Search</span><kbd>/</kbd></button><button type="button" class="ux-bike" data-ux-bike><span class="ux-bike-t">My bike</span></button></div>
     <button id="btnSuggest" class="suggestbtn">Submit your part</button>
   </header>
 
@@ -359,29 +360,56 @@
     </div>
   </div>
 </div>
-<footer class="sitefoot">
-  <span>Built by Josh in St. George, UT</span>
-  <span class="dot">·</span>
-  <a href="mailto:ebikepartspicker@gmail.com?subject=eBikePartsPicker">ebikepartspicker@gmail.com</a>
-  <span class="dot">·</span>
-  <span class="fineprint">Some links may be <a href="/affiliate-disclosure">affiliate links</a>. Prices are estimates, verify before buying.</span>
-  <nav class="tp-nav"><a href="/bikes/">Parts by bike</a><a href="/parts/">Parts by category</a><a href="/power/">Power upgrades</a><a href="/compare/">Compare bikes</a><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a><a href="/terms">Terms of use</a><a href="/affiliate-disclosure">Affiliate disclosure</a><a href="/fitment-methodology">Fitment methodology</a><a href="/report-a-part">Report a part</a><a href="/submission-guidelines">Submission guidelines</a></nav>
-</footer>
 <section class="alerts-box" aria-labelledby="alTitle"><h2 id="alTitle">Bike price-drop alerts</h2>
 <p class="form-note">Get an email when your bike's price drops. No account. Unsubscribe any time.</p>
 <form class="eform" data-form="alert" data-ok="You're on the list. We'll only email you when your bike's price drops.">
-<label>Email<input type="email" name="email" required maxlength="200" autocomplete="email"></label>
+<label>Email<input type="email" name="email" required maxlength="200" autocomplete="email" placeholder="you@email.com"></label>
 <input type="hidden" name="bike" id="alBike"><input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button type="submit">Get alerts</button><p class="form-msg" role="status" aria-live="polite" style="grid-column:1/-1"></p></form></section>
-<script src="data.js?v=4.17.72" defer></script>
-<script src="upcoming.js?v=4.17.72" defer></script>
-<script src="builds.js?v=4.17.72" defer></script>
-<script src="buy.js?v=4.17.72" defer></script>
-<script src="ux.js?v=4.17.72" defer></script>
-<script src="app.js?v=4.17.72" defer></script>
-<script src="quiz.js?v=4.17.72" defer></script>
-<script src="compare.js?v=4.17.72" defer></script>
-<script src="used.js?v=4.17.72" defer></script>
+<footer class="sitefoot sitefoot-pro">
+  <div class="sf-inner">
+    <div class="sf-brand">
+      <a class="logo" href="/"><span class="logo-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" fill="currentColor"/></svg></span><span class="wordmark">ebikepartspicker</span></a>
+      <p>Built by Josh in St. George, UT. Sourced e-moto fitment, real retailer prices, zero sign-up.</p>
+      <a class="sf-mail" href="mailto:ebikepartspicker@gmail.com?subject=eBikePartsPicker">ebikepartspicker@gmail.com</a>
+    </div>
+    <div class="sf-col">
+      <h3>Browse</h3>
+      <a href="/bikes/">Parts by bike</a>
+      <a href="/parts/">Parts by category</a>
+      <a href="/power/">Power upgrades</a>
+      <a href="/compare/">Compare bikes</a>
+      <a href="/upcoming/">Upcoming bikes</a>
+    </div>
+    <div class="sf-col">
+      <h3>Community</h3>
+      <a href="/submit-build">Submit a build</a>
+      <a href="/report-a-part">Report a part</a>
+      <a href="/submission-guidelines">Submission guidelines</a>
+      <a href="/contact">Contact</a>
+    </div>
+    <div class="sf-col">
+      <h3>Trust &amp; Legal</h3>
+      <a href="/fitment-methodology">Fitment methodology</a>
+      <a href="/affiliate-disclosure">Affiliate disclosure</a>
+      <a href="/about">About</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms of use</a>
+    </div>
+  </div>
+  <div class="sf-bot">
+    <span>Some links may be <a href="/affiliate-disclosure">affiliate links</a>. Prices are estimates — verify price, stock and fitment with the seller before buying.</span>
+  </div>
+</footer>
+<script src="data.js?v=4.17.73" defer></script>
+<script src="upcoming.js?v=4.17.73" defer></script>
+<script src="builds.js?v=4.17.73" defer></script>
+<script src="buy.js?v=4.17.73" defer></script>
+<script src="ux.js?v=4.17.73" defer></script>
+<script src="app.js?v=4.17.73" defer></script>
+<script src="quiz.js?v=4.17.73" defer></script>
+<script src="compare.js?v=4.17.73" defer></script>
+<script src="used.js?v=4.17.73" defer></script>
 <script src="polish.js?v=4" defer></script>
 <script src="home.js?v=1" defer></script>
 <script src="vendor/gsap.min.js?v=3.15.1" defer></script>
