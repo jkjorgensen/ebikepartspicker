@@ -3,7 +3,7 @@
 (function(){
 "use strict";
 var HP_PER_KW = 1.341;
-var state = { bike: 'ventus-plus', sel: {}, step: 0 };
+var state = { bike: 'ultrabee', sel: {}, step: 0 };
 function totalSteps(){ return GROUPS.length + 1; } /* parts + review */
 /* Builder steps, grouped so there are 7 pages instead of 22. Little parts live in Extras at the end. */
 var GROUPS = [
