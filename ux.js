@@ -543,3 +543,60 @@ if(document.getElementById('app')){
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', mark); else mark();
 })();
+
+/* Hybrid palette Jan 1: mobile bottom nav active state follows the current page. */
+(function(){
+  function isBuilder(){
+    var app = document.getElementById('app'), start = document.getElementById('start');
+    if(!app) return false;
+    if(start && !start.hidden) return false;
+    return !app.hidden;
+  }
+  function garageOpen(){
+    var g = document.querySelector('.ux-pick');
+    return !!(g && !g.hidden && g.getClientRects().length);
+  }
+  function markNav(){
+    var nav = document.querySelector('.b-mobnav');
+    if(!nav) return;
+    var p = location.pathname, key = null;
+    if(garageOpen()) key = 'My Garage';
+    else if(isBuilder()) key = 'Builder';
+    else if(p === '/' || p === '/index.html') key = 'Home';
+    else if(p.indexOf('/bikes') === 0) key = 'Bikes';
+    else if(p.indexOf('/parts') === 0 || p.indexOf('/compare') === 0 || p.indexOf('/upgrades') === 0) key = 'Parts';
+    nav.querySelectorAll('.b-mni').forEach(function(el){
+      var label = (el.textContent || '').trim();
+      var on = key !== null && label === key;
+      el.classList.toggle('on', on);
+      if(on) el.setAttribute('aria-current','page'); else el.removeAttribute('aria-current');
+    });
+  }
+  function init(){
+    markNav();
+    window.addEventListener('hashchange', function(){ setTimeout(markNav, 50); });
+    window.addEventListener('popstate', function(){ setTimeout(markNav, 50); });
+    document.addEventListener('click', function(){ setTimeout(markNav, 120); }, true);
+    if(window.MutationObserver){
+      var mo = new MutationObserver(function(){ markNav(); });
+      mo.observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:['hidden']});
+    }
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+
+/* Hybrid palette Jan 1: on phones the builder tab row sits inside the category nav row,
+   so the builder header is the same height as the other pages. */
+(function(){
+  var tabs = document.querySelector('#app .topbar .tabs');
+  var bar = document.querySelector('#app > .b-catbar');
+  if(!tabs || !bar) return;
+  var home = tabs.parentElement, next = tabs.nextSibling;
+  var mq = window.matchMedia('(max-width: 640px)');
+  function place(){
+    if(mq.matches){ if(tabs.parentElement !== bar) bar.insertBefore(tabs, bar.firstChild); }
+    else if(tabs.parentElement !== home){ home.insertBefore(tabs, next); }
+  }
+  place();
+  if(mq.addEventListener) mq.addEventListener('change', place); else mq.addListener(place);
+})();

@@ -2584,3 +2584,145 @@ body:not(.tp) #start .b-catbar a[href="/bikes/"] { border-bottom-color: var(--ac
   .seo-specs > div { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
   .seo-specs dd { margin: 0 !important; }
 }
+
+/* ==========================================================================
+   HYBRID PALETTE — Jan 1, 2027: FortNine neutrals + volt primary buttons
+   Volt #C6F135 only on primary buttons and the logo bolt. Red #DD312E only
+   for sale / price-drop / warning / out-of-stock.
+   ========================================================================== */
+:root { --volt: #c6f135; --volt-hi: #b4de2a; --volt-ink: #111111; --sale: #dd312e; --sale-soft: #fbeceb; }
+
+/* Logo: volt bolt on graphite square */
+.logo-mark { background: #1a1a1a !important; color: var(--volt) !important; box-shadow: none !important; }
+.logo-mark svg path { fill: var(--volt) !important; }
+
+/* Primary buttons */
+.b-vf-cta, .cta, #btnStart, .b-search-go, .tp-back,
+.buy, .buybtn, #app .buy, #app .buybtn,
+.sbuy, a.sbuy, .pp-cta, a.pp-cta, .seo-cta, .sp-buy,
+.b-pcard-cta, .albox button[type="submit"], .eform button,
+.brow .rb, button[type="submit"].cta {
+  background: var(--volt) !important;
+  color: var(--volt-ink) !important;
+  border-color: var(--volt) !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+.b-vf-cta:hover, .cta:hover, #btnStart:hover, .b-search-go:hover, .tp-back:hover,
+.buy:hover, .buybtn:hover, #app .buy:hover, #app .buybtn:hover,
+.sbuy:hover, a.sbuy:hover, .pp-cta:hover, a.pp-cta:hover, .seo-cta:hover, .sp-buy:hover,
+.b-pcard-cta:hover, .albox button[type="submit"]:hover, .eform button:hover, .brow .rb:hover {
+  background: var(--volt-hi) !important;
+  border-color: var(--volt-hi) !important;
+  color: var(--volt-ink) !important;
+  box-shadow: none !important;
+}
+.brow .rb { display: inline-block; padding: 3px 9px; border-radius: 6px; font-weight: 700; }
+
+/* Active nav: dark label + volt underline */
+.b-catbar a.on, .b-catbar a[aria-current="page"],
+body:not(.tp) #start .b-catbar a[href="/bikes/"] {
+  color: #222222 !important;
+  border-bottom-color: var(--volt) !important;
+  border-bottom-width: 3px;
+}
+#app .tab.on {
+  background: transparent !important;
+  color: #222222 !important;
+  box-shadow: none !important;
+  border-bottom: 3px solid var(--volt) !important;
+  font-weight: 700 !important;
+}
+#app .tabs { background: #f7f7f7 !important; }
+
+/* Active filter pills on dark hero / builder: neutral white pill */
+.b-vfinder .sizechip.on, .b-vfinder .schip.on, .b-vfinder .sizechips button.on,
+#app .sizechips button.on, #app .sizechip.on, #app .schip.on {
+  background: #ffffff !important;
+  border-color: #ffffff !important;
+  color: #111111 !important;
+}
+.step-pill.on { background: #222222 !important; border-color: #222222 !important; color: #ffffff !important; }
+
+/* Neutral charcoal bike backdrops (no navy tint) */
+:root {
+  --studio: radial-gradient(ellipse 42% 7% at 50% 88%, #0000008c 0%, #00000040 45%, transparent 75%), radial-gradient(90% 80% at 50% 38%, #2e2e2e 0%, #262626 34%, #202020 68%, #1a1a1a 100%);
+  --rim: drop-shadow(0 0 1px #ffffff3d) drop-shadow(0 14px 12px #0000009e);
+}
+.feat-fig { background: radial-gradient(90% 70% at 50% 45%, #2e2e2e 0%, #262626 34%, #202020 68%, #1a1a1a 100%) !important; }
+
+/* Mobile bottom nav: active per page = dark label/icon + volt indicator */
+@media (max-width: 640px) {
+  .b-mni, .b-mni-home { color: #525252; position: relative; }
+  .b-mni.on { color: #222222 !important; }
+  .b-mni.on::before {
+    content: '';
+    position: absolute;
+    top: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 28px;
+    height: 3px;
+    border-radius: 0 0 3px 3px;
+    background: var(--volt);
+  }
+}
+
+/* Builder header on phones: logo + Submit on row 1, search + garage on row 2,
+   tabs folded into the category nav row so total height matches other pages */
+@media (max-width: 640px) {
+  #app .topbar {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    align-items: center !important;
+    gap: 8px !important;
+    padding: 10px 12px !important;
+  }
+  #app .topbar .logo { grid-column: 1; grid-row: 1; }
+  #app .topbar .suggestbtn { grid-column: 2; grid-row: 1; order: 0 !important; margin: 0 !important; justify-self: end; }
+  #app .topbar .ux-tools { grid-column: 1 / -1; grid-row: 2; order: 0 !important; width: 100%; }
+  #app .topbar .tabs {
+    position: absolute !important;
+    left: 12px; right: 12px;
+    top: calc(100% + 5px);
+    height: 32px !important;
+    margin: 0 !important;
+    padding: 2px !important;
+    order: 0 !important;
+    z-index: 56;
+    overflow-x: auto;
+  }
+  #app .topbar .tab { padding: 4px 11px !important; font-size: 13px !important; }
+  #app > .b-catbar { margin-top: 42px; }
+}
+#app .topbar { position: relative; }
+
+/* Remaining red accents that are not sale/warning: make neutral */
+.b-promo-tag { background: #ffffff !important; color: #1a1a1a !important; }
+.steplabel .stepnum { background: #222222 !important; color: #ffffff !important; }
+@media (max-width: 640px) {
+  #app > .b-catbar { margin-top: 0 !important; display: flex; align-items: stretch; }
+  #app > .b-catbar > .tabs {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    height: auto !important;
+    margin: 5px 0 5px 12px !important;
+    padding: 2px !important;
+    max-width: 62%;
+    overflow-x: auto;
+    scrollbar-width: none;
+    background: #f2f2f2 !important;
+    border: 1px solid #e3e3e3 !important;
+    border-radius: 999px;
+  }
+  #app > .b-catbar > .tabs .tab { padding: 4px 10px !important; font-size: 12.5px !important; white-space: nowrap; }
+  #app > .b-catbar > .b-catbar-in { flex: 1 1 auto; min-width: 0; width: auto; padding-left: 8px; overflow-x: auto; }
+}
+/* Bike/part pages set button text via --accent-ink (white); force dark text on volt buttons */
+.tp-main .cta, .tp-main .buybtn, .tp-main .sbuy-voro, .seo-cta .cta, .pp-cta, a.pp-cta,
+.tp-main .cta:hover, .tp-main .buybtn:hover, .tp-main .sbuy-voro:hover {
+  color: #111111 !important;
+}
+.seo-main a.pp-cta, .seo-main a.pp-cta:hover { color: #111111 !important; }
+.pp-cta:hover, a.pp-cta:hover { filter: none !important; background: #b4de2a !important; }
