@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sur-Ron Light Bee X Visual Builder | eBikePartsPicker</title>
-<meta name="description" content="Build your Sur-Ron Light Bee X visually with exact-fitment parts, live checked retailer prices, daily stock status, and one-tap shareable build cards.">
+<meta name="description" content="Build your Sur-Ron Light Bee X visually with real catalog parts composited onto the bike, confirmed fitment, live checked prices, and one-tap shareable build cards.">
 <link rel="canonical" href="https://ebikepartspicker.net/builder/visual/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%231a1a1a'/%3E%3Cpath d='M13 2 4 14h6l-1 8 9-12h-6l1-8z' fill='%23c6f135'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#1a1a1a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css?v=4.17.89">
-<link rel="stylesheet" href="/visual-builder.css?v=4.17.89">
+<link rel="stylesheet" href="/styles.css?v=4.17.91">
+<link rel="stylesheet" href="/visual-builder.css?v=4.17.91">
 </head>
 <body class="vb-page">
 <header class="vb-header">
@@ -43,7 +43,6 @@
   </div>
 
   <div class="vb-layout">
-    <!-- Left / Top: Bike Hero Canvas + Desktop Live Summary -->
     <section class="vb-left" id="vbBikeSection" aria-label="Sur-Ron Light Bee X visual preview">
       <div class="vb-stage-card" id="vbStageCard">
         <div class="vb-stage-bar">
@@ -58,18 +57,18 @@
         </div>
         <div class="vb-stage-wrap" id="vbStageWrap">
           <div class="vb-canvas-box" id="vbCanvasBox">
-            <img id="vbBikeImg" src="/img/bikes/lightbee.webp" alt="Sur-Ron Light Bee X side profile" width="1600" height="1000" decoding="async">
-            <svg class="vb-svg" id="vbSvgOverlay" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
-            <div class="vb-pins" id="vbPins" aria-label="Selected part callouts"></div>
+            <canvas id="vbCanvasA" class="vb-stage-canvas active" width="1600" height="1000" aria-label="Sur-Ron Light Bee X live visual composite"></canvas>
+            <canvas id="vbCanvasB" class="vb-stage-canvas" width="1600" height="1000" aria-hidden="true"></canvas>
           </div>
           <div class="vb-stage-foot">
-            <span id="vbLayerNote" class="vb-layer-note">Tap any category below to add verified Light Bee X parts.</span>
+            <span id="vbLayerNote" class="vb-layer-note">Tap any part below to swap it live on the bike.</span>
             <span class="vb-fit-pill">Confirmed Fit Only</span>
           </div>
         </div>
       </div>
 
-      <!-- Live Build Summary (shown on desktop left rail, and as full tab/drawer on mobile) -->
+      <div id="vbDebugPanel" class="vb-debug-panel" hidden></div>
+
       <section class="vb-summary-card" id="vbSummarySection" aria-labelledby="vbSummaryTitle">
         <div class="vb-sum-head">
           <div>
@@ -97,7 +96,6 @@
       </section>
     </section>
 
-    <!-- Right / Bottom: Category Tabs + Options Panel -->
     <section class="vb-right" id="vbBuildSection" aria-label="Part options">
       <div class="vb-tabs-wrap">
         <div class="vb-cat-tabs" id="vbCatTabs" role="tablist" aria-label="Part categories"></div>
@@ -109,7 +107,6 @@
   </div>
 </main>
 
-<!-- Mobile Sticky Bottom Bar -->
 <div class="vb-mobbar" id="vbMobBar" role="region" aria-label="Build total and actions">
   <div class="vb-mobbar-tot">
     <small id="vbMobLabel">Upgrades (0)</small>
@@ -121,7 +118,6 @@
   </div>
 </div>
 
-<!-- Share Build Modal -->
 <div class="vb-modal" id="vbShareModal" hidden role="dialog" aria-modal="true" aria-labelledby="vbShareModalTitle">
   <div class="vb-modal-bg" data-vb-close></div>
   <div class="vb-modal-box">
@@ -148,9 +144,9 @@
   </div>
 </div>
 
-<script src="/data.js?v=4.17.89" defer></script>
-<script src="/buy.js?v=4.17.89" defer></script>
-<script src="/visual-builder.js?v=4.17.89" defer></script>
+<script src="/data.js?v=4.17.91" defer></script>
+<script src="/buy.js?v=4.17.91" defer></script>
+<script src="/visual-builder.js?v=4.17.91" defer></script>
 <!-- Cloudflare Web Analytics: enable in Pages project > Metrics (auto-injected, cookieless) -->
 <script src="/track.js?v=1" defer></script>
 </body>

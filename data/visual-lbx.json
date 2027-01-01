@@ -3,8 +3,10 @@
   "bikeName": "Sur-Ron Light Bee X",
   "tagline": "Build it visually. Every part verified to fit.",
   "bikeImg": "/img/bikes/lightbee.webp",
+  "maskPlastics": "/img/visual/lbx/mask-plastics.webp",
   "bikeWidth": 1600,
   "bikeHeight": 1000,
+  "stockWheelSpec": "19\" front / 19\" rear (70/100-19)",
   "fitPolicy": "confirmed_only",
   "excludedNotes": [
     {
@@ -25,43 +27,420 @@
   ],
   "wrapColors": [
     {
-      "id": "matte-black",
-      "name": "Matte Black",
-      "hex": "#1C1C1E",
-      "opacity": 0.72
-    },
-    {
       "id": "volt",
       "name": "Volt Lime",
       "hex": "#C6F135",
-      "opacity": 0.62
+      "opacity": 0.72
+    },
+    {
+      "id": "matte-black",
+      "name": "Matte Black",
+      "hex": "#2A2A2E",
+      "opacity": 0.78
     },
     {
       "id": "crimson",
       "name": "Crimson Red",
       "hex": "#DD312E",
-      "opacity": 0.62
+      "opacity": 0.7
     },
     {
       "id": "stealth-grey",
       "name": "Stealth Grey",
-      "hex": "#6B7280",
-      "opacity": 0.66
+      "hex": "#767B84",
+      "opacity": 0.72
     },
     {
       "id": "cobalt",
       "name": "Cobalt Blue",
       "hex": "#2563EB",
-      "opacity": 0.62
+      "opacity": 0.7
     },
     {
       "id": "white",
-      "name": "Arctic White",
-      "hex": "#F5F5F5",
-      "opacity": 0.5
+      "name": "Stock White",
+      "hex": "#FFFFFF",
+      "opacity": 0
     }
   ],
   "defaultWrapColor": "volt",
+  "layers": {
+    "chargedcycleworks-surron-oem-supermoto-wheelset": {
+      "src": "/img/visual/lbx/chargedcycleworks-surron-oem-supermoto-wheelset.webp",
+      "z": "behind",
+      "occ": [
+        "front_wheel",
+        "rear_wheel"
+      ],
+      "placements": [
+        {
+          "cx": 318,
+          "cy": 684,
+          "w": 438,
+          "h": 438,
+          "rot": 0
+        },
+        {
+          "cx": 1276,
+          "cy": 672,
+          "w": 438,
+          "h": 438,
+          "rot": 0
+        }
+      ]
+    },
+    "tire-surron-oem-70100-19": {
+      "src": "/img/visual/lbx/tire-surron-oem-70100-19.webp",
+      "z": "over",
+      "occ": [],
+      "placements": [
+        {
+          "cx": 318,
+          "cy": 684,
+          "w": 482,
+          "h": 482,
+          "rot": 0
+        },
+        {
+          "cx": 1276,
+          "cy": 672,
+          "w": 482,
+          "h": 482,
+          "rot": 0
+        }
+      ]
+    },
+    "tire-cst-oem-70100-19-eu": {
+      "src": "/img/visual/lbx/tire-cst-oem-70100-19-eu.webp",
+      "z": "over",
+      "occ": [],
+      "placements": [
+        {
+          "cx": 318,
+          "cy": 684,
+          "w": 482,
+          "h": 482,
+          "rot": 0
+        },
+        {
+          "cx": 1276,
+          "cy": 672,
+          "w": 482,
+          "h": 482,
+          "rot": 0
+        }
+      ]
+    },
+    "sirris-f43-cmx-light-bee": {
+      "src": "/img/visual/lbx/sirris-f43-cmx-light-bee.webp",
+      "z": "over",
+      "occ": [
+        "fork"
+      ],
+      "placements": [
+        {
+          "cx": 430,
+          "cy": 448,
+          "w": 78,
+          "h": 535,
+          "rot": -24.5
+        }
+      ]
+    },
+    "fastace-20": {
+      "src": "/img/visual/lbx/fastace-20.webp",
+      "z": "over",
+      "occ": [
+        "fork"
+      ],
+      "placements": [
+        {
+          "cx": 430,
+          "cy": 448,
+          "w": 78,
+          "h": 535,
+          "rot": -24.5
+        }
+      ]
+    },
+    "fastace-alx13rc-2": {
+      "src": "/img/visual/lbx/fastace-alx13rc-2.webp",
+      "z": "over",
+      "occ": [
+        "fork"
+      ],
+      "placements": [
+        {
+          "cx": 430,
+          "cy": 448,
+          "w": 78,
+          "h": 535,
+          "rot": -24.5
+        }
+      ]
+    },
+    "fastace-ahx12rv": {
+      "src": "/img/visual/lbx/fastace-ahx12rv.webp",
+      "z": "over",
+      "occ": [
+        "fork"
+      ],
+      "placements": [
+        {
+          "cx": 430,
+          "cy": 448,
+          "w": 78,
+          "h": 535,
+          "rot": -24.5
+        }
+      ]
+    },
+    "kke-37mm-fork-kit": {
+      "src": "/img/visual/lbx/kke-37mm-fork-kit.webp",
+      "z": "over",
+      "occ": [
+        "fork"
+      ],
+      "placements": [
+        {
+          "cx": 430,
+          "cy": 448,
+          "w": 78,
+          "h": 535,
+          "rot": -24.5
+        }
+      ]
+    },
+    "kke-35mm-55": {
+      "src": "/img/visual/lbx/kke-35mm-55.webp",
+      "z": "over",
+      "occ": [
+        "fork"
+      ],
+      "placements": [
+        {
+          "cx": 430,
+          "cy": 448,
+          "w": 78,
+          "h": 535,
+          "rot": -24.5
+        }
+      ]
+    },
+    "oem-light-bee-kke": {
+      "src": "/img/visual/lbx/oem-light-bee-kke.webp",
+      "z": "over",
+      "occ": [
+        "fork"
+      ],
+      "placements": [
+        {
+          "cx": 430,
+          "cy": 448,
+          "w": 78,
+          "h": 535,
+          "rot": -24.5
+        }
+      ]
+    },
+    "ext-arma-mx": {
+      "src": "/img/visual/lbx/ext-arma-mx.webp",
+      "z": "behind",
+      "occ": [
+        "shock"
+      ],
+      "placements": [
+        {
+          "cx": 924,
+          "cy": 468,
+          "w": 78,
+          "h": null,
+          "rot": 34
+        }
+      ]
+    },
+    "tech-er30-283": {
+      "src": "/img/visual/lbx/tech-er30-283.webp",
+      "z": "behind",
+      "occ": [
+        "shock"
+      ],
+      "placements": [
+        {
+          "cx": 924,
+          "cy": 468,
+          "w": 78,
+          "h": null,
+          "rot": 34
+        }
+      ]
+    },
+    "oem-kke-white": {
+      "src": "/img/visual/lbx/oem-kke-white.webp",
+      "z": "behind",
+      "occ": [
+        "shock"
+      ],
+      "placements": [
+        {
+          "cx": 924,
+          "cy": 468,
+          "w": 78,
+          "h": null,
+          "rot": 34
+        }
+      ]
+    },
+    "tbelectricmoto-kke-rear-absorber-suspension-shock-650ibs-spring-for-su": {
+      "src": "/img/visual/lbx/tbelectricmoto-kke-rear-absorber-suspension-shock-650ibs-spring-for-su.webp",
+      "z": "behind",
+      "occ": [
+        "shock"
+      ],
+      "placements": [
+        {
+          "cx": 926,
+          "cy": 482,
+          "w": 66,
+          "h": null,
+          "rot": 34
+        }
+      ]
+    },
+    "seat-guts-lightbee-cover": {
+      "src": "/img/visual/lbx/seat-guts-lightbee-cover.webp",
+      "z": "over",
+      "occ": [
+        "seat"
+      ],
+      "placements": [
+        {
+          "cx": 1008,
+          "cy": 284,
+          "w": 365,
+          "h": null,
+          "rot": -3
+        }
+      ]
+    },
+    "plastics-lightbee-numberplate": {
+      "src": "/img/visual/lbx/plastics-lightbee-numberplate.webp",
+      "z": "over",
+      "occ": [],
+      "placements": [
+        {
+          "cx": 498,
+          "cy": 224,
+          "w": 95,
+          "h": null,
+          "rot": -24
+        }
+      ]
+    },
+    "chargedcycleworks-light-bee-oem-battery-front-plate": {
+      "src": "/img/visual/lbx/chargedcycleworks-light-bee-oem-battery-front-plate.webp",
+      "z": "over",
+      "occ": [],
+      "placements": [
+        {
+          "cx": 498,
+          "cy": 224,
+          "w": 95,
+          "h": null,
+          "rot": -24
+        }
+      ]
+    },
+    "tbelectricmoto-sur-ron-light-bee-rear-fender": {
+      "src": "/img/visual/lbx/tbelectricmoto-sur-ron-light-bee-rear-fender.webp",
+      "z": "over",
+      "occ": [
+        "rear_fender"
+      ],
+      "placements": [
+        {
+          "cx": 1205,
+          "cy": 235,
+          "w": 145,
+          "h": null,
+          "rot": -10
+        }
+      ]
+    },
+    "pegs-ventus-lbx": {
+      "src": "/img/visual/lbx/pegs-ventus-lbx.webp",
+      "z": "over",
+      "occ": [],
+      "placements": [
+        {
+          "cx": 932,
+          "cy": 678,
+          "w": 78,
+          "h": null,
+          "rot": 6
+        }
+      ]
+    },
+    "warp9-pegs-lbx-ventus": {
+      "src": "/img/visual/lbx/warp9-pegs-lbx-ventus.webp",
+      "z": "over",
+      "occ": [],
+      "placements": [
+        {
+          "cx": 932,
+          "cy": 678,
+          "w": 78,
+          "h": null,
+          "rot": 6
+        }
+      ]
+    },
+    "chargedcycleworks-warp9-foot-pegs-for-surron-segway": {
+      "src": "/img/visual/lbx/chargedcycleworks-warp9-foot-pegs-for-surron-segway.webp",
+      "z": "over",
+      "occ": [],
+      "placements": [
+        {
+          "cx": 932,
+          "cy": 678,
+          "w": 78,
+          "h": null,
+          "rot": 6
+        }
+      ]
+    },
+    "mxwraps-surron-coated-frame-guards-lbx": {
+      "src": "/img/visual/lbx/mxwraps-surron-coated-frame-guards-lbx.webp",
+      "z": "over",
+      "occ": [],
+      "placements": [
+        {
+          "cx": 790,
+          "cy": 508,
+          "w": 205,
+          "h": null,
+          "rot": 12
+        }
+      ]
+    },
+    "guards-lightbee-chain": {
+      "src": "/img/visual/lbx/guards-lightbee-chain.webp",
+      "z": "over",
+      "occ": [],
+      "placements": [
+        {
+          "cx": 1098,
+          "cy": 562,
+          "w": 180,
+          "h": null,
+          "rot": 18
+        }
+      ]
+    },
+    "ecd-wrap-lbx-solid": {
+      "type": "plastics-tint"
+    }
+  },
   "categories": [
     {
       "id": "plastics",
@@ -74,20 +453,7 @@
         "howlingmoto-surron-light-bee-carbon-fiber-plastics-kit-full-9-piece-bo",
         "chargedcycleworks-surron-light-bee-extended-rear-fender-carbon-gloss"
       ],
-      "multi": true,
-      "visualType": "color-approx",
-      "visualLabel": "Preview: color approximation",
-      "anchor": [
-        73,
-        24
-      ],
-      "tintRegion": "fenders",
-      "regionBox": [
-        15,
-        22,
-        65,
-        16
-      ]
+      "multi": true
     },
     {
       "id": "plates",
@@ -99,19 +465,7 @@
         "plastics-lightbee-numberplate",
         "chargedcycleworks-light-bee-oem-battery-front-plate"
       ],
-      "multi": false,
-      "visualType": "callout",
-      "visualLabel": "Part-location callout",
-      "anchor": [
-        31,
-        23
-      ],
-      "regionBox": [
-        26,
-        17,
-        10,
-        13
-      ]
+      "multi": false
     },
     {
       "id": "decals",
@@ -122,20 +476,7 @@
       "includePids": [
         "ecd-wrap-lbx-solid"
       ],
-      "multi": false,
-      "visualType": "color-approx",
-      "visualLabel": "Preview: color approximation",
-      "anchor": [
-        45,
-        43
-      ],
-      "tintRegion": "frame",
-      "regionBox": [
-        34,
-        22,
-        23,
-        38
-      ]
+      "multi": false
     },
     {
       "id": "wheels",
@@ -144,23 +485,7 @@
         "wheels",
         "tires"
       ],
-      "multi": true,
-      "visualType": "callout",
-      "visualLabel": "Part-location callout",
-      "anchor": [
-        20,
-        69
-      ],
-      "secondaryAnchor": [
-        80,
-        67
-      ],
-      "regionBox": [
-        6,
-        46,
-        28,
-        44
-      ]
+      "multi": true
     },
     {
       "id": "brakes",
@@ -168,19 +493,7 @@
       "sourceCats": [
         "brakes"
       ],
-      "multi": true,
-      "visualType": "callout",
-      "visualLabel": "Part-location callout",
-      "anchor": [
-        79,
-        63
-      ],
-      "regionBox": [
-        73,
-        56,
-        13,
-        18
-      ]
+      "multi": true
     },
     {
       "id": "fork",
@@ -188,19 +501,7 @@
       "sourceCats": [
         "fork"
       ],
-      "multi": false,
-      "visualType": "callout",
-      "visualLabel": "Part-location callout",
-      "anchor": [
-        28,
-        43
-      ],
-      "regionBox": [
-        19,
-        20,
-        18,
-        48
-      ]
+      "multi": false
     },
     {
       "id": "shock",
@@ -208,19 +509,7 @@
       "sourceCats": [
         "shock"
       ],
-      "multi": false,
-      "visualType": "callout",
-      "visualLabel": "Part-location callout",
-      "anchor": [
-        57,
-        46
-      ],
-      "regionBox": [
-        52,
-        36,
-        11,
-        20
-      ]
+      "multi": false
     },
     {
       "id": "seat",
@@ -233,19 +522,7 @@
         "seat-guts-lightbee-cover",
         "luna-float-seat"
       ],
-      "multi": false,
-      "visualType": "callout",
-      "visualLabel": "Part-location callout",
-      "anchor": [
-        62,
-        27
-      ],
-      "regionBox": [
-        52,
-        22,
-        23,
-        11
-      ]
+      "multi": false
     },
     {
       "id": "controls",
@@ -254,19 +531,7 @@
         "handlebar",
         "cockpit"
       ],
-      "multi": true,
-      "visualType": "callout",
-      "visualLabel": "Part-location callout",
-      "anchor": [
-        36,
-        11
-      ],
-      "regionBox": [
-        29,
-        6,
-        13,
-        12
-      ]
+      "multi": true
     },
     {
       "id": "lights",
@@ -274,19 +539,7 @@
       "sourceCats": [
         "street"
       ],
-      "multi": true,
-      "visualType": "callout",
-      "visualLabel": "Part-location callout",
-      "anchor": [
-        30,
-        16
-      ],
-      "regionBox": [
-        26,
-        12,
-        8,
-        9
-      ]
+      "multi": true
     },
     {
       "id": "pegs",
@@ -294,19 +547,7 @@
       "sourceCats": [
         "pegs"
       ],
-      "multi": true,
-      "visualType": "callout",
-      "visualLabel": "Part-location callout",
-      "anchor": [
-        58,
-        68
-      ],
-      "regionBox": [
-        54,
-        62,
-        9,
-        11
-      ]
+      "multi": true
     },
     {
       "id": "protection",
@@ -314,19 +555,7 @@
       "sourceCats": [
         "guards"
       ],
-      "multi": true,
-      "visualType": "callout",
-      "visualLabel": "Part-location callout",
-      "anchor": [
-        46,
-        54
-      ],
-      "regionBox": [
-        39,
-        44,
-        15,
-        20
-      ]
+      "multi": true
     },
     {
       "id": "battery",
@@ -334,19 +563,7 @@
       "sourceCats": [
         "batteries"
       ],
-      "multi": false,
-      "visualType": "callout",
-      "visualLabel": "Part-location callout",
-      "anchor": [
-        46,
-        35
-      ],
-      "regionBox": [
-        39,
-        24,
-        14,
-        24
-      ]
+      "multi": false
     },
     {
       "id": "controller",
@@ -354,19 +571,7 @@
       "sourceCats": [
         "controller"
       ],
-      "multi": false,
-      "visualType": "callout",
-      "visualLabel": "Part-location callout",
-      "anchor": [
-        42,
-        52
-      ],
-      "regionBox": [
-        37,
-        45,
-        11,
-        15
-      ]
+      "multi": false
     },
     {
       "id": "motor",
@@ -374,19 +579,7 @@
       "sourceCats": [
         "motor"
       ],
-      "multi": false,
-      "visualType": "callout",
-      "visualLabel": "Part-location callout",
-      "anchor": [
-        51,
-        64
-      ],
-      "regionBox": [
-        45,
-        57,
-        12,
-        14
-      ]
+      "multi": false
     }
   ],
   "presets": [
@@ -399,33 +592,32 @@
     {
       "id": "budget",
       "label": "Budget",
-      "description": "Cheapest in-stock confirmed upgrades across 6 key categories (Plastics, Plates, Tires, Brakes, Seat, Controls).",
+      "description": "In-stock confirmed upgrades prioritizing parts with live on-bike layers (Rear Fender, Front Plate, OEM 19\" Tire, Brake Pads, Guts Seat Cover, FactoryZ Bar).",
       "pids": [
         "tbelectricmoto-sur-ron-light-bee-rear-fender",
         "plastics-lightbee-numberplate",
-        "tire-kenda-millville2-k785",
+        "tire-surron-oem-70100-19",
         "charged-brake-pads-emoto",
-        "luna-float-seat",
+        "seat-guts-lightbee-cover",
         "factoryz-3in-rise"
       ]
     },
     {
       "id": "full-send",
       "label": "Full Send",
-      "description": "Flagship in-stock confirmed picks across every major category.",
+      "description": "Flagship in-stock confirmed build with 8 live on-bike layers (17\" Supermoto wheels, Sirris F43 fork, EXT Arma shock, Guts seat, Yellow plate, Volt wrap, MXwraps frame guards, Warp 9 pegs) + full powertrain.",
       "wrapColor": "volt",
       "pids": [
         "ecd-wrap-lbx-solid",
-        "chargedcycleworks-light-bee-oem-battery-front-plate",
-        "wheels-ion-lightbee-eride20",
-        "tire-dunlop-mx34",
+        "plastics-lightbee-numberplate",
+        "chargedcycleworks-surron-oem-supermoto-wheelset",
         "brakes-fxt-ultrabee-rear-kit",
         "sirris-f43-cmx-light-bee",
         "ext-arma-mx",
         "seat-guts-lightbee-cover",
         "prickly-50mm-35",
         "street-lightbee-street-kit",
-        "pegs-ventus-lbx",
+        "warp9-pegs-lbx-ventus",
         "mxwraps-surron-coated-frame-guards-lbx",
         "ewatt-72v-63ah-t",
         "torp-tc1000-2x",

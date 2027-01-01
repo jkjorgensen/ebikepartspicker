@@ -5,15 +5,19 @@
   var BIKE = null;
   var PARTS_BY_PID = {};
   var CAT_PARTS = {};
-  var ACTIVE_CAT = 'plastics';
-  var SELECTED = []; // array of PIDs
+  var ACTIVE_CAT = 'wheels';
+  var SELECTED = [];
   var WRAP_COLOR = 'volt';
   var VIEW_MODE = 'bike';
   var SHARE_FORMAT = 'story';
   var LAST_PNG_BLOB = null;
   var LAST_PNG_DATAURL = null;
+  var IMG_CACHE = {};
+  var ACTIVE_CANVAS = 'A';
+  var RENDER_SEQ = 0;
+  var PULSE_TIMER = null;
+  var DEBUG_MODE = location.search.indexOf('debug=layers') !== -1;
 
-  /* Exact checkFit & best logic mirroring app.js */
   function fitEvidence(pid, bikeId) {
     if (!pid || !window.FITMENT) return null;
     return window.FITMENT[pid + '|' + bikeId] || null;
@@ -66,6 +70,22 @@
     });
   }
 
+  function loadImg(src) {
+    if (!src || src.indexOf('/') !== 0) return Promise.resolve(null);
+    if (IMG_CACHE[src]) return IMG_CACHE[src];
+    IMG_CACHE[src] = new Promise(function (resolve) {
+      var im = new Image();
+      im.onload = function () { resolve(im); };
+      im.onerror = function () { resolve(null); };
+      im.src = src;
+    });
+    return IMG_CACHE[src];
+  }
+
+  function hasVisualLayer(pid) {
+    return !!(CONFIG && CONFIG.layers && CONFIG.layers[pid]);
+  }
+
   function buildCatalog() {
     var bikeId = CONFIG.bikeId;
     BIKE = (window.BIKES || []).find(function (b) { return b.id === bikeId; }) || { id: bikeId, name: CONFIG.bikeName, price: 4999 };
@@ -78,7 +98,7 @@
         var offer = bestOffer(o);
         var oos = isOutOfStock(o, offer);
         var price = offer && offer.p != null ? Number(offer.p) : 0;
-        var part = {
+        list.push({
           pid: o.pid,
           sourceCat: c.id,
           name: o.name,
@@ -91,9 +111,8 @@
           oos: oos,
           img: o.img ? '/' + o.img.replace(/^\//, '') : '',
           partUrl: '/parts/' + c.id + '/' + o.pid + '/',
-          badge: o.badge || ''
-        };
-        list.push(part);
+          hasLayer: hasVisualLayer(o.pid)
+        });
       });
       bySourceCat[c.id] = list;
     });
@@ -112,9 +131,10 @@
           PARTS_BY_PID[p.pid] = copy;
         });
       });
-      // Sort in-stock first, then price ascending
+      // Sort: in-stock + has visual layer first, then in-stock, then price
       items.sort(function (a, b) {
         if (a.oos !== b.oos) return a.oos ? 1 : -1;
+        if (a.hasLayer !== b.hasLayer) return a.hasLayer ? -1 : 1;
         return (a.price || 0) - (b.price || 0);
       });
       CAT_PARTS[vc.id] = items;
@@ -133,8 +153,7 @@
   }
 
   function computeTotals(pids) {
-    var upgrades = 0;
-    var oosCount = 0;
+    var upgrades = 0, oosCount = 0;
     pids.forEach(function (pid) {
       var p = PARTS_BY_PID[pid];
       if (!p) return;
@@ -143,6 +162,14 @@
     });
     var bikePrice = BIKE && BIKE.price ? Number(BIKE.price) : 0;
     return { upgrades: upgrades, bikePrice: bikePrice, grand: upgrades + bikePrice, oosCount: oosCount };
+  }
+
+  function triggerPulse() {
+    var card = document.getElementById('vbStageCard');
+    if (!card) return;
+    card.classList.add('pulse');
+    clearTimeout(PULSE_TIMER);
+    PULSE_TIMER = setTimeout(function () { card.classList.remove('pulse'); }, 600);
   }
 
   function togglePart(pid) {
@@ -158,11 +185,20 @@
           var ex = PARTS_BY_PID[id];
           return !ex || ex.vcat !== vc.id;
         });
+      } else if (vc.id === 'wheels') {
+        // If picking a wheelset, deselect any conflicting tire layer (and vice versa) so wheel visuals stay crisp
+        var isWheelset = pid.indexOf('wheel') !== -1 || pid.indexOf('supermoto') !== -1;
+        if (isWheelset) {
+          SELECTED = SELECTED.filter(function (id) {
+            var ex = PARTS_BY_PID[id];
+            return !ex || ex.vcat !== 'wheels' || (id.indexOf('tire-') !== 0);
+          });
+        }
       }
       SELECTED.push(pid);
     }
     syncHash();
-    renderAll();
+    renderAll(true);
   }
 
   function applyPreset(presetId) {
@@ -171,7 +207,7 @@
     SELECTED = (pr.pids || []).filter(function (pid) { return !!PARTS_BY_PID[pid]; });
     if (pr.wrapColor) WRAP_COLOR = pr.wrapColor;
     syncHash();
-    renderAll();
+    renderAll(true);
   }
 
   function buildShareUrl() {
@@ -187,9 +223,7 @@
   function syncHash() {
     var url = buildShareUrl();
     var h = url.indexOf('#') !== -1 ? url.slice(url.indexOf('#')) : '';
-    try {
-      history.replaceState(null, '', h || location.pathname);
-    } catch (e) {}
+    try { history.replaceState(null, '', h || location.pathname); } catch (e) {}
   }
 
   function loadFromHash() {
@@ -223,7 +257,223 @@
     }
   }
 
-  /* Renderers */
+  /* =========================================================================
+     REAL-PHOTO COMPOSITING ENGINE (shared by live stage & share card PNG)
+     ========================================================================= */
+  function fillPoly(ctx, pts) {
+    ctx.beginPath();
+    pts.forEach(function (p, i) { if (i === 0) ctx.moveTo(p[0], p[1]); else ctx.lineTo(p[0], p[1]); });
+    ctx.closePath();
+    ctx.fill();
+  }
+
+  function buildOccludedBikeCanvas(bikeImg, occZones) {
+    var c = document.createElement('canvas');
+    c.width = 1600;
+    c.height = 1000;
+    var ctx = c.getContext('2d');
+    ctx.drawImage(bikeImg, 0, 0, 1600, 1000);
+    if (!occZones.length) return c;
+
+    // Build occlusion mask canvas (white = erase, then restore fork/swingarm)
+    var m = document.createElement('canvas');
+    m.width = 1600;
+    m.height = 1000;
+    var mctx = m.getContext('2d');
+    mctx.fillStyle = '#000000';
+
+    occZones.forEach(function (z) {
+      if (z === 'front_wheel') {
+        mctx.globalCompositeOperation = 'source-over';
+        mctx.beginPath(); mctx.arc(318, 684, 246, 0, Math.PI * 2); mctx.fill();
+        // Keep lower fork leg + front axle intact
+        mctx.globalCompositeOperation = 'destination-out';
+        fillPoly(mctx, [[412,445],[462,468],[352,720],[302,695]]);
+      } else if (z === 'rear_wheel') {
+        mctx.globalCompositeOperation = 'source-over';
+        mctx.beginPath(); mctx.arc(1276, 672, 246, 0, Math.PI * 2); mctx.fill();
+        // Keep rear swingarm + axle intact
+        mctx.globalCompositeOperation = 'destination-out';
+        fillPoly(mctx, [[1000,565],[1312,652],[1292,704],[1000,618]]);
+      } else if (z === 'fork') {
+        mctx.globalCompositeOperation = 'source-over';
+        fillPoly(mctx, [[485,205],[565,235],[428,530],[365,500]]);
+      } else if (z === 'shock') {
+        mctx.globalCompositeOperation = 'source-over';
+        fillPoly(mctx, [[850,385],[975,415],[995,535],[875,555]]);
+      } else if (z === 'seat') {
+        mctx.globalCompositeOperation = 'source-over';
+        fillPoly(mctx, [[835,255],[1185,218],[1205,275],[935,345],[840,305]]);
+      } else if (z === 'rear_fender') {
+        mctx.globalCompositeOperation = 'source-over';
+        fillPoly(mctx, [[1160,205],[1295,205],[1295,260],[1160,260]]);
+      }
+    });
+
+    ctx.globalCompositeOperation = 'destination-out';
+    ctx.drawImage(m, 0, 0);
+    ctx.globalCompositeOperation = 'source-over';
+    return c;
+  }
+
+  function drawPlacement(ctx, img, pl) {
+    if (!img) return;
+    var tw = pl.w;
+    var th = pl.h != null ? pl.h : (img.height * (tw / img.width));
+    ctx.save();
+    ctx.translate(pl.cx, pl.cy);
+    if (pl.rot) ctx.rotate((pl.rot * Math.PI) / 180);
+    ctx.drawImage(img, -tw / 2, -th / 2, tw, th);
+    ctx.restore();
+  }
+
+  function compositeBikeOnCanvas(targetCanvas) {
+    var W = 1600, H = 1000;
+    if (targetCanvas.width !== W) targetCanvas.width = W;
+    if (targetCanvas.height !== H) targetCanvas.height = H;
+
+    var activeLayers = [];
+    var occSet = {};
+    var hasPlasticsTint = false;
+
+    SELECTED.forEach(function (pid) {
+      var l = CONFIG.layers[pid];
+      if (!l) return;
+      if (l.type === 'plastics-tint') {
+        hasPlasticsTint = true;
+        return;
+      }
+      activeLayers.push({ pid: pid, cfg: l });
+      (l.occ || []).forEach(function (z) { occSet[z] = true; });
+    });
+
+    var occZones = Object.keys(occSet);
+    var srcs = [CONFIG.bikeImg];
+    if (hasPlasticsTint && CONFIG.maskPlastics) srcs.push(CONFIG.maskPlastics);
+    activeLayers.forEach(function (al) { srcs.push(al.cfg.src); });
+
+    return Promise.all(srcs.map(loadImg)).then(function () {
+      var ctx = targetCanvas.getContext('2d');
+      ctx.clearRect(0, 0, W, H);
+
+      // 1. Charcoal studio radial backdrop
+      var grad = ctx.createRadialGradient(W * 0.5, H * 0.40, 60, W * 0.5, H * 0.45, W * 0.58);
+      grad.addColorStop(0, '#2E2E2E');
+      grad.addColorStop(0.5, '#222222');
+      grad.addColorStop(1, '#1A1A1A');
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, W, H);
+
+      // Ground contact shadow
+      var sh = ctx.createRadialGradient(W * 0.5, H * 0.89, 20, W * 0.5, H * 0.89, W * 0.40);
+      sh.addColorStop(0, 'rgba(0,0,0,0.52)');
+      sh.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = sh;
+      ctx.fillRect(0, H * 0.78, W, H * 0.22);
+
+      // 2. Draw "behind" layers (supermoto wheels, rear shocks)
+      return Promise.all([
+        loadImg(CONFIG.bikeImg),
+        hasPlasticsTint ? loadImg(CONFIG.maskPlastics) : Promise.resolve(null),
+        Promise.all(activeLayers.map(function (al) { return loadImg(al.cfg.src); }))
+      ]).then(function (loaded) {
+        var bikeImg = loaded[0];
+        var maskImg = loaded[1];
+        var layerImgs = loaded[2];
+
+        activeLayers.forEach(function (al, i) {
+          if (al.cfg.z !== 'behind') return;
+          (al.cfg.placements || []).forEach(function (pl) { drawPlacement(ctx, layerImgs[i], pl); });
+        });
+
+        // 3. Draw occluded real Light Bee X bike cutout
+        if (bikeImg) {
+          var bikeC = buildOccludedBikeCanvas(bikeImg, occZones);
+          ctx.drawImage(bikeC, 0, 0);
+        }
+
+        // 4. Masked plastics-only color preview (multiply blend preserves real shading/texture)
+        if (hasPlasticsTint && maskImg) {
+          var wc = CONFIG.wrapColors.find(function (c) { return c.id === WRAP_COLOR; }) || CONFIG.wrapColors[0];
+          if (wc && wc.opacity > 0) {
+            var tc = document.createElement('canvas');
+            tc.width = W; tc.height = H;
+            var tctx = tc.getContext('2d');
+            tctx.drawImage(maskImg, 0, 0, W, H);
+            tctx.globalCompositeOperation = 'source-in';
+            tctx.fillStyle = wc.hex;
+            tctx.fillRect(0, 0, W, H);
+
+            ctx.save();
+            ctx.globalCompositeOperation = 'multiply';
+            ctx.globalAlpha = wc.opacity;
+            ctx.drawImage(tc, 0, 0);
+            ctx.restore();
+          }
+        }
+
+        // 5. Draw "over" layers (forks, seat, plates, fender, pegs, guards, tires)
+        activeLayers.forEach(function (al, i) {
+          if (al.cfg.z === 'behind') return;
+          (al.cfg.placements || []).forEach(function (pl) { drawPlacement(ctx, layerImgs[i], pl); });
+        });
+
+        return { activeLayers: activeLayers, hasPlasticsTint: hasPlasticsTint, occZones: occZones };
+      });
+    });
+  }
+
+  function renderStage(animate) {
+    var seq = ++RENDER_SEQ;
+    var nextId = ACTIVE_CANVAS === 'A' ? 'B' : 'A';
+    var curEl = document.getElementById('vbCanvas' + ACTIVE_CANVAS);
+    var nextEl = document.getElementById('vbCanvas' + nextId);
+
+    compositeBikeOnCanvas(nextEl).then(function (info) {
+      if (seq !== RENDER_SEQ) return;
+      curEl.classList.remove('active');
+      curEl.classList.add('under');
+      nextEl.classList.remove('under');
+      nextEl.classList.add('active');
+      ACTIVE_CANVAS = nextId;
+      if (animate) triggerPulse();
+
+      var badge = document.getElementById('vbStageBadge');
+      var note = document.getElementById('vbLayerNote');
+      var liveCount = info.activeLayers.length + (info.hasPlasticsTint ? 1 : 0);
+
+      if (info.hasPlasticsTint) {
+        badge.textContent = 'Color preview';
+        badge.hidden = false;
+      } else if (liveCount > 0) {
+        badge.textContent = liveCount + ' live ' + (liveCount === 1 ? 'layer' : 'layers');
+        badge.hidden = false;
+      } else {
+        badge.hidden = true;
+      }
+
+      if (liveCount > 0) {
+        note.textContent = 'Real catalog photos composited on Light Bee X (' + liveCount + ' active).';
+      } else {
+        note.textContent = 'Tap any part below to swap it live on the bike.';
+      }
+
+      if (DEBUG_MODE) {
+        var dbg = document.getElementById('vbDebugPanel');
+        dbg.hidden = false;
+        dbg.textContent = 'DEBUG LAYERS (' + liveCount + ')
+Occlusion: ' + (info.occZones.join(', ') || 'none') +
+          '
+Plastics tint: ' + (info.hasPlasticsTint ? WRAP_COLOR : 'off') + '
+' +
+          info.activeLayers.map(function (al) {
+            return '- ' + al.pid + ' [' + al.cfg.z + '] ' + JSON.stringify(al.cfg.placements);
+          }).join('
+');
+      }
+    });
+  }
+
   function renderPresets() {
     var box = document.getElementById('vbPresets');
     var curKey = SELECTED.slice().sort().join(',');
@@ -250,126 +500,21 @@
     }).join('');
   }
 
-  function renderStage() {
-    var svg = document.getElementById('vbSvgOverlay');
-    var pinsBox = document.getElementById('vbPins');
-    var badge = document.getElementById('vbStageBadge');
-    var note = document.getElementById('vbLayerNote');
-
-    var svgParts = [];
-    var hasColorApprox = false;
-
-    // 1. Color approximation overlay for Frame Wrap (Decals)
-    if (SELECTED.indexOf('ecd-wrap-lbx-solid') !== -1) {
-      var wc = CONFIG.wrapColors.find(function (c) { return c.id === WRAP_COLOR; }) || CONFIG.wrapColors[0];
-      hasColorApprox = true;
-      // Exact side-profile Light Bee X main frame & battery shroud polygon on 1600x1000
-      svgParts.push(
-        '<polygon points="565,210 640,260 795,380 875,555 835,605 705,575 615,380 545,260" ' +
-        'fill="' + wc.hex + '" fill-opacity="' + wc.opacity + '" style="mix-blend-mode:multiply"/>'
-      );
-      svgParts.push(
-        '<polygon points="945,560 1125,525 1290,665 1265,695 1095,600 945,600" ' +
-        'fill="' + wc.hex + '" fill-opacity="' + (wc.opacity * 0.85) + '" style="mix-blend-mode:multiply"/>'
-      );
-    }
-
-    // 2. Color approximation overlay for Plastics / Fenders
-    var plasticsSel = selectedInCat('plastics');
-    if (plasticsSel.length) {
-      hasColorApprox = true;
-      var isCarbon = plasticsSel.some(function (pid) { return pid.indexOf('carbon') !== -1; });
-      var pFill = isCarbon ? '#111111' : '#262626';
-      var pOp = isCarbon ? 0.55 : 0.42;
-      // Front fender + rear fender silhouettes on 1600x1000
-      svgParts.push(
-        '<path d="M250,315 Q380,285 495,315 Q545,355 585,405 L560,415 Q495,345 415,320 Q325,315 250,322 Z" ' +
-        'fill="' + pFill + '" fill-opacity="' + pOp + '" stroke="#c6f135" stroke-width="2" stroke-opacity="0.7"/>'
-      );
-      svgParts.push(
-        '<path d="M1160,235 Q1225,222 1275,224 L1255,238 Q1210,244 1165,252 Z" ' +
-        'fill="' + pFill + '" fill-opacity="' + pOp + '" stroke="#c6f135" stroke-width="2" stroke-opacity="0.7"/>'
-      );
-    }
-
-    // 3. Wheel size indicator ring if a wheelset is selected
-    var wheelsSel = selectedInCat('wheels');
-    var hasSupermoto = wheelsSel.some(function (pid) { return pid.indexOf('supermoto') !== -1; });
-    var has1619 = wheelsSel.some(function (pid) { return pid.indexOf('16-19') !== -1 || pid.indexOf('ion') !== -1; });
-    if (hasSupermoto || has1619) {
-      var rF = hasSupermoto ? 185 : 210;
-      var rR = hasSupermoto ? 185 : 195;
-      svgParts.push(
-        '<circle cx="320" cy="690" r="' + rF + '" fill="none" stroke="#c6f135" stroke-width="4" stroke-dasharray="12 8" opacity="0.85"/>' +
-        '<circle cx="1280" cy="670" r="' + rR + '" fill="none" stroke="#c6f135" stroke-width="4" stroke-dasharray="12 8" opacity="0.85"/>'
-      );
-    }
-
-    // 4. Active category region highlight box
-    var activeCatObj = getCategory(ACTIVE_CAT);
-    if (activeCatObj && activeCatObj.regionBox) {
-      var rb = activeCatObj.regionBox;
-      svgParts.push(
-        '<rect x="' + (rb[0] * 16) + '" y="' + (rb[1] * 10) + '" width="' + (rb[2] * 16) + '" height="' + (rb[3] * 10) + '" ' +
-        'rx="22" fill="#c6f135" fill-opacity="0.10" stroke="#c6f135" stroke-width="3" stroke-dasharray="10 7" stroke-opacity="0.85"/>'
-      );
-    }
-
-    svg.innerHTML = svgParts.join('');
-
-    // 5. Part-location callout pins for selected categories
-    var pinHtml = [];
-    CONFIG.categories.forEach(function (vc) {
-      var pids = selectedInCat(vc.id);
-      if (!pids.length) return;
-      var firstPart = PARTS_BY_PID[pids[0]];
-      var isAct = vc.id === ACTIVE_CAT;
-      var ax = vc.anchor[0];
-      var ay = vc.anchor[1];
-      pinHtml.push(
-        '<button type="button" class="vb-pin' + (isAct ? ' active' : '') + '" data-vb-pin="' + esc(vc.id) + '" ' +
-        'style="left:' + ax + '%;top:' + ay + '%" title="' + esc(vc.label + ': ' + firstPart.name) + '">' +
-        '<span class="vb-pin-dot"></span>' +
-        '<span class="vb-pin-tag">' +
-        (firstPart.img ? '<img src="' + esc(firstPart.img) + '" alt="" width="22" height="22">' : '') +
-        '<span>' + esc(vc.label) + (pids.length > 1 ? ' (' + pids.length + ')' : '') + '</span>' +
-        '</span></button>'
-      );
-    });
-    pinsBox.innerHTML = pinHtml.join('');
-
-    // Stage badge & layer note
-    if (hasColorApprox) {
-      badge.textContent = 'Preview: color approximation';
-      badge.hidden = false;
-    } else if (SELECTED.length) {
-      badge.textContent = 'Part-location callouts active';
-      badge.hidden = false;
-    } else {
-      badge.hidden = true;
-    }
-
-    if (activeCatObj) {
-      var cnt = selectedInCat(activeCatObj.id).length;
-      note.textContent = activeCatObj.label + ' — ' + activeCatObj.visualLabel + (cnt ? ' (' + cnt + ' selected)' : '');
-    }
-  }
-
   function renderOptions() {
     var vc = getCategory(ACTIVE_CAT);
     var items = CAT_PARTS[vc.id] || [];
-    var meta = document.getElementById('vbCatMeta');
     var inStockCnt = items.filter(function (x) { return !x.oos; }).length;
+    var layerCnt = items.filter(function (x) { return x.hasLayer; }).length;
+    var meta = document.getElementById('vbCatMeta');
     meta.innerHTML =
-      '<div><strong>' + esc(vc.label) + '</strong> &middot; ' + items.length + ' confirmed parts (' + inStockCnt + ' in stock)</div>' +
-      '<span>' + esc(vc.visualLabel) + (vc.multi ? ' &middot; Multi-select' : ' &middot; Pick 1') + '</span>';
+      '<div><strong>' + esc(vc.label) + '</strong> &middot; ' + items.length + ' confirmed (' + inStockCnt + ' in stock)</div>' +
+      '<span>' + (layerCnt ? layerCnt + ' live on bike' : 'List selection only') + (vc.multi ? ' &middot; Multi-select' : ' &middot; Pick 1') + '</span>';
 
-    // Swatch bar for Decals frame wrap color preview
     var swBar = document.getElementById('vbSwatchBar');
     if (vc.id === 'decals') {
       swBar.hidden = false;
       swBar.innerHTML =
-        '<div class="vb-swatch-hd"><strong>Wrap color preview</strong><span>Preview: color approximation</span></div>' +
+        '<div class="vb-swatch-hd"><strong>Plastics wrap color</strong><span>Color preview (plastics masked)</span></div>' +
         '<div class="vb-swatches">' +
         CONFIG.wrapColors.map(function (c) {
           return '<button type="button" class="vb-swatch' + (c.id === WRAP_COLOR ? ' on' : '') + '" data-vb-wrap="' + esc(c.id) + '">' +
@@ -397,6 +542,7 @@
         ? '<span class="vb-badge-oos">Out of stock</span>'
         : '<span class="vb-badge-fit">&#10003; Confirmed Fit</span>';
       var dropBadge = p.was ? '<span class="vb-badge-drop">Was ' + money(p.was) + '</span>' : '';
+      var layerBadge = p.hasLayer ? '' : '<span class="vb-badge-nolayer">No on-bike preview</span>';
       return '<button type="button" class="vb-card' + (sel ? ' sel' : '') + (p.oos ? ' oos' : '') + '" data-vb-pid="' + esc(p.pid) + '" aria-pressed="' + (sel ? 'true' : 'false') + '">' +
         '<div class="vb-thumb">' + thumb + '</div>' +
         '<div class="vb-card-body">' +
@@ -404,7 +550,7 @@
           '<div class="vb-card-sub">' + esc(p.vendor || 'Verified retailer') + (p.oos ? ' &middot; Excluded from total' : ' &middot; In stock') + '</div>' +
           '<div class="vb-card-row">' +
             '<span class="vb-price">' + money(p.price) + '</span>' +
-            stockBadge + dropBadge +
+            stockBadge + dropBadge + layerBadge +
           '</div>' +
         '</div>' +
         '<span class="vb-check" aria-hidden="true">' +
@@ -424,7 +570,6 @@
     document.getElementById('vbMobLabel').textContent = 'Upgrades (' + SELECTED.length + ')';
     document.getElementById('vbMobTotal').textContent = money(t.upgrades);
 
-    // Stock bike buy link from buy.js untouched
     var buyInfo = window.BUY_URLS && window.BUY_URLS[CONFIG.bikeId];
     var bLink = document.getElementById('vbBikeBuyLink');
     if (buyInfo && buyInfo.url && bLink) {
@@ -469,25 +614,15 @@
     }).join('');
   }
 
-  function renderAll() {
+  function renderAll(animate) {
     renderPresets();
     renderTabs();
-    renderStage();
+    renderStage(animate);
     renderOptions();
     renderSummary();
   }
 
-  /* Canvas Share Card Export (1080x1920 default, 1080x1350 optional — same-origin only) */
-  function loadSameOriginImg(src) {
-    return new Promise(function (resolve) {
-      if (!src || src.indexOf('/') !== 0) { resolve(null); return; }
-      var img = new Image();
-      img.onload = function () { resolve(img); };
-      img.onerror = function () { resolve(null); };
-      img.src = src;
-    });
-  }
-
+  /* Share Card PNG Export (renders the exact composited bike canvas!) */
   function drawRoundedRect(ctx, x, y, w, h, r) {
     ctx.beginPath();
     ctx.moveTo(x + r, y);
@@ -502,28 +637,22 @@
     var W = 1080;
     var H = format === 'feed' ? 1350 : 1920;
     var c = document.createElement('canvas');
-    c.width = W;
-    c.height = H;
+    c.width = W; c.height = H;
     var ctx = c.getContext('2d');
 
-    // Background #F2F2F2
     ctx.fillStyle = '#F2F2F2';
     ctx.fillRect(0, 0, W, H);
 
-    // Top dark header band
+    // Header
     ctx.fillStyle = '#1A1A1A';
     ctx.fillRect(0, 0, W, 130);
-
-    // Logo bolt square
     drawRoundedRect(ctx, 48, 36, 58, 58, 12);
-    ctx.fillStyle = '#2E2E2E';
-    ctx.fill();
+    ctx.fillStyle = '#2E2E2E'; ctx.fill();
     ctx.fillStyle = '#C6F135';
     ctx.beginPath();
     ctx.moveTo(81, 43); ctx.lineTo(61, 69); ctx.lineTo(75, 69);
     ctx.lineTo(72, 87); ctx.lineTo(93, 61); ctx.lineTo(79, 61);
-    ctx.closePath();
-    ctx.fill();
+    ctx.closePath(); ctx.fill();
 
     ctx.fillStyle = '#FFFFFF';
     ctx.font = '700 34px Oswald, Inter, sans-serif';
@@ -532,116 +661,68 @@
     ctx.font = '600 20px Inter, sans-serif';
     ctx.fillText('BUILD IT VISUALLY. EVERY PART VERIFIED TO FIT.', 124, 102);
 
-    // Title block
     ctx.fillStyle = '#222222';
     ctx.font = '700 50px Oswald, Inter, sans-serif';
     ctx.fillText('SUR-RON LIGHT BEE X BUILD', 48, 202);
 
-    var totals = computeTotals(SELECTED);
-    // Confirmed pill
     drawRoundedRect(ctx, W - 320, 158, 272, 48, 24);
-    ctx.fillStyle = '#EAF4ED';
-    ctx.fill();
+    ctx.fillStyle = '#EAF4ED'; ctx.fill();
     ctx.fillStyle = '#1C7B36';
     ctx.font = '700 22px Inter, sans-serif';
     ctx.fillText('✓ CONFIRMED FIT ONLY', W - 298, 190);
 
-    // Bike Stage Card
     var stageX = 48, stageY = 230, stageW = W - 96;
-    var stageH = format === 'feed' ? 460 : 560;
-    drawRoundedRect(ctx, stageX, stageY, stageW, stageH, 24);
-    var grad = ctx.createRadialGradient(stageX + stageW / 2, stageY + stageH * 0.42, 40, stageX + stageW / 2, stageY + stageH * 0.5, stageW * 0.65);
-    grad.addColorStop(0, '#2E2E2E');
-    grad.addColorStop(1, '#1A1A1A');
-    ctx.fillStyle = grad;
-    ctx.fill();
+    var stageH = format === 'feed' ? 460 : 580;
 
+    var bikeCanvas = document.createElement('canvas');
     var partsList = SELECTED.map(function (pid) { return PARTS_BY_PID[pid]; }).filter(Boolean);
     var maxItems = format === 'feed' ? 5 : 9;
     var shown = partsList.slice(0, maxItems);
+    var totals = computeTotals(SELECTED);
 
     return Promise.all([
-      loadSameOriginImg(CONFIG.bikeImg),
-      Promise.all(shown.map(function (p) { return loadSameOriginImg(p.img); }))
+      compositeBikeOnCanvas(bikeCanvas),
+      Promise.all(shown.map(function (p) { return loadImg(p.img); }))
     ]).then(function (res) {
-      var bikeImg = res[0];
       var thumbs = res[1];
 
-      if (bikeImg) {
-        var scale = Math.min((stageW - 40) / bikeImg.width, (stageH - 40) / bikeImg.height);
-        var dw = bikeImg.width * scale;
-        var dh = bikeImg.height * scale;
-        var dx = stageX + (stageW - dw) / 2;
-        var dy = stageY + (stageH - dh) / 2;
-        ctx.drawImage(bikeImg, dx, dy, dw, dh);
-
-        // Color approximation overlay if wrap selected
-        if (SELECTED.indexOf('ecd-wrap-lbx-solid') !== -1) {
-          var wc = CONFIG.wrapColors.find(function (x) { return x.id === WRAP_COLOR; }) || CONFIG.wrapColors[0];
-          ctx.save();
-          ctx.globalCompositeOperation = 'multiply';
-          ctx.fillStyle = wc.hex;
-          ctx.globalAlpha = wc.opacity;
-          ctx.beginPath();
-          var pts = [[565,210],[640,260],[795,380],[875,555],[835,605],[705,575],[615,380],[545,260]];
-          pts.forEach(function (pt, idx) {
-            var px = dx + (pt[0] / 1600) * dw;
-            var py = dy + (pt[1] / 1000) * dh;
-            if (idx === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
-          });
-          ctx.closePath();
-          ctx.fill();
-          ctx.restore();
-        }
-
-        // Volt dots on selected regions
-        CONFIG.categories.forEach(function (vc) {
-          if (!selectedInCat(vc.id).length) return;
-          var px = dx + (vc.anchor[0] / 100) * dw;
-          var py = dy + (vc.anchor[1] / 100) * dh;
-          ctx.beginPath();
-          ctx.arc(px, py, 10, 0, Math.PI * 2);
-          ctx.fillStyle = '#C6F135';
-          ctx.fill();
-          ctx.lineWidth = 3;
-          ctx.strokeStyle = '#111111';
-          ctx.stroke();
-        });
-      }
+      // Draw composited bike clipped inside rounded stage card
+      ctx.save();
+      drawRoundedRect(ctx, stageX, stageY, stageW, stageH, 24);
+      ctx.clip();
+      var scale = Math.max(stageW / bikeCanvas.width, stageH / bikeCanvas.height);
+      var dw = bikeCanvas.width * scale;
+      var dh = bikeCanvas.height * scale;
+      ctx.drawImage(bikeCanvas, stageX + (stageW - dw) / 2, stageY + (stageH - dh) / 2, dw, dh);
+      ctx.restore();
 
       // Totals Strip
-      var totY = stageY + stageH + 24;
-      var totH = 128;
+      var totY = stageY + stageH + 22;
+      var totH = 126;
       drawRoundedRect(ctx, 48, totY, W - 96, totH, 20);
-      ctx.fillStyle = '#FFFFFF';
-      ctx.fill();
-      ctx.strokeStyle = '#E3E3E3';
-      ctx.lineWidth = 2;
-      ctx.stroke();
+      ctx.fillStyle = '#FFFFFF'; ctx.fill();
+      ctx.strokeStyle = '#E3E3E3'; ctx.lineWidth = 2; ctx.stroke();
 
       var colW = (W - 96) / 3;
-      var metrics = [
+      [
         ['UPGRADES (' + SELECTED.length + ')', money(totals.upgrades)],
         ['STOCK BIKE (MSRP)', money(totals.bikePrice)],
         ['EST. TOTAL', money(totals.grand)]
-      ];
-      metrics.forEach(function (m, i) {
+      ].forEach(function (m, i) {
         var mx = 48 + i * colW + 28;
         ctx.fillStyle = '#767676';
         ctx.font = '700 20px Inter, sans-serif';
-        ctx.fillText(m[0], mx, totY + 46);
+        ctx.fillText(m[0], mx, totY + 45);
         ctx.fillStyle = '#222222';
         ctx.font = '700 42px "JetBrains Mono", monospace';
-        ctx.fillText(m[1], mx, totY + 98);
+        ctx.fillText(m[1], mx, totY + 97);
       });
 
-      // Selected parts list
-      var listY = totY + totH + 26;
+      var listY = totY + totH + 24;
       var rowH = format === 'feed' ? 76 : 78;
       if (!shown.length) {
         drawRoundedRect(ctx, 48, listY, W - 96, 100, 16);
-        ctx.fillStyle = '#FFFFFF';
-        ctx.fill();
+        ctx.fillStyle = '#FFFFFF'; ctx.fill();
         ctx.fillStyle = '#525252';
         ctx.font = '600 26px Inter, sans-serif';
         ctx.fillText('Factory Stock Sur-Ron Light Bee X — 0 aftermarket parts selected', 80, listY + 60);
@@ -649,20 +730,13 @@
         shown.forEach(function (p, i) {
           var ry = listY + i * (rowH + 10);
           drawRoundedRect(ctx, 48, ry, W - 96, rowH, 14);
-          ctx.fillStyle = '#FFFFFF';
-          ctx.fill();
-          ctx.strokeStyle = '#E3E3E3';
-          ctx.lineWidth = 1.5;
-          ctx.stroke();
+          ctx.fillStyle = '#FFFFFF'; ctx.fill();
+          ctx.strokeStyle = '#E3E3E3'; ctx.lineWidth = 1.5; ctx.stroke();
 
-          // Thumbnail
           var th = thumbs[i];
           drawRoundedRect(ctx, 64, ry + 11, 54, 54, 10);
-          ctx.fillStyle = '#F7F7F7';
-          ctx.fill();
-          if (th) {
-            ctx.drawImage(th, 68, ry + 15, 46, 46);
-          }
+          ctx.fillStyle = '#F7F7F7'; ctx.fill();
+          if (th) ctx.drawImage(th, 68, ry + 15, 46, 46);
 
           ctx.fillStyle = '#767676';
           ctx.font = '700 16px Inter, sans-serif';
@@ -688,7 +762,6 @@
         }
       }
 
-      // Footer
       ctx.fillStyle = '#1A1A1A';
       ctx.fillRect(0, H - 72, W, 72);
       ctx.fillStyle = '#C6F135';
@@ -704,10 +777,7 @@
         var dataUrl = c.toDataURL('image/png');
         LAST_PNG_DATAURL = dataUrl;
         if (c.toBlob) {
-          c.toBlob(function (blob) {
-            LAST_PNG_BLOB = blob;
-            resolve({ dataUrl: dataUrl, blob: blob });
-          }, 'image/png');
+          c.toBlob(function (blob) { LAST_PNG_BLOB = blob; resolve({ dataUrl: dataUrl, blob: blob }); }, 'image/png');
         } else {
           resolve({ dataUrl: dataUrl, blob: null });
         }
@@ -716,16 +786,11 @@
   }
 
   function openShareModal() {
-    var modal = document.getElementById('vbShareModal');
-    modal.hidden = false;
+    document.getElementById('vbShareModal').hidden = false;
     document.getElementById('vbShareUrlInput').value = buildShareUrl();
     updateSharePreview();
   }
-
-  function closeShareModal() {
-    document.getElementById('vbShareModal').hidden = true;
-  }
-
+  function closeShareModal() { document.getElementById('vbShareModal').hidden = true; }
   function updateSharePreview() {
     var img = document.getElementById('vbShareImg');
     var st = document.getElementById('vbShareStatus');
@@ -735,7 +800,6 @@
       st.textContent = 'Ready — ' + (SHARE_FORMAT === 'feed' ? '1080×1350 Feed PNG' : '1080×1920 Story PNG');
     });
   }
-
   function downloadPng() {
     if (!LAST_PNG_DATAURL) return;
     var a = document.createElement('a');
@@ -745,22 +809,18 @@
     a.click();
     a.remove();
   }
-
   function copyShareLink(btn) {
     var url = buildShareUrl();
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(url).then(function () {
         if (btn) { var orig = btn.textContent; btn.textContent = 'Copied!'; setTimeout(function () { btn.textContent = orig; }, 1600); }
       }).catch(function () { fallbackCopy(url); });
-    } else {
-      fallbackCopy(url);
-    }
+    } else { fallbackCopy(url); }
   }
   function fallbackCopy(text) {
     var inp = document.getElementById('vbShareUrlInput');
     if (inp) { inp.value = text; inp.select(); try { document.execCommand('copy'); } catch (e) {} }
   }
-
   function nativeShareOrDownload() {
     var url = buildShareUrl();
     if (LAST_PNG_BLOB && navigator.share && typeof File !== 'undefined') {
@@ -780,21 +840,17 @@
       var btn = e.target.closest('[data-vb-preset]');
       if (btn) applyPreset(btn.getAttribute('data-vb-preset'));
     });
-
     document.getElementById('vbCatTabs').addEventListener('click', function (e) {
       var btn = e.target.closest('[data-vb-cat]');
       if (!btn) return;
       ACTIVE_CAT = btn.getAttribute('data-vb-cat');
       renderTabs();
-      renderStage();
       renderOptions();
     });
-
     document.getElementById('vbOptions').addEventListener('click', function (e) {
       var card = e.target.closest('[data-vb-pid]');
       if (card) togglePart(card.getAttribute('data-vb-pid'));
     });
-
     document.getElementById('vbSwatchBar').addEventListener('click', function (e) {
       var btn = e.target.closest('[data-vb-wrap]');
       if (!btn) return;
@@ -803,70 +859,40 @@
         SELECTED.push('ecd-wrap-lbx-solid');
       }
       syncHash();
-      renderAll();
+      renderAll(true);
     });
-
-    document.getElementById('vbPins').addEventListener('click', function (e) {
-      var pin = e.target.closest('[data-vb-pin]');
-      if (!pin) return;
-      ACTIVE_CAT = pin.getAttribute('data-vb-pin');
-      renderTabs();
-      renderStage();
-      renderOptions();
-    });
-
     document.getElementById('vbSelectedList').addEventListener('click', function (e) {
       var rm = e.target.closest('[data-vb-rm]');
       if (rm) togglePart(rm.getAttribute('data-vb-rm'));
     });
-
-    document.getElementById('vbResetBtn').addEventListener('click', function () {
-      applyPreset('stock');
-    });
-
+    document.getElementById('vbResetBtn').addEventListener('click', function () { applyPreset('stock'); });
     document.getElementById('vbCollapseBtn').addEventListener('click', function () {
       var wrap = document.getElementById('vbStageWrap');
       var collapsed = wrap.classList.toggle('collapsed');
       this.textContent = collapsed ? 'Show bike' : 'Hide bike';
       this.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
     });
-
     document.querySelectorAll('.vb-mtab').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        setViewMode(btn.getAttribute('data-vb-view'));
-      });
+      btn.addEventListener('click', function () { setViewMode(btn.getAttribute('data-vb-view')); });
     });
-
     document.getElementById('vbShareTop').addEventListener('click', openShareModal);
     document.getElementById('vbShareBtn').addEventListener('click', openShareModal);
     document.getElementById('vbMobShare').addEventListener('click', openShareModal);
-    document.getElementById('vbMobView').addEventListener('click', function () {
-      setViewMode(VIEW_MODE === 'total' ? 'build' : 'total');
-    });
-
-    document.querySelectorAll('[data-vb-close]').forEach(function (el) {
-      el.addEventListener('click', closeShareModal);
-    });
+    document.getElementById('vbMobView').addEventListener('click', function () { setViewMode(VIEW_MODE === 'total' ? 'build' : 'total'); });
+    document.querySelectorAll('[data-vb-close]').forEach(function (el) { el.addEventListener('click', closeShareModal); });
     document.querySelectorAll('[data-vb-fmt]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         SHARE_FORMAT = btn.getAttribute('data-vb-fmt');
-        document.querySelectorAll('[data-vb-fmt]').forEach(function (b) {
-          b.classList.toggle('on', b === btn);
-        });
+        document.querySelectorAll('[data-vb-fmt]').forEach(function (b) { b.classList.toggle('on', b === btn); });
         updateSharePreview();
       });
     });
     document.getElementById('vbCopyUrlBtn').addEventListener('click', function () { copyShareLink(this); });
     document.getElementById('vbDownloadPngBtn').addEventListener('click', downloadPng);
     document.getElementById('vbNativeShareBtn').addEventListener('click', nativeShareOrDownload);
-
-    window.addEventListener('hashchange', function () {
-      loadFromHash();
-      renderAll();
-    });
+    window.addEventListener('hashchange', function () { loadFromHash(); renderAll(false); });
   }
 
-  /* Expose export & state helpers for automated QA */
   window.EBPP_VISUAL_EXPORT = function (format) {
     return renderShareCardCanvas(format || 'story').then(function (out) { return out.dataUrl; });
   };
@@ -877,14 +903,22 @@
       activeCat: ACTIVE_CAT,
       totals: computeTotals(SELECTED),
       catCounts: CONFIG ? CONFIG.categories.map(function (c) {
-        return { id: c.id, label: c.label, total: (CAT_PARTS[c.id] || []).length, inStock: (CAT_PARTS[c.id] || []).filter(function (x) { return !x.oos; }).length };
+        var items = CAT_PARTS[c.id] || [];
+        return {
+          id: c.id,
+          label: c.label,
+          total: items.length,
+          inStock: items.filter(function (x) { return !x.oos; }).length,
+          withLayer: items.filter(function (x) { return x.hasLayer; }).length,
+          listOnly: items.filter(function (x) { return !x.hasLayer; }).length
+        };
       }) : []
     };
   };
 
   function init() {
     setViewMode('bike');
-    fetch('/data/visual-lbx.json?v=4.17.89')
+    fetch('/data/visual-lbx.json?v=4.17.91')
       .then(function (r) { return r.json(); })
       .then(function (cfg) {
         CONFIG = cfg;
@@ -892,13 +926,10 @@
         buildCatalog();
         loadFromHash();
         bindEvents();
-        renderAll();
+        renderAll(false);
       });
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else {
-    init();
-  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
 })();
