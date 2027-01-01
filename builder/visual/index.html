@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sur-Ron Light Bee X Visual Builder | eBikePartsPicker</title>
+<meta name="description" content="Build your Sur-Ron Light Bee X visually with exact-fitment parts, live checked retailer prices, daily stock status, and one-tap shareable build cards.">
+<link rel="canonical" href="https://ebikepartspicker.net/builder/visual/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%231a1a1a'/%3E%3Cpath d='M13 2 4 14h6l-1 8 9-12h-6l1-8z' fill='%23c6f135'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#1a1a1a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=4.17.89">
+<link rel="stylesheet" href="/visual-builder.css?v=4.17.89">
+</head>
+<body class="vb-page">
+<header class="vb-header">
+  <div class="vb-header-in">
+    <a class="logo vb-logo" href="/" aria-label="eBikePartsPicker home">
+      <span class="logo-mark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" fill="currentColor"/></svg></span>
+      <span class="wordmark">eBikePartsPicker</span>
+    </a>
+    <nav class="vb-mode-tabs" aria-label="Builder view">
+      <button type="button" class="vb-mtab on" data-vb-view="bike">Bike</button>
+      <button type="button" class="vb-mtab" data-vb-view="build">Build</button>
+      <button type="button" class="vb-mtab" data-vb-view="total">Total <span class="vb-mtab-n" id="vbModeCount">0</span></button>
+    </nav>
+    <div class="vb-header-links">
+      <a href="/bikes/lightbee/" class="vb-hlink">All Light Bee X Parts</a>
+      <button type="button" class="vb-share-top" id="vbShareTop">Share build</button>
+    </div>
+  </div>
+</header>
+
+<main class="vb-main" id="vbApp">
+  <div class="vb-intro">
+    <div class="vb-intro-left">
+      <span class="vb-kicker">SUR-RON LIGHT BEE X &middot; VISUAL BUILDER</span>
+      <h1>Build it visually. Every part verified to fit.</h1>
+    </div>
+    <div class="vb-presets" id="vbPresets" role="group" aria-label="Build presets"></div>
+  </div>
+
+  <div class="vb-layout">
+    <!-- Left / Top: Bike Hero Canvas + Desktop Live Summary -->
+    <section class="vb-left" id="vbBikeSection" aria-label="Sur-Ron Light Bee X visual preview">
+      <div class="vb-stage-card" id="vbStageCard">
+        <div class="vb-stage-bar">
+          <div class="vb-stage-title">
+            <strong>Sur-Ron Light Bee X</strong>
+            <span id="vbStageBadge" class="vb-visual-badge" hidden></span>
+          </div>
+          <div class="vb-stage-actions">
+            <button type="button" class="vb-mini-btn" id="vbResetBtn">Reset to stock</button>
+            <button type="button" class="vb-mini-btn vb-collapse-btn" id="vbCollapseBtn" aria-expanded="true">Hide bike</button>
+          </div>
+        </div>
+        <div class="vb-stage-wrap" id="vbStageWrap">
+          <div class="vb-canvas-box" id="vbCanvasBox">
+            <img id="vbBikeImg" src="/img/bikes/lightbee.webp" alt="Sur-Ron Light Bee X side profile" width="1600" height="1000" decoding="async">
+            <svg class="vb-svg" id="vbSvgOverlay" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+            <div class="vb-pins" id="vbPins" aria-label="Selected part callouts"></div>
+          </div>
+          <div class="vb-stage-foot">
+            <span id="vbLayerNote" class="vb-layer-note">Tap any category below to add verified Light Bee X parts.</span>
+            <span class="vb-fit-pill">Confirmed Fit Only</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Build Summary (shown on desktop left rail, and as full tab/drawer on mobile) -->
+      <section class="vb-summary-card" id="vbSummarySection" aria-labelledby="vbSummaryTitle">
+        <div class="vb-sum-head">
+          <div>
+            <h2 id="vbSummaryTitle">Live Build Summary</h2>
+            <p class="vb-sum-sub"><span id="vbSumCount">0</span> parts selected &middot; out-of-stock parts excluded from total</p>
+          </div>
+          <button type="button" class="vb-volt-btn" id="vbShareBtn">Share build</button>
+        </div>
+        <div class="vb-sum-totals">
+          <div class="vb-tot-row">
+            <span>Aftermarket upgrades</span>
+            <strong id="vbUpgradesTotal">$0</strong>
+          </div>
+          <div class="vb-tot-row vb-tot-sub">
+            <span>Stock Light Bee X (MSRP) <a id="vbBikeBuyLink" href="https://motomax.net/listing/surron-light-bee-x/" target="_blank" rel="noopener">MotoMax of Raleigh &rarr;</a></span>
+            <strong id="vbBikePrice">$4,999</strong>
+          </div>
+          <div class="vb-tot-row vb-tot-grand">
+            <span>Estimated bike + upgrades</span>
+            <strong id="vbGrandTotal">$4,999</strong>
+          </div>
+        </div>
+        <div id="vbOosNotice" class="vb-oos-notice" hidden></div>
+        <ul class="vb-sel-list" id="vbSelectedList"></ul>
+      </section>
+    </section>
+
+    <!-- Right / Bottom: Category Tabs + Options Panel -->
+    <section class="vb-right" id="vbBuildSection" aria-label="Part options">
+      <div class="vb-tabs-wrap">
+        <div class="vb-cat-tabs" id="vbCatTabs" role="tablist" aria-label="Part categories"></div>
+      </div>
+      <div class="vb-cat-meta" id="vbCatMeta"></div>
+      <div class="vb-swatch-bar" id="vbSwatchBar" hidden></div>
+      <div class="vb-options" id="vbOptions" role="tabpanel"></div>
+    </section>
+  </div>
+</main>
+
+<!-- Mobile Sticky Bottom Bar -->
+<div class="vb-mobbar" id="vbMobBar" role="region" aria-label="Build total and actions">
+  <div class="vb-mobbar-tot">
+    <small id="vbMobLabel">Upgrades (0)</small>
+    <strong id="vbMobTotal">$0</strong>
+  </div>
+  <div class="vb-mobbar-btns">
+    <button type="button" class="vb-sec-btn" id="vbMobShare">Share</button>
+    <button type="button" class="vb-volt-btn" id="vbMobView">View Parts</button>
+  </div>
+</div>
+
+<!-- Share Build Modal -->
+<div class="vb-modal" id="vbShareModal" hidden role="dialog" aria-modal="true" aria-labelledby="vbShareModalTitle">
+  <div class="vb-modal-bg" data-vb-close></div>
+  <div class="vb-modal-box">
+    <div class="vb-modal-head">
+      <h2 id="vbShareModalTitle">Share Your Light Bee X Build</h2>
+      <button type="button" class="vb-close-btn" data-vb-close aria-label="Close">&times;</button>
+    </div>
+    <div class="vb-share-formats" role="group" aria-label="Image aspect ratio">
+      <button type="button" class="vb-fmt-btn on" data-vb-fmt="story">1080&times;1920 Story (TikTok / IG)</button>
+      <button type="button" class="vb-fmt-btn" data-vb-fmt="feed">1080&times;1350 Feed</button>
+    </div>
+    <div class="vb-card-preview-wrap">
+      <img id="vbShareImg" alt="Exported Sur-Ron Light Bee X build card preview">
+      <div id="vbShareStatus" class="vb-share-status">Rendering build card&hellip;</div>
+    </div>
+    <div class="vb-share-url-row">
+      <input type="text" id="vbShareUrlInput" readonly aria-label="Shareable build link">
+      <button type="button" class="vb-sec-btn" id="vbCopyUrlBtn">Copy link</button>
+    </div>
+    <div class="vb-share-actions">
+      <button type="button" class="vb-volt-btn" id="vbNativeShareBtn">Share / Save PNG</button>
+      <button type="button" class="vb-sec-btn" id="vbDownloadPngBtn">Download PNG</button>
+    </div>
+  </div>
+</div>
+
+<script src="/data.js?v=4.17.89" defer></script>
+<script src="/buy.js?v=4.17.89" defer></script>
+<script src="/visual-builder.js?v=4.17.89" defer></script>
+<!-- Cloudflare Web Analytics: enable in Pages project > Metrics (auto-injected, cookieless) -->
+<script src="/track.js?v=1" defer></script>
+</body>
+</html>
