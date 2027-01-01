@@ -1,7 +1,7 @@
 """Generate static crawlable pages from the app data. Run: python scripts/seo_extract.py /tmp/seo.json && python scripts/build_seo.py /tmp/seo.json"""
 import json,sys,os,html,shutil,urllib.parse,re,glob as _glob
 D=json.load(open(sys.argv[1])); ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE='https://ebikepartspicker.net'; V='4.17.84'; IMGV='4.5.0'; TODAY='2026-12-22'; STOCK_CHECKED='Dec 21, 2026'
+BASE='https://ebikepartspicker.net'; V='4.17.85'; IMGV='4.5.0'; TODAY='2027-01-01'; STOCK_CHECKED='Jan 1, 2027'
 # PWA service-worker registration snippet (plain string, NOT an f-string:
 # its braces would break the page() f-string below).
 SWREG="<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>"
@@ -40,7 +40,7 @@ def bike_buy_html(bid, name):
   out.append('</div>')
   return ''.join(out)
 
-FONTQ='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap'
+FONTQ='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Oswald:wght@600;700&display=swap'
 FONTS=(\
 '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
 '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
@@ -93,7 +93,7 @@ def ppath(cat,pid): return f'/parts/{cat}/{CANONPID.get(pid,pid)}/'
 def fitattrs(pid):
   f=FIT.get(pid,{}); g=lambda st:' '.join(k for k,v in f.items() if v==st)
   return f' data-pid="{e(pid)}" data-fit="{g("confirmed")}" data-mod="{g("requires_mod")}" data-no="{g("no_fit")}"'
-TOOLS='<div class="ux-tools"><button type="button" class="ux-sbtn" data-ux-search aria-label="Search parts, bikes and categories"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ux-sbtn-t">Search</span><kbd>/</kbd></button><button type="button" class="ux-bike" data-ux-bike><span class="ux-bike-t">Pick your bike</span></button></div>'
+TOOLS='<div class="ux-tools"><button type="button" class="ux-sbtn" data-ux-search aria-label="Search parts, bikes and categories"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ux-sbtn-t">Search</span><kbd>/</kbd></button><button type="button" class="ux-bike" data-ux-bike><span class="ux-bike-t">My Garage</span></button></div>'
 CAT={c['id']:c for c in D['cats']}; BK={b['id']:b for b in D['bikes']}
 TIER={'budget':'Budget','smart':'Smart money','dream':'Dream'}
 def host(u):
@@ -157,9 +157,9 @@ def page(path,title,desc,body,crumbs,img=None,ld_extra=None,preload='',robots=No
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="eBikePartsPicker"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{e(img)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{e(title)}"><meta name="twitter:description" content="{e(desc)}"><meta name="twitter:image" content="{e(img)}">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 2 4 14h6l-1 8 9-12h-6l1-8z' fill='%23c8f04a'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 2 4 14h6l-1 8 9-12h-6l1-8z' fill='%23dc2626'/%3E%3C/svg%3E">
 <link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#0b0d10">
+<meta name="theme-color" content="#f4f5f7">
 <link rel="apple-touch-icon" href="/img/icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -168,7 +168,8 @@ def page(path,title,desc,body,crumbs,img=None,ld_extra=None,preload='',robots=No
 {FONTS}{preload}
 <script type="application/ld+json">{json.dumps(lds if len(lds)>1 else bl,ensure_ascii=False)}</script>
 </head><body class="tp seo">
-<header class="tp-head"><a class="tp-brand" href="/">eBikePartsPicker</a>{TOOLS}<a class="tp-back" href="/">Open the parts builder \u2192</a></header>
+<header class="tp-head"><a class="tp-brand" href="/"><span class="logo-mark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" fill="currentColor"/></svg></span><span>eBikePartsPicker</span></a>{TOOLS}<a class="tp-back" href="/">Parts Builder &rarr;</a></header>
+<nav class="b-catbar" aria-label="Shop by category"><div class="b-catbar-in"><a href="/bikes/">Shop by Bike</a><a href="/parts/controller/">Controllers</a><a href="/parts/motor/">Motors</a><a href="/parts/batteries/">Batteries</a><a href="/parts/fork/">Forks</a><a href="/parts/shock/">Shocks</a><a href="/parts/wheels/">Wheels</a><a href="/parts/brakes/">Brakes</a><a href="/compare/">Compare</a><a href="/power/">Power</a></div></nav>
 <main class="tp-main seo-main"><nav class="crumbs">{cr}</nav>{body}
 <p class="seo-fine">Prices and stock were checked on the retailer\u2019s page on the date shown and can change. Confirm fitment, price and stock before you buy. Some links are affiliate links{AFF}.</p></main>
 <footer class="sitefoot tp-foot"><nav class="tp-nav">{nav}</nav></footer>
@@ -177,6 +178,7 @@ def page(path,title,desc,body,crumbs,img=None,ld_extra=None,preload='',robots=No
 <script src="/view.js?v=1" defer></script>
 {NOPROMPT}
 {SWREG}
+<nav class="b-mobnav" aria-label="Mobile navigation"><button type="button" class="b-mni" data-ux-bike><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10.5 12 4l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Garage</span></button><a class="b-mni" href="/parts/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span>Parts</span></a><a class="b-mni b-mni-home" href="/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg><span>Home</span></a><a class="b-mni" href="/bikes/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-3 11.5V14l-3-3 4-3 2 3h2"/></svg><span>Bikes</span></a><a class="b-mni" href="/#%7B%22b%22%3A%22ultrabee%22%7D"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>Builder</span></a></nav>
 </body></html>
 """
   d=os.path.join(ROOT,path.strip('/')); os.makedirs(d,exist_ok=True); open(os.path.join(d,'index.html'),'w').write(out)

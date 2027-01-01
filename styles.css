@@ -1156,3 +1156,1323 @@ html.ux-lock,html.ux-lock body{overflow:hidden}
 .seo-cmp .pp-tab th[scope=row]{text-align:left;color:var(--muted);font-weight:600}
 .seo-faq h3{font-size:16px;margin:18px 0 6px}
 .seo-faq p{color:var(--muted);margin:0 0 6px;line-height:1.55}
+
+/* ==========================================================================
+   eBikePartsPicker — CONCEPT B PRODUCTION DESIGN SYSTEM (v4.17.84)
+   Shop-Style Light Retail (FortNine / RevZilla / Charged Cycle Works)
+   ========================================================================== */
+:root {
+  --bg: #f4f5f7;
+  --card: #ffffff;
+  --soft: #f8fafc;
+  --ink: #111827;
+  --muted: #4b5563;
+  --faint: #6b7280;
+  --line: #e5e7eb;
+  --line2: #d1d5db;
+  --accent: #dc2626;
+  --accent-hi: #b91c1c;
+  --accent-ink: #ffffff;
+  --accent-soft: #fef2f2;
+  --ok: #15803d;
+  --ok-bg: #dcfce7;
+  --ok-line: #bbf7d0;
+  --warn: #b45309;
+  --warn-bg: #fef3c7;
+  --bad: #b91c1c;
+  --bad-bg: #fee2e2;
+  --font-display: 'Oswald', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+html, body {
+  background: var(--bg) !important;
+  color: var(--ink) !important;
+  font-family: var(--font-body) !important;
+  overflow-x: clip !important;
+  max-width: 100vw;
+  -webkit-font-smoothing: antialiased;
+}
+*, *::before, *::after { box-sizing: border-box; }
+img { max-width: 100%; }
+
+/* ---- Top Utility Strip ---- */
+.b-util {
+  background: #111827;
+  color: #d1d5db;
+  font-size: 12px;
+  font-weight: 500;
+  border-bottom: 1px solid #1f2937;
+}
+.b-util-in {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 7px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.b-util strong { color: #ffffff; font-weight: 700; }
+
+/* ---- Unified Light Shop Header (Home + Builder + SEO Pages) ---- */
+.start {
+  padding: 0 0 84px !important;
+  max-width: none !important;
+  margin: 0 !important;
+  text-align: left !important;
+}
+.ux-strip, .tp-head, .topbar {
+  background: #ffffff !important;
+  border-bottom: 1px solid var(--line) !important;
+  color: var(--ink) !important;
+  position: sticky;
+  top: 0;
+  z-index: 60;
+}
+.ux-strip {
+  max-width: none !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 12px max(16px, calc((100% - 1280px) / 2 + 20px)) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 16px !important;
+}
+.tp-head {
+  max-width: none !important;
+  width: 100% !important;
+  padding: 12px max(16px, calc((100% - 1280px) / 2 + 20px)) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  flex-wrap: wrap;
+}
+.logo, .tp-brand {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  text-decoration: none !important;
+  color: #111827 !important;
+  font-family: var(--font-display) !important;
+  font-weight: 700 !important;
+  font-size: 20px !important;
+  letter-spacing: 0.02em !important;
+  text-transform: uppercase !important;
+  flex-shrink: 0;
+}
+.logo-mark {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 28px !important;
+  height: 28px !important;
+  border-radius: 6px !important;
+  background: var(--accent) !important;
+  color: #ffffff !important;
+  flex-shrink: 0;
+}
+.wordmark {
+  font-family: var(--font-display) !important;
+  color: #111827 !important;
+  letter-spacing: 0.02em !important;
+}
+.ux-tools {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  flex: 1 1 auto;
+  justify-content: flex-end;
+  min-width: 0;
+}
+.ux-sbtn.b-searchbar {
+  flex: 1 1 320px;
+  max-width: 560px;
+  min-width: 0;
+  height: 40px !important;
+  padding: 0 5px 0 12px !important;
+  background: #f3f4f6 !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 8px !important;
+  color: #4b5563 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color .15s, background .15s;
+}
+.ux-sbtn.b-searchbar:hover {
+  background: #ffffff !important;
+  border-color: #9ca3af !important;
+}
+.ux-sbtn.b-searchbar .ux-sbtn-t {
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 13.5px;
+  color: #6b7280;
+}
+.b-search-go {
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+.ux-sbtn:not(.b-searchbar) {
+  background: #f3f4f6 !important;
+  border: 1px solid #d1d5db !important;
+  color: #111827 !important;
+  border-radius: 8px !important;
+  height: 38px !important;
+  padding: 0 12px !important;
+}
+.ux-sbtn kbd {
+  background: #e5e7eb !important;
+  color: #374151 !important;
+  border-color: #d1d5db !important;
+}
+.ux-bike {
+  background: #fef2f2 !important;
+  border: 1px solid #fecaca !important;
+  color: #b91c1c !important;
+  font-weight: 700 !important;
+  font-size: 13px !important;
+  height: 40px !important;
+  padding: 0 14px !important;
+  border-radius: 8px !important;
+  white-space: nowrap;
+  flex-shrink: 0;
+  max-width: 190px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ux-bike:hover {
+  background: #fee2e2 !important;
+  border-color: #fca5a5 !important;
+}
+.tp-back {
+  background: var(--accent) !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  font-size: 13px !important;
+  padding: 8px 14px !important;
+  border-radius: 8px !important;
+  text-decoration: none !important;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.tp-back:hover { background: var(--accent-hi) !important; }
+
+/* ---- Category Nav Bar (Scrolls internally on mobile — NEVER overflows viewport!) ---- */
+.b-catbar {
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.b-catbar::-webkit-scrollbar { display: none; }
+.b-catbar-in {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: max-content;
+  min-width: 100%;
+}
+.b-catbar a {
+  display: inline-flex;
+  align-items: center;
+  padding: 11px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  text-decoration: none;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: color .15s, border-color .15s;
+}
+.b-catbar a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+.b-catbar a:first-child {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+/* ---- Home Shell & FortNine-Style Hero Bento ---- */
+.b-shell {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 20px 0;
+}
+.b-bento {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.25fr);
+  gap: 20px;
+  align-items: stretch;
+}
+.b-vfinder {
+  background: linear-gradient(155deg, #18202c 0%, #0f172a 100%);
+  color: #ffffff;
+  border-radius: 14px;
+  padding: 28px 26px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14);
+  min-width: 0;
+}
+.b-vf-eye {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #f87171;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.b-vf-h1 {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 3.1vw, 42px);
+  line-height: 1.06;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  color: #ffffff;
+  margin: 0 0 10px;
+}
+.b-vf-sub {
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: #cbd5e1;
+  margin: 0 0 18px;
+}
+.b-vf-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.b-vfinder .start-combo {
+  width: 100% !important;
+  max-width: none !important;
+  position: relative;
+}
+.b-vfinder #startBikeInput {
+  width: 100% !important;
+  height: 48px !important;
+  padding: 0 14px !important;
+  background: #ffffff !important;
+  color: #111827 !important;
+  border: 2px solid transparent !important;
+  border-radius: 9px !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+.b-vfinder #startBikeInput:focus {
+  border-color: var(--accent) !important;
+  outline: none !important;
+}
+.b-vfinder .combo-list {
+  background: #ffffff !important;
+  color: #111827 !important;
+  border: 1px solid #d1d5db !important;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.25) !important;
+  z-index: 80 !important;
+}
+.b-vfinder .combo-item, .b-vfinder .combo-opt {
+  color: #111827 !important;
+}
+.b-vfinder .combo-item:hover, .b-vfinder .combo-opt:hover, .b-vfinder .combo-opt.hi {
+  background: #fef2f2 !important;
+  color: #b91c1c !important;
+}
+.b-vf-cta, .cta {
+  background: var(--accent) !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 9px !important;
+  font-weight: 700 !important;
+  font-size: 15px !important;
+  padding: 13px 20px !important;
+  cursor: pointer;
+  transition: background .15s, transform .1s;
+}
+.b-vf-cta {
+  width: 100%;
+  font-family: var(--font-display) !important;
+  font-size: 17px !important;
+  letter-spacing: 0.04em !important;
+  text-transform: uppercase !important;
+  height: 48px;
+}
+.b-vf-cta:hover, .cta:hover { background: var(--accent-hi) !important; }
+.b-vfinder .sizechips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: flex-start !important;
+  margin: 4px 0 14px !important;
+}
+.b-vfinder .sizechip, .b-vfinder .schip {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  color: #e2e8f0 !important;
+  border-radius: 999px !important;
+  font-size: 12px !important;
+  padding: 5px 11px !important;
+}
+.b-vfinder .sizechip.on, .b-vfinder .schip.on {
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: #ffffff !important;
+}
+.b-vf-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+.b-vfinder .quizlink {
+  background: none !important;
+  border: none !important;
+  padding: 0 !important;
+  color: #cbd5e1 !important;
+  font-size: 13px !important;
+  text-align: left !important;
+  cursor: pointer;
+}
+.b-vfinder .quizlink span { color: #f87171 !important; font-weight: 700; }
+.b-vf-meth {
+  font-size: 12.5px;
+  color: #94a3b8;
+  text-decoration: underline;
+}
+.b-vf-stats {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 10px !important;
+  margin: 14px 0 0 !important;
+  padding-top: 14px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+.b-vf-stats .stat {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 8px !important;
+  padding: 8px 10px !important;
+  text-align: center !important;
+}
+.b-vf-stats .stat strong {
+  display: block;
+  font-family: var(--font-mono) !important;
+  font-size: 18px !important;
+  color: #ffffff !important;
+}
+.b-vf-stats .stat small {
+  font-size: 11px !important;
+  color: #94a3b8 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ---- Hero Right: Featured Platform Card + 6 Category Tiles ---- */
+.b-hero-right {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.b-promo {
+  flex: 1 1 auto;
+  background: radial-gradient(circle at 75% 50%, #262f3d 0%, #111827 78%);
+  color: #ffffff;
+  border-radius: 14px;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  text-decoration: none;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+  overflow: hidden;
+  transition: transform .15s, box-shadow .15s;
+}
+.b-promo:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.18);
+}
+.b-promo-txt {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+}
+.b-promo-tag {
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+.b-promo h2 {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2.3vw, 30px);
+  line-height: 1.1;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin: 0;
+  word-break: break-word;
+}
+.b-promo p {
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: #cbd5e1;
+  margin: 0;
+}
+.b-promo-btn {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 4px;
+  background: #ffffff;
+  color: #111827;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 9px 14px;
+  border-radius: 7px;
+  white-space: nowrap;
+}
+.b-promo-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+.b-promo-img img {
+  width: 100%;
+  height: auto;
+  max-height: 210px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.b-cat-strip {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+}
+.b-ctile {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: #111827;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+  transition: border-color .15s, transform .15s, box-shadow .15s;
+}
+.b-ctile:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+}
+.b-ctile-img {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+}
+.b-ctile-img img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+
+/* ---- Home Sections & Product Cards ---- */
+.b-sec {
+  margin-top: 34px;
+}
+.b-sec-hd {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.b-sec-hd h2, .pop-title {
+  font-family: var(--font-display) !important;
+  font-size: 26px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.02em !important;
+  color: #111827 !important;
+  margin: 0 !important;
+}
+.b-sec-sub {
+  font-size: 13.5px;
+  color: var(--muted);
+  margin: 3px 0 0;
+}
+.b-sec-all {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--accent);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.b-sec-all:hover { text-decoration: underline; }
+
+.b-pgrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.b-pcard {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color .15s, box-shadow .15s, transform .15s;
+}
+.b-pcard:hover {
+  border-color: #9ca3af;
+  box-shadow: 0 8px 20px rgba(17, 24, 39, 0.07);
+  transform: translateY(-2px);
+}
+.b-pcard-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+.b-pcard-cat {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6b7280;
+}
+.b-fit-badge {
+  background: var(--ok-bg);
+  color: var(--ok);
+  border: 1px solid var(--ok-line);
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.b-pcard-img {
+  height: 140px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+}
+.b-pcard-img img {
+  max-height: 128px;
+  max-width: 100%;
+  object-fit: contain;
+}
+.b-pcard-name {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #111827;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 38px;
+}
+.b-pcard-foot {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.b-pcard-price {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 700;
+  color: #111827;
+}
+.b-pcard-store {
+  font-size: 11.5px;
+  color: #6b7280;
+}
+.b-pcard-cta {
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 11px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+/* ---- Popular Bikes, Featured Build, FAQ, Alerts, Footer on Light Retail ---- */
+.popular, .home-faq, .albox, .featbuild, .ux-shelf {
+  max-width: 1280px !important;
+  margin: 34px auto 0 !important;
+  padding: 0 20px !important;
+}
+.pop-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+  margin-top: 14px !important;
+}
+.pop-card {
+  background: #ffffff !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
+  color: #111827 !important;
+  text-decoration: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  transition: transform .15s, box-shadow .15s, border-color .15s !important;
+}
+.pop-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent) !important;
+  box-shadow: 0 8px 20px rgba(17, 24, 39, 0.08) !important;
+}
+.pop-card img {
+  background: radial-gradient(circle at 50% 48%, #262f3d 0%, #111827 100%) !important;
+  width: 100% !important;
+  aspect-ratio: 16 / 10 !important;
+  object-fit: cover !important;
+  padding: 0 !important;
+}
+.pop-card strong, .pop-card .pop-name {
+  color: #111827 !important;
+  font-weight: 700 !important;
+}
+.pop-card span, .pop-card .pop-meta, .pop-card small {
+  color: #4b5563 !important;
+}
+.home-faq details, .albox, .featbuild {
+  background: #ffffff !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 12px !important;
+  color: #111827 !important;
+}
+.home-faq details { padding: 14px 18px !important; margin-bottom: 8px !important; }
+.home-faq summary { color: #111827 !important; font-weight: 700 !important; }
+.home-faq p { color: #4b5563 !important; }
+.albox {
+  padding: 22px 24px !important;
+  margin-bottom: 28px !important;
+}
+.albox h2, .albox h3 { color: #111827 !important; font-family: var(--font-display) !important; text-transform: uppercase; }
+.albox p, .albox label { color: #4b5563 !important; }
+.albox input {
+  background: #f9fafb !important;
+  border: 1px solid #d1d5db !important;
+  color: #111827 !important;
+  border-radius: 8px !important;
+}
+.albox button[type="submit"] {
+  background: var(--accent) !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
+  font-weight: 700 !important;
+}
+.sitefoot, .tp-foot {
+  background: #111827 !important;
+  color: #9ca3af !important;
+  border-top: 1px solid #1f2937 !important;
+  padding: 28px 20px 84px !important;
+  margin-top: 40px !important;
+}
+.sitefoot a, .tp-foot a { color: #e5e7eb !important; text-decoration: none; }
+.sitefoot a:hover, .tp-foot a:hover { color: #f87171 !important; text-decoration: underline; }
+
+/* ---- Hide legacy dark scroll-pin animations on Concept B Home ---- */
+.hero-pin, .volt-pin { display: none !important; }
+
+/* ==========================================================================
+   BUILDER (#app) — CONCEPT B LIGHT RETAIL WORKSPACE
+   ========================================================================== */
+#app .topbar {
+  padding: 10px max(16px, calc((100% - 1280px) / 2 + 20px)) !important;
+}
+#app .tab {
+  color: #4b5563 !important;
+  background: transparent !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+}
+#app .tab.on {
+  background: var(--accent) !important;
+  color: #ffffff !important;
+}
+#app .wrap {
+  max-width: 1280px !important;
+  margin: 0 auto !important;
+  padding: 20px !important;
+}
+#app .stage {
+  background: radial-gradient(circle at 50% 45%, #262f3d 0%, #111827 100%) !important;
+  border: 1px solid #1f2937 !important;
+  border-radius: 14px !important;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12) !important;
+}
+#app .stage h2, #app .stage .bname, #app .stage-title { color: #ffffff !important; }
+#app .metric, #app .panel, #app .csec, #app .pt-box, #app .sumcard, #app .card {
+  background: #ffffff !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 12px !important;
+  color: #111827 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
+}
+#app .metric strong {
+  font-family: var(--font-mono) !important;
+  color: #111827 !important;
+}
+#app .metric:first-child strong { color: var(--accent) !important; }
+#app .metric small, #app .micro, #app .src { color: #6b7280 !important; }
+#app input, #app select, #app textarea {
+  background: #f9fafb !important;
+  border: 1px solid #d1d5db !important;
+  color: #111827 !important;
+  border-radius: 8px !important;
+}
+#app .dd-btn, #app .dd-menu, #app .combo-list {
+  background: #ffffff !important;
+  border: 1px solid #d1d5db !important;
+  color: #111827 !important;
+}
+#app .dd-opt { color: #111827 !important; border-bottom: 1px solid #f3f4f6 !important; }
+#app .dd-opt:hover { background: #fef2f2 !important; }
+#app .ghostbtn, #app .copybtn, #app .link {
+  background: #ffffff !important;
+  border: 1px solid #d1d5db !important;
+  color: #111827 !important;
+  border-radius: 8px !important;
+}
+#app .buy, #app .buybtn {
+  background: var(--accent) !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 7px !important;
+  font-weight: 700 !important;
+}
+#app .buy:hover, #app .buybtn:hover { background: var(--accent-hi) !important; }
+
+/* Quick-Jump Category Pills in Builder */
+.step-pills {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 6px;
+  padding: 2px 0 12px;
+  margin-bottom: 8px;
+  scrollbar-width: none;
+}
+.step-pills::-webkit-scrollbar { display: none; }
+.step-pill {
+  flex: 0 0 auto;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  color: #374151;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.step-pill.has {
+  border-color: var(--ok-line);
+  background: var(--ok-bg);
+  color: var(--ok);
+}
+.step-pill.on {
+  background: #111827;
+  border-color: #111827;
+  color: #ffffff;
+}
+.ctips-wrap {
+  margin: 6px 0 10px;
+  background: #f8fafc;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+.ctips-wrap summary {
+  cursor: pointer;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #374151;
+}
+
+/* ==========================================================================
+   STATIC SEO PAGES (Bikes, Parts, Compare, Guides, Upgrades, Trust Pages)
+   ========================================================================== */
+body.tp .tp-main, body.seo .seo-main {
+  max-width: 1280px !important;
+  margin: 0 auto !important;
+  padding: 20px 20px 56px !important;
+  color: var(--ink) !important;
+}
+body.tp h1, body.tp h2, body.tp h3 {
+  font-family: var(--font-display) !important;
+  color: #111827 !important;
+  letter-spacing: 0.01em;
+}
+body.tp .crumbs {
+  font-size: 13px;
+  color: #6b7280 !important;
+  margin-bottom: 16px;
+}
+body.tp .crumbs a { color: #374151 !important; text-decoration: none; font-weight: 600; }
+body.tp .crumbs a:hover { color: var(--accent) !important; }
+
+/* Bike Page Dark-Studio Hero Card (zero white halo!) */
+.seo-bike-hero {
+  background: linear-gradient(145deg, #1a2230 0%, #111827 100%) !important;
+  color: #ffffff !important;
+  border-radius: 14px !important;
+  padding: 26px !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr) !important;
+  gap: 24px !important;
+  align-items: center !important;
+  margin-bottom: 22px !important;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14) !important;
+}
+.seo-bike-hero h1 { color: #ffffff !important; margin-top: 0 !important; }
+.seo-bike-hero p, .seo-bike-hero .seo-lead { color: #cbd5e1 !important; }
+.seo-bike-hero img {
+  border-radius: 10px !important;
+  width: 100% !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+.seo-bike-hero .seo-specs div, .seo-bike-hero dl div {
+  background: rgba(255, 255, 255, 0.07) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 8px !important;
+  padding: 8px 12px !important;
+}
+.seo-bike-hero dt { color: #94a3b8 !important; font-size: 11px !important; text-transform: uppercase; }
+.seo-bike-hero dd { color: #ffffff !important; font-family: var(--font-mono) !important; font-weight: 700 !important; }
+.seo-bike-hero .buybtn, .seo-cta, .sp-buy {
+  background: var(--accent) !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 8px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+.seo-bike-hero .buybtn:hover, .seo-cta:hover, .sp-buy:hover { background: var(--accent-hi) !important; }
+.seo-bike-hero .buyalt { color: #cbd5e1 !important; }
+
+/* Category TOC Jump Chips */
+.seo-toc {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  margin: 18px 0 24px !important;
+}
+.seo-toc a {
+  background: #ffffff !important;
+  border: 1px solid #d1d5db !important;
+  color: #111827 !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  padding: 7px 12px !important;
+  border-radius: 999px !important;
+  text-decoration: none !important;
+}
+.seo-toc a:hover {
+  border-color: var(--accent) !important;
+  color: var(--accent) !important;
+  background: #fef2f2 !important;
+}
+
+/* White E-Commerce Product Cards on Bike Pages & Category Lists */
+.sp-list {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 12px 0 28px !important;
+}
+.sp-row {
+  background: #ffffff !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 12px !important;
+  padding: 14px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 10px !important;
+  color: #111827 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
+}
+.sp-row img {
+  width: 100% !important;
+  height: 130px !important;
+  object-fit: contain !important;
+  background: #ffffff !important;
+  border-radius: 8px !important;
+  padding: 4px !important;
+}
+.sp-pl {
+  color: #111827 !important;
+  text-decoration: none !important;
+  font-weight: 700 !important;
+  font-size: 14.5px !important;
+  line-height: 1.35 !important;
+}
+.sp-pl:hover { color: var(--accent) !important; }
+.sp-price {
+  font-family: var(--font-mono) !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  color: #111827 !important;
+  margin-right: 6px;
+}
+.sp-chk { color: #6b7280 !important; font-size: 12px !important; }
+.sp-mod {
+  display: inline-block;
+  background: var(--warn-bg) !important;
+  color: var(--warn) !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  padding: 2px 7px !important;
+  border-radius: 999px !important;
+  margin-top: 4px;
+}
+.sp-uni {
+  display: inline-block;
+  background: var(--ok-bg) !important;
+  color: var(--ok) !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  padding: 2px 7px !important;
+  border-radius: 999px !important;
+  margin-top: 4px;
+}
+.sp-act {
+  margin-top: auto !important;
+  padding-top: 10px !important;
+  border-top: 1px solid #f3f4f6 !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 8px !important;
+  align-items: center !important;
+}
+.sp-open {
+  background: #f3f4f6 !important;
+  color: #111827 !important;
+  border: 1px solid #d1d5db !important;
+  border-radius: 7px !important;
+  font-size: 12.5px !important;
+  font-weight: 600 !important;
+  padding: 7px 11px !important;
+  text-decoration: none !important;
+}
+.sp-open:hover { border-color: #9ca3af !important; }
+
+/* Part Pages, Compare Tables, Guides, Trust Pages on Light Cards */
+.seo-part-hero, .seo-owner, .seo-card, .vs-table, .seo-grid > *, .bk-card, .cat-card, .part-card {
+  background: #ffffff !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 12px !important;
+  color: #111827 !important;
+}
+.seo-part-hero { padding: 22px !important; }
+.seo-owner { padding: 18px 20px !important; margin: 18px 0 !important; }
+body.tp table {
+  background: #ffffff !important;
+  border-color: var(--line) !important;
+  color: #111827 !important;
+}
+body.tp th { background: #f8fafc !important; color: #111827 !important; }
+body.tp td { border-color: var(--line) !important; color: #374151 !important; }
+body.tp a:not(.buybtn):not(.sp-buy):not(.tp-back):not(.seo-cta):not(.b-mni):not(.sp-open) {
+  color: var(--accent);
+}
+.seo-fine { color: #6b7280 !important; font-size: 12.5px !important; margin-top: 28px !important; }
+
+/* Modals (Search & Garage Picker) on Light Retail */
+.ux-modal, .ux-pick, .modal-card, .ux-search-card {
+  background: #ffffff !important;
+  color: #111827 !important;
+  border: 1px solid #d1d5db !important;
+  box-shadow: 0 20px 48px rgba(15, 23, 42, 0.22) !important;
+}
+.ux-modal input, .ux-pick input {
+  background: #f9fafb !important;
+  color: #111827 !important;
+  border: 1px solid #d1d5db !important;
+}
+
+/* ==========================================================================
+   MOBILE BOTTOM NAV (FortNine-Style, Fixed <= 640px)
+   ========================================================================== */
+.b-mobnav {
+  display: none;
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (Zero 390px Horizontal Overflow!)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .b-bento { grid-template-columns: 1fr; }
+  .b-pgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pop-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .sp-list { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .seo-bike-hero { grid-template-columns: 1fr !important; }
+}
+
+@media (max-width: 640px) {
+  .b-util { display: none; }
+  .ux-strip, .tp-head {
+    padding: 10px 12px !important;
+    gap: 8px !important;
+    flex-wrap: wrap !important;
+  }
+  .logo, .tp-brand { font-size: 17px !important; }
+  .ux-tools {
+    width: 100%;
+    order: 3;
+    gap: 8px !important;
+  }
+  .ux-sbtn.b-searchbar {
+    flex: 1 1 auto !important;
+    max-width: none !important;
+    height: 38px !important;
+  }
+  .b-search-go { padding: 5px 9px; font-size: 11.5px; }
+  .ux-bike {
+    height: 36px !important;
+    padding: 0 10px !important;
+    font-size: 12px !important;
+    max-width: 130px;
+  }
+  .tp-back {
+    padding: 6px 10px !important;
+    font-size: 12px !important;
+  }
+  .b-catbar-in { padding: 0 12px; }
+  .b-catbar a { padding: 10px 9px; font-size: 12.5px; }
+  .b-shell { padding: 14px 12px 0; }
+  .b-vfinder { padding: 20px 16px 18px; }
+  .b-vf-h1 { font-size: 28px; }
+  .b-promo {
+    grid-template-columns: 1fr;
+    padding: 18px 16px;
+  }
+  .b-promo-img img { max-height: 170px; }
+  .b-cat-strip {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .b-pgrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .b-pcard { padding: 10px; }
+  .b-pcard-img { height: 104px; }
+  .b-pcard-img img { max-height: 96px; }
+  .b-pcard-name { font-size: 13px; min-height: 34px; }
+  .b-pcard-price { font-size: 14.5px; }
+  .b-pcard-cta { padding: 5px 8px; font-size: 11px; }
+  .popular, .home-faq, .albox { padding: 0 12px !important; }
+  .pop-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
+  .sp-list { grid-template-columns: 1fr !important; gap: 12px !important; }
+  body.tp .tp-main, body.seo .seo-main { padding: 14px 12px 86px !important; }
+  .seo-bike-hero { padding: 18px 16px !important; }
+
+  /* Mobile Bottom Nav */
+  .b-mobnav {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 90;
+    background: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.06);
+  }
+  .b-mni {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    background: none;
+    border: none;
+    color: #4b5563;
+    text-decoration: none;
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 2px 0;
+    cursor: pointer;
+  }
+  .b-mni svg { width: 20px; height: 20px; }
+  .b-mni-home { color: var(--accent); }
+  /* Hide bottom nav when builder sticky total bar is visible so they never overlap */
+  body.in-builder .b-mobnav { display: none; }
+}
+
+/* ---- Concept B Visual QA Polish Fixes (v4.17.84) ---- */
+/* 1. Mobile search bar placeholder stays visible */
+@media (max-width: 640px) {
+  .ux-sbtn.b-searchbar .ux-sbtn-t {
+    display: inline !important;
+    font-size: 12.5px !important;
+  }
+}
+
+/* 2. Bike & Part SEO page spec cards, CTAs, and store buy buttons */
+.seo-specs {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)) !important;
+  gap: 10px !important;
+  margin: 16px 0 !important;
+}
+.seo-specs > div {
+  background: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 10px !important;
+  padding: 12px 14px !important;
+}
+.seo-specs dt {
+  color: #6b7280 !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+}
+.seo-specs dd {
+  color: #111827 !important;
+  font-family: var(--font-mono) !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  margin: 4px 0 0 !important;
+}
+.pp-cta, a.pp-cta {
+  background: var(--accent) !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 8px !important;
+  font-weight: 700 !important;
+  padding: 11px 20px !important;
+  text-decoration: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+}
+.pp-cta:hover, a.pp-cta:hover { background: var(--accent-hi) !important; }
+.sbuy, a.sbuy {
+  background: var(--accent) !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 7px !important;
+  font-weight: 700 !important;
+  font-size: 12.5px !important;
+  padding: 7px 13px !important;
+  text-decoration: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  white-space: nowrap !important;
+}
+.sbuy:hover, a.sbuy:hover { background: var(--accent-hi) !important; }
+.buyalt, a.buyalt { color: #4b5563 !important; }
+
+/* 3. Builder light retail polish (tabs, prow, empty build summary, size chips) */
+#app .tabs {
+  background: #f3f4f6 !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 10px !important;
+  padding: 4px !important;
+}
+#app .tab { color: #374151 !important; }
+#app .tab:hover { color: #111827 !important; background: #e5e7eb !important; }
+#app .tab.on { background: var(--accent) !important; color: #ffffff !important; }
+#app .bsum, #app .bsum-empty, #buildSum {
+  background: #ffffff !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 12px !important;
+  color: #111827 !important;
+}
+#app .bsum-empty { border: none !important; padding: 14px 16px !important; }
+#app .bsum-empty strong { color: #111827 !important; }
+#app .bsum-empty span { color: #4b5563 !important; }
+#app .prow {
+  background: #f8fafc !important;
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  color: #111827 !important;
+  padding: 10px 12px !important;
+}
+#app .prow strong, #app .prow span { color: #111827 !important; }
+#app .sizechips button, #app .sizechip, #app .schip {
+  background: #ffffff !important;
+  border: 1px solid #d1d5db !important;
+  color: #374151 !important;
+  font-weight: 600 !important;
+}
+#app .sizechips button.on, #app .sizechip.on, #app .schip.on {
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: #ffffff !important;
+}
+#app .submitbtn, #app .sbtn-sub, .topbar .submitbtn {
+  background: #111827 !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
+}
