@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sur-Ron Ultra Bee 3D Bike Builder — eBikePartsPicker</title>
+<meta name="description" content="Build your Sur-Ron Ultra Bee in 3D with verified-fit parts, live color & wheel swaps, checked prices, and shareable build links.">
+<meta name="theme-color" content="#1A1A1A">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231a1a1a'/%3E%3Cpath d='M18 4 7 18h7l-1 10 11-14h-7l1-10z' fill='%23c6f135'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/builder/3d/ultrabee/styles.css?v=4.17.96">
+<script type="importmap">
+{
+  "imports": {
+    "three": "/builder/3d/lib/three.module.min.js"
+  }
+}
+</script>
+</head>
+<body data-ub-tab="build">
+
+<header class="ub-head">
+  <div class="ub-head-in">
+    <a class="ub-brand" href="/" aria-label="eBikePartsPicker home">
+      <span class="ub-logo-mark">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" fill="currentColor"/>
+        </svg>
+      </span>
+      <span>eBikePartsPicker</span>
+    </a>
+    <nav class="ub-nav" aria-label="Primary">
+      <a href="/bikes/">Bikes</a>
+      <a href="/parts/">Parts</a>
+      <a href="/builder/3d/ultrabee/" class="on" aria-current="page">Builder</a>
+      <a href="/compare/" data-hide-sm>Compare</a>
+      <a href="/guides/" data-hide-sm>Guides</a>
+    </nav>
+  </div>
+</header>
+
+<section class="ub-subbar">
+  <div class="ub-subbar-in">
+    <div class="ub-title-wrap">
+      <div class="ub-kicker">3D CONFIGURATOR · SUR-RON ULTRA BEE 24.5KW</div>
+      <h1 class="ub-h1">Sur-Ron Ultra Bee 3D Builder</h1>
+      <p class="ub-tagline">Build it in 3D. Every part verified to fit.</p>
+    </div>
+    <div class="ub-tabs" role="tablist" aria-label="Builder sections">
+      <button type="button" class="ub-tab" role="tab" data-tab="bike" aria-selected="false">Bike</button>
+      <button type="button" class="ub-tab on" role="tab" data-tab="build" aria-selected="true">Build</button>
+      <button type="button" class="ub-tab" role="tab" data-tab="total" aria-selected="false">Total <span class="ub-tab-badge" id="ubTabTotalBadge">0</span></button>
+    </div>
+  </div>
+</section>
+
+<main class="ub-main">
+  <section class="ub-stage-col" aria-label="3D bike preview">
+    <div class="ub-stage-card">
+      <div class="ub-placeholder-banner" id="ubPlaceholderBanner">Placeholder model — real Ultra Bee scan coming</div>
+      <div class="ub-loading" id="ubLoading">
+        <span>Loading 3D Ultra Bee model…</span>
+        <div class="ub-load-track"><div class="ub-load-bar" id="ubLoadBar"></div></div>
+      </div>
+      <div class="ub-stage" id="ubStage"></div>
+      <div class="ub-stage-hud">
+        <div class="ub-hud-group">
+          <button type="button" class="ub-hud-btn ub-cam-btn" data-angle="hero">3/4</button>
+          <button type="button" class="ub-hud-btn ub-cam-btn" data-angle="side">Side</button>
+          <button type="button" class="ub-hud-btn ub-cam-btn" data-angle="front">Front</button>
+          <button type="button" class="ub-hud-btn ub-cam-btn" data-angle="rear">Rear</button>
+        </div>
+        <div class="ub-hud-group">
+          <button type="button" class="ub-hud-btn on" id="ubAutoBtn">Auto-spin: On</button>
+          <button type="button" class="ub-hud-btn" id="ubResetCamBtn">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="ub-presets-card">
+      <div class="ub-presets-hd">
+        <strong>Quick Build Presets</strong>
+        <span>All parts verified to fit Ultra Bee</span>
+      </div>
+      <div class="ub-presets" id="ubPresets"></div>
+    </div>
+  </section>
+
+  <section class="ub-panel-col" aria-label="Parts configurator">
+    <div class="ub-build-wrap">
+      <div class="ub-catbar" id="ubCatBar" role="navigation" aria-label="Part categories"></div>
+      <div class="ub-options-card" id="ubOptions"></div>
+    </div>
+    <div class="ub-total-wrap" id="ubTotalPanel"></div>
+  </section>
+</main>
+
+<div class="ub-sticky" role="region" aria-label="Build summary">
+  <div class="ub-sticky-in">
+    <div class="ub-sticky-nums">
+      <span class="ub-sticky-total" id="ubStickyTotal">$6,399</span>
+      <span class="ub-sticky-msrp" id="ubStickyMsrp">MSRP $6,999 · 0 upgrades</span>
+    </div>
+    <button type="button" class="ub-btn-primary" id="ubStickyShare">Share Build</button>
+  </div>
+</div>
+
+<div class="ub-toast" id="ubToast" role="status" aria-live="polite"></div>
+
+<script src="/data.js?v=4.17.96"></script>
+<script type="module" src="/builder/3d/ultrabee/app.js?v=4.17.96"></script>
+</body>
+</html>
