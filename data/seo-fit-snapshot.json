@@ -482,7 +482,7 @@
       {
        "v": "TB Electric Moto",
        "p": 999.89,
-       "url": "https://tbelectricmoto.com/products/ebmx-xlb-60-core-motor",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebmx-xlb-60-core-motor",
        "chk": "2027-01-01"
       },
       {
@@ -582,7 +582,7 @@
       {
        "v": "TB Electric Moto",
        "p": 739,
-       "url": "https://tbelectricmoto.com/products/sotion-motor-upgrade-for-surron-light-bee-e-moto",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/sotion-motor-upgrade-for-surron-light-bee-e-moto",
        "chk": "2027-01-01"
       },
       {
@@ -681,7 +681,7 @@
       {
        "v": "TB Electric Moto",
        "p": 1034.1,
-       "url": "https://tbelectricmoto.com/products/ebmx-xta-60-upgraded-talaria-motor",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebmx-xta-60-upgraded-talaria-motor",
        "chk": "2027-01-01"
       },
       {
@@ -773,7 +773,7 @@
       {
        "v": "TB Electric Moto",
        "p": 739,
-       "url": "https://tbelectricmoto.com/products/sotion-motor-upgrade-for-talaria-sting-e-moto-24kw-god-mode",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/sotion-motor-upgrade-for-talaria-sting-e-moto-24kw-god-mode",
        "chk": "2027-01-01"
       }
      ],
@@ -1036,7 +1036,7 @@
       {
        "v": "TB Electric Moto",
        "p": 1399,
-       "url": "https://tbelectricmoto.com/products/ventus-ryuga-81kw-ultra-bee",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-ryuga-81kw-ultra-bee",
        "chk": "2027-01-01"
       },
       {
@@ -1127,7 +1127,7 @@
       {
        "v": "TB Electric Moto",
        "p": 1199,
-       "url": "https://tbelectricmoto.com/products/ventus-ryuga-52kw-motor-1",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-ryuga-52kw-motor-1",
        "chk": "2027-01-01"
       },
       {
@@ -2352,7 +2352,7 @@
       {
        "v": "TB Electric Moto",
        "p": 349,
-       "url": "https://tbelectricmoto.com/products/etm-rtr-high-speed-mod-motor",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/etm-rtr-high-speed-mod-motor",
        "chk": "2027-01-01"
       }
      ],
@@ -3612,7 +3612,7 @@
       {
        "v": "TB Electric Moto",
        "p": 35,
-       "url": "https://tbelectricmoto.com/products/tuttio-soleil01-moto-cover",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-moto-cover",
        "chk": "2027-01-01"
       }
      ],
@@ -3695,7 +3695,7 @@
       {
        "v": "Tuttio",
        "p": 45,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-motor-cover?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-motor-cover%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -3779,7 +3779,7 @@
       {
        "v": "Tuttio",
        "p": 20,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-motor-side-cover-replacement-screws?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-motor-side-cover-replacement-screws%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -3863,7 +3863,7 @@
       {
        "v": "Tuttio",
        "p": 459.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-motor-kits?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-motor-kits%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -5524,14 +5524,7 @@
      "pid": "voro-eride-ss-72v-controller",
      "name": "E Ride Pro SS 72V OEM Controller (E7003)",
      "img": "img/parts/voro-eride-ss-72v-controller.webp",
-     "prices": [
-      {
-       "v": "VORO Motors",
-       "p": 360,
-       "url": "https://voromotors.com/products/72v-controller-for-e-ride-pro-ss",
-       "chk": "2026-12-03"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -5608,14 +5601,7 @@
      "pid": "voro-altis-sigma-98v-controller",
      "name": "Altis Sigma 98V OEM Controller",
      "img": "",
-     "prices": [
-      {
-       "v": "VORO Motors",
-       "p": 999.95,
-       "url": "https://voromotors.com/products/98v-controller-for-altis-sigma",
-       "chk": "2026-12-02"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -5699,12 +5685,6 @@
        "chk": "2027-01-01",
        "was": 1199,
        "wasChk": "2026-12-13"
-      },
-      {
-       "v": "REV Rides",
-       "p": 1199,
-       "url": "https://revrides.com/products/ebmx-x-9000-v3-controller-full-kit-sur-ron-talaria-e-ride-pro-altis-sigma?variant=50076992831778",
-       "chk": "2026-11-16"
       }
      ],
      "fit": {
@@ -6282,14 +6262,7 @@
      "pid": "chargedcycleworks-ebmx-x-9000-v3-controller-open-box-no-harness",
      "name": "EBMX X-9000 V3 Controller - Open Box | No Harness",
      "img": "img/parts/chargedcycleworks-ebmx-x-9000-v3-controller-open-box-no-harness.webp",
-     "prices": [
-      {
-       "v": "Charged Cycle Works",
-       "p": 989.4,
-       "url": "https://chargedcycleworks.com/products/ebmx-x-9000-v3-controller-open-box-no-harness",
-       "chk": "2026-11-19"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -6344,8 +6317,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "unknown"
      },
-     "stock": "in_stock",
-     "stockChk": "2026-11-19",
+     "stock": "unknown",
+     "stockChk": "2027-01-01",
      "tier": "midrange",
      "badge": "",
      "spec": {
@@ -7203,7 +7176,7 @@
       {
        "v": "Tuttio",
        "p": 134.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-controller-be-compatible-with-m-button-display?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-controller-be-compatible-with-m-button-display%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true,
        "was": 165.99,
@@ -7289,7 +7262,7 @@
       {
        "v": "Tuttio",
        "p": 45,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-controller-bracket?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-controller-bracket%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -7373,7 +7346,7 @@
       {
        "v": "Tuttio",
        "p": 45,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-controller-housing?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-controller-housing%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -7457,7 +7430,7 @@
       {
        "v": "Tuttio",
        "p": 35,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-electric-bike-controller-main-line-be-compatible-with-m-button-display?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-electric-bike-controller-main-line-be-compatible-with-m-button-display%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -8551,7 +8524,7 @@
       {
        "v": "TB Electric Moto",
        "p": 1599,
-       "url": "https://tbelectricmoto.com/products/ext-ferro",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ext-ferro",
        "chk": "2027-01-01"
       }
      ],
@@ -8911,7 +8884,7 @@
       {
        "v": "TB Electric Moto",
        "p": 699,
-       "url": "https://tbelectricmoto.com/products/kke-35mm-upgraded-5-5-version-front-suspension-fork-fit-surron-light-bee-e-ride-pro-ss-talaria-sting-mx3-mx4-r-collective",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/kke-35mm-upgraded-5-5-version-front-suspension-fork-fit-surron-light-bee-e-ride-pro-ss-talaria-sting-mx3-mx4-r-collective",
        "chk": "2027-01-01"
       }
      ],
@@ -10030,14 +10003,7 @@
      "pid": "voro-eride-ss-rst-fork",
      "name": "E Ride Pro SS Adjustable RST OEM Fork (E7024)",
      "img": "img/parts/voro-eride-ss-rst-fork.webp",
-     "prices": [
-      {
-       "v": "VORO Motors",
-       "p": 669,
-       "url": "https://voromotors.com/products/adjustable-rst-suspension-fork-for-e-ride-pro-ss",
-       "chk": "2026-12-03"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -10285,7 +10251,7 @@
       {
        "v": "TB Electric Moto",
        "p": 65,
-       "url": "https://tbelectricmoto.com/products/tech-e39-fork-e-ride-pro-ss-3-0-sr-adapter",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tech-e39-fork-e-ride-pro-ss-3-0-sr-adapter",
        "chk": "2027-01-01"
       }
      ],
@@ -11287,14 +11253,7 @@
      "pid": "chargedcycleworks-kke-37mm-v6-fork-surron-ultra-bee-open-box",
      "name": "KKE 37mm Closed Cartridge Fork V6 – Surron Ultra Bee - Open Box",
      "img": "img/parts/chargedcycleworks-kke-37mm-v6-fork-surron-ultra-bee-open-box.webp",
-     "prices": [
-      {
-       "v": "Charged Cycle Works",
-       "p": 750,
-       "url": "https://chargedcycleworks.com/products/kke-37mm-v6-fork-surron-ultra-bee-open-box",
-       "chk": "2026-11-21"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -11349,8 +11308,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "unknown"
      },
-     "stock": "in_stock",
-     "stockChk": "2026-11-21",
+     "stock": "unknown",
+     "stockChk": "2027-01-01",
      "tier": "midrange",
      "badge": "",
      "spec": {
@@ -14649,7 +14608,7 @@
       {
        "v": "TB Electric Moto",
        "p": 35,
-       "url": "https://tbelectricmoto.com/products/tuttio-soleil01-carbon-fiber-effect-fork-guards",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-carbon-fiber-effect-fork-guards",
        "chk": "2027-01-01"
       }
      ],
@@ -14732,7 +14691,7 @@
       {
        "v": "Tuttio",
        "p": 14.99,
-       "url": "https://tuttiosport.com/products/soleil01-rear-fender-rear-suspension-mud-dust-protection?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/soleil01-rear-fender-rear-suspension-mud-dust-protection%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -14816,7 +14775,7 @@
       {
        "v": "Tuttio",
        "p": 19.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-fork-guards?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-fork-guards%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -14900,7 +14859,7 @@
       {
        "v": "Tuttio",
        "p": 195,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-rear-fork?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-rear-fork%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -14984,7 +14943,7 @@
       {
        "v": "Tuttio",
        "p": 43.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-top-triple-clamp-assembly?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-top-triple-clamp-assembly%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -15068,7 +15027,7 @@
       {
        "v": "Tuttio",
        "p": 128.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-electric-bike-front-fork?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-electric-bike-front-fork%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -15152,7 +15111,7 @@
       {
        "v": "Tuttio",
        "p": 119,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-electric-bike-rear-suspension?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-electric-bike-rear-suspension%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -15236,7 +15195,7 @@
       {
        "v": "Tuttio",
        "p": 245,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-gb-ebike-rear-fork?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-gb-ebike-rear-fork%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -15320,7 +15279,7 @@
       {
        "v": "Tuttio",
        "p": 188.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-gb-ebike-sliver-front-forks?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-gb-ebike-sliver-front-forks%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -15404,7 +15363,7 @@
       {
        "v": "Tuttio",
        "p": 98.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-se-ebike-front-forks?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-se-ebike-front-forks%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -17987,14 +17946,7 @@
      "pid": "dnm-250x70",
      "name": "DNM Rear Shock 250x70",
      "img": "",
-     "prices": [
-      {
-       "v": "GoldenMotor.bike",
-       "p": 299.99,
-       "url": "https://goldenmotor.bike/collections/oem-talaria-sting-mx4-suspension/products/rear-shock-dnm-250x70mm-talaria-sting-mx3-mx4-sur-ron-segway-shorter",
-       "chk": "2026-12-22"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -18049,8 +18001,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "unknown"
      },
-     "stock": "in_stock",
-     "stockChk": "2026-12-22",
+     "stock": "unknown",
+     "stockChk": "2027-01-01",
      "tier": "budget",
      "badge": "DNM",
      "spec": {
@@ -18173,7 +18125,7 @@
       {
        "v": "TB Electric Moto",
        "p": 950,
-       "url": "https://tbelectricmoto.com/products/ext-arma",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ext-arma",
        "chk": "2027-01-01"
       }
      ],
@@ -18686,7 +18638,7 @@
       {
        "v": "TB Electric Moto",
        "p": 49.99,
-       "url": "https://tbelectricmoto.com/products/kke-rear-absorber-suspension-shock-650ibs-spring-for-surron-light-bee-x-segway-collective",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/kke-rear-absorber-suspension-shock-650ibs-spring-for-surron-light-bee-x-segway-collective",
        "chk": "2027-01-01"
       }
      ],
@@ -22590,7 +22542,7 @@
       {
        "v": "Tuttio",
        "p": 24.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-electric-bike-rear-shock-mounting-bolt-set?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-electric-bike-rear-shock-mounting-bolt-set%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -22674,7 +22626,7 @@
       {
        "v": "Tuttio",
        "p": 88.88,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-gb-ebike-rear-shock?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-gb-ebike-rear-shock%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true,
        "was": 99.98,
@@ -22760,7 +22712,7 @@
       {
        "v": "Tuttio",
        "p": 119.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-se-ebike-rear-shock?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-se-ebike-rear-shock%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true,
        "was": 159,
@@ -23948,7 +23900,7 @@
       {
        "v": "TB Electric Moto",
        "p": 569,
-       "url": "https://tbelectricmoto.com/products/kke-1-6-19-1-85-16-e-motor-wheels-fit-surron-light-bee-x-e-ride-pro-ss-collective",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/kke-1-6-19-1-85-16-e-motor-wheels-fit-surron-light-bee-x-e-ride-pro-ss-collective",
        "chk": "2027-01-01"
       }
      ],
@@ -24549,14 +24501,7 @@
      "pid": "voro-eride-ss-wheel-assembly",
      "name": "E Ride Pro SS OEM Wheel Assembly (per wheel: 19\" F / 19\" R / 18\" R)",
      "img": "img/parts/voro-eride-ss-wheel-assembly.webp",
-     "prices": [
-      {
-       "v": "VORO Motors",
-       "p": 139.95,
-       "url": "https://voromotors.com/products/wheel-assembly-for-e-ride-pro-ss",
-       "chk": "2026-12-03"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -25054,7 +24999,7 @@
       {
        "v": "TB Electric Moto",
        "p": 14.99,
-       "url": "https://tbelectricmoto.com/products/oem-rear-wheel-fender-black-talaria-sting-mx3-mx4-mx5",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/oem-rear-wheel-fender-black-talaria-sting-mx3-mx4-mx5",
        "chk": "2027-01-01"
       }
      ],
@@ -25304,7 +25249,7 @@
       {
        "v": "TB Electric Moto",
        "p": 569,
-       "url": "https://tbelectricmoto.com/products/17in-premium-super-moto-wheel-set-for-talaria-sting-mx4-xxx",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/17in-premium-super-moto-wheel-set-for-talaria-sting-mx4-xxx",
        "chk": "2027-01-01"
       }
      ],
@@ -31258,14 +31203,7 @@
      "pid": "chargedcycleworks-surron-ultra-bee-axle-blocks",
      "name": "Warp9 Surron Ultra Bee Axle Blocks",
      "img": "img/parts/chargedcycleworks-surron-ultra-bee-axle-blocks.webp",
-     "prices": [
-      {
-       "v": "Charged Cycle Works",
-       "p": 53,
-       "url": "https://chargedcycleworks.com/products/surron-ultra-bee-axle-blocks",
-       "chk": "2026-12-07"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -31320,8 +31258,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "unknown"
      },
-     "stock": "in_stock",
-     "stockChk": "2026-12-07",
+     "stock": "unknown",
+     "stockChk": "2027-01-01",
      "tier": "midrange",
      "badge": "",
      "spec": {
@@ -35526,7 +35464,7 @@
       {
        "v": "TB Electric Moto",
        "p": 89,
-       "url": "https://tbelectricmoto.com/products/pivotrax-cyber-supermoto-tires-12-14-17-18-19-inch-wheels",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/pivotrax-cyber-supermoto-tires-12-14-17-18-19-inch-wheels",
        "chk": "2027-01-01"
       }
      ],
@@ -35609,7 +35547,7 @@
       {
        "v": "Tuttio",
        "p": 449.99,
-       "url": "https://tuttiosport.com/products/soleil01-street-wheelset-kit?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/soleil01-street-wheelset-kit%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -35693,7 +35631,7 @@
       {
        "v": "Tuttio",
        "p": 9.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-axle-nut-m12?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-axle-nut-m12%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -35777,7 +35715,7 @@
       {
        "v": "Tuttio",
        "p": 249,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-entire-wheel?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-entire-wheel%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -35861,7 +35799,7 @@
       {
        "v": "Tuttio",
        "p": 499.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-supermoto-wheelset-kit-with-street-tires-rims?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-supermoto-wheelset-kit-with-street-tires-rims%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -35945,7 +35883,7 @@
       {
        "v": "Tuttio",
        "p": 59.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-wheel-bearing-set?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-wheel-bearing-set%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -36029,7 +35967,7 @@
       {
        "v": "Tuttio",
        "p": 35,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-electric-bike-axle-set-front-or-rear?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-electric-bike-axle-set-front-or-rear%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -36113,7 +36051,7 @@
       {
        "v": "Tuttio",
        "p": 209,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-gb-ebike-wheel-assembly?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-gb-ebike-wheel-assembly%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -36197,7 +36135,7 @@
       {
        "v": "Tuttio",
        "p": 299,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-se-ebike-wheel-assembly-for-sale?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-se-ebike-wheel-assembly-for-sale%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -38107,7 +38045,7 @@
       {
        "v": "TB Electric Moto",
        "p": 149,
-       "url": "https://tbelectricmoto.com/products/eride-12-9-cryo-steel-rear-axel-12mm",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/eride-12-9-cryo-steel-rear-axel-12mm",
        "chk": "2027-01-01"
       }
      ],
@@ -38522,7 +38460,7 @@
       {
        "v": "TB Electric Moto",
        "p": 279,
-       "url": "https://tbelectricmoto.com/products/16in-wheel-for-e-ride-pro-ss-3-0-sr",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/16in-wheel-for-e-ride-pro-ss-3-0-sr",
        "chk": "2027-01-01"
       }
      ],
@@ -41594,14 +41532,7 @@
      "pid": "brakes-fxt-ultrabee-rear-kit",
      "name": "OEM Ultra Bee Rear Brake Upgrade Kit for Sur-Ron LBX / E Ride Pro",
      "img": "img/parts/brakes-fxt-ultrabee-rear-kit.webp",
-     "prices": [
-      {
-       "v": "FXT Racing",
-       "p": 229.99,
-       "url": "https://fxtracing.com/products/ultra-bee-brake-kit-for-surron-lbx-e-ride-pro",
-       "chk": "2026-11-30"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -41656,8 +41587,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "unknown"
      },
-     "stock": "in_stock",
-     "stockChk": "2026-11-30",
+     "stock": "unknown",
+     "stockChk": "2027-01-01",
      "tier": "midrange",
      "badge": "",
      "spec": {
@@ -42966,7 +42897,7 @@
       {
        "v": "TB Electric Moto",
        "p": 7.99,
-       "url": "https://tbelectricmoto.com/products/titanium-surron-ultra-bee-brake-reservoir-cap-bolts",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/titanium-surron-ultra-bee-brake-reservoir-cap-bolts",
        "chk": "2027-01-01"
       }
      ],
@@ -43630,7 +43561,7 @@
       {
        "v": "TB Electric Moto",
        "p": 308,
-       "url": "https://tbelectricmoto.com/products/ebike-garage-foot-brake-kit-for-ventus-one-plus",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebike-garage-foot-brake-kit-for-ventus-one-plus",
        "chk": "2027-01-01"
       }
      ],
@@ -43713,7 +43644,7 @@
       {
        "v": "TB Electric Moto",
        "p": 313,
-       "url": "https://tbelectricmoto.com/products/ebike-garage-foot-brake-kit-for-79bike-ventus-one-formula-brake",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebike-garage-foot-brake-kit-for-79bike-ventus-one-formula-brake",
        "chk": "2027-01-01"
       }
      ],
@@ -43796,7 +43727,7 @@
       {
        "v": "TB Electric Moto",
        "p": 308,
-       "url": "https://tbelectricmoto.com/products/ebike-garage-foot-brake-kit-for-79bike-ventus-one",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebike-garage-foot-brake-kit-for-79bike-ventus-one",
        "chk": "2027-01-01"
       }
      ],
@@ -43877,7 +43808,7 @@
       {
        "v": "TB Electric Moto",
        "p": 20,
-       "url": "https://tbelectricmoto.com/products/ventus-one-brake-pads",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-one-brake-pads",
        "chk": "2027-01-01"
       }
      ],
@@ -43958,7 +43889,7 @@
       {
        "v": "TB Electric Moto",
        "p": 25,
-       "url": "https://tbelectricmoto.com/products/e-ride-pro-sr-regen-brake",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/e-ride-pro-sr-regen-brake",
        "chk": "2027-01-01"
       },
       {
@@ -53031,7 +52962,7 @@
       {
        "v": "TB Electric Moto",
        "p": 150,
-       "url": "https://tbelectricmoto.com/products/asv-f3-e-break-away-levers-for-e-ride-pro-3-0-sr",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/asv-f3-e-break-away-levers-for-e-ride-pro-3-0-sr",
        "chk": "2027-01-01"
       }
      ],
@@ -53115,7 +53046,7 @@
       {
        "v": "TB Electric Moto",
        "p": 175,
-       "url": "https://tbelectricmoto.com/products/asv-f4-e-break-away-levers-for-e-ride-pro-3-0-sr-talaria-sting-mx5-altis-sigma",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/asv-f4-e-break-away-levers-for-e-ride-pro-3-0-sr-talaria-sting-mx5-altis-sigma",
        "chk": "2027-01-01"
       }
      ],
@@ -53198,7 +53129,7 @@
       {
        "v": "TB Electric Moto",
        "p": 15,
-       "url": "https://tbelectricmoto.com/products/brake-rotors-for-pitbikes-yozma-heybike-tuttio",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/brake-rotors-for-pitbikes-yozma-heybike-tuttio",
        "chk": "2027-01-01"
       }
      ],
@@ -53281,7 +53212,7 @@
       {
        "v": "TB Electric Moto",
        "p": 20,
-       "url": "https://tbelectricmoto.com/products/tb-brake-lever-replacement-parts",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tb-brake-lever-replacement-parts",
        "chk": "2027-01-01"
       }
      ],
@@ -53365,7 +53296,7 @@
       {
        "v": "TB Electric Moto",
        "p": 55,
-       "url": "https://tbelectricmoto.com/products/tb-brake-levers-for-talaria-mx5-e-ride-3-0-sr",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tb-brake-levers-for-talaria-mx5-e-ride-3-0-sr",
        "chk": "2027-01-01"
       }
      ],
@@ -53449,7 +53380,7 @@
       {
        "v": "TB Electric Moto",
        "p": 30,
-       "url": "https://tbelectricmoto.com/products/tuttio-soleil01-folding-brake-levers",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-folding-brake-levers",
        "chk": "2027-01-01"
       }
      ],
@@ -53532,13 +53463,13 @@
       {
        "v": "TB Electric Moto",
        "p": 15,
-       "url": "https://tbelectricmoto.com/products/tuttio-soleil01-replacement-brake-pads",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-brake-pads",
        "chk": "2027-01-01"
       },
       {
        "v": "Tuttio",
        "p": 15,
-       "url": "https://tuttiosport.com/products/soleil01-brake-pads?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/soleil01-brake-pads%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -53622,7 +53553,7 @@
       {
        "v": "TB Electric Moto",
        "p": 179,
-       "url": "https://tbelectricmoto.com/products/ultra-bee-brake-upgrade-kit-for-yozma-tuttio-strike-shadow",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ultra-bee-brake-upgrade-kit-for-yozma-tuttio-strike-shadow",
        "chk": "2027-01-01"
       }
      ],
@@ -53705,7 +53636,7 @@
       {
        "v": "TB Electric Moto",
        "p": 46,
-       "url": "https://tbelectricmoto.com/products/warp-9-folding-brake-levers",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-folding-brake-levers",
        "chk": "2027-01-01"
       }
      ],
@@ -53789,7 +53720,7 @@
       {
        "v": "Tuttio",
        "p": 20,
-       "url": "https://tuttiosport.com/products/tuttio-soleil-01-dirt-bike-hand-brake-levers-sliver?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil-01-dirt-bike-hand-brake-levers-sliver%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -53873,7 +53804,7 @@
       {
        "v": "Tuttio",
        "p": 85.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-brake-assembly?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-brake-assembly%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -53957,7 +53888,7 @@
       {
        "v": "Tuttio",
        "p": 20,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-brake-caliper-guide-pin-set?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-brake-caliper-guide-pin-set%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -54041,7 +53972,7 @@
       {
        "v": "Tuttio",
        "p": 39.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-brake-cut-off-switch?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-brake-cut-off-switch%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -54125,7 +54056,7 @@
       {
        "v": "Tuttio",
        "p": 29,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-brake-pads?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-brake-pads%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -54209,7 +54140,7 @@
       {
        "v": "Tuttio",
        "p": 15,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-caliper-bolts?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-caliper-bolts%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -54293,7 +54224,7 @@
       {
        "v": "Tuttio",
        "p": 10,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-rear-brake-caliper-mounting-bolt?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-rear-brake-caliper-mounting-bolt%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -54377,7 +54308,7 @@
       {
        "v": "Tuttio",
        "p": 20,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-electric-bike-brake-caliper-mount?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-electric-bike-brake-caliper-mount%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -54461,7 +54392,7 @@
       {
        "v": "Tuttio",
        "p": 64.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-lo-brake-assembly?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-lo-brake-assembly%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -54545,7 +54476,7 @@
       {
        "v": "Tuttio",
        "p": 16,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-se-lo-dirt-bike-hand-brake-levers-black?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-se-lo-dirt-bike-hand-brake-levers-black%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -56372,7 +56303,7 @@
       {
        "v": "TB Electric Moto",
        "p": 444,
-       "url": "https://tbelectricmoto.com/products/ebike-garage-rear-single-caliper-moto-brake-conversion-kit-e-ride-pro-ss-3-0-sr",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebike-garage-rear-single-caliper-moto-brake-conversion-kit-e-ride-pro-ss-3-0-sr",
        "chk": "2027-01-01"
       }
      ],
@@ -56455,7 +56386,7 @@
       {
        "v": "TB Electric Moto",
        "p": 308,
-       "url": "https://tbelectricmoto.com/products/ebike-garage-foot-brake-kit-for-e-ride-pro-ss-3-0-sr",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebike-garage-foot-brake-kit-for-e-ride-pro-ss-3-0-sr",
        "chk": "2027-01-01"
       }
      ],
@@ -61208,7 +61139,7 @@
       {
        "v": "TB Electric Moto",
        "p": 79.99,
-       "url": "https://tbelectricmoto.com/products/guts-custom-seat-cover",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-custom-seat-cover",
        "chk": "2027-01-01"
       }
      ],
@@ -61729,7 +61660,7 @@
       {
        "v": "TB Electric",
        "p": 110,
-       "url": "https://tbelectricmoto.com/products/surron-ultra-bee-solid-color-frame-wrap",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/surron-ultra-bee-solid-color-frame-wrap",
        "chk": "2027-01-01"
       }
      ],
@@ -61813,7 +61744,7 @@
       {
        "v": "TB Electric",
        "p": 110,
-       "url": "https://tbelectricmoto.com/products/talaria-sting-solid-color-frame-wrap",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-sting-solid-color-frame-wrap",
        "chk": "2027-01-01"
       }
      ],
@@ -61897,7 +61828,7 @@
       {
        "v": "TB Electric",
        "p": 110,
-       "url": "https://tbelectricmoto.com/products/surron-lbx-solid-color-frame-wrap",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/surron-lbx-solid-color-frame-wrap",
        "chk": "2027-01-01"
       }
      ],
@@ -61981,7 +61912,7 @@
       {
        "v": "TB Electric",
        "p": 110,
-       "url": "https://tbelectricmoto.com/products/79bike-solid-color-frame-wrap-m-pro-gt-ventus",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/79bike-solid-color-frame-wrap-m-pro-gt-ventus",
        "chk": "2027-01-01"
       }
      ],
@@ -62741,7 +62672,7 @@
       {
        "v": "TB Electric Moto",
        "p": 14.99,
-       "url": "https://tbelectricmoto.com/products/talaria-komodo-oem-replacement-rear-fender",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-replacement-rear-fender",
        "chk": "2027-01-01"
       }
      ],
@@ -62824,7 +62755,7 @@
       {
        "v": "TB Electric Moto",
        "p": 16,
-       "url": "https://tbelectricmoto.com/products/sur-ron-light-bee-rear-fender",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/sur-ron-light-bee-rear-fender",
        "chk": "2027-01-01"
       }
      ],
@@ -62907,7 +62838,7 @@
       {
        "v": "TB Electric Moto",
        "p": 17.99,
-       "url": "https://tbelectricmoto.com/products/talaria-komodo-oem-replacement-battery-cover-fender",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-replacement-battery-cover-fender",
        "chk": "2027-01-01"
       }
      ],
@@ -63158,7 +63089,7 @@
       {
        "v": "TB Electric Moto",
        "p": 19.99,
-       "url": "https://tbelectricmoto.com/products/talaria-komodo-oem-replacement-front-number-plate",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-replacement-front-number-plate",
        "chk": "2027-01-01"
       }
      ],
@@ -63496,7 +63427,7 @@
       {
        "v": "TB Electric Moto",
        "p": 29.99,
-       "url": "https://tbelectricmoto.com/products/talaria-komodo-oem-replacement-front-fender",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-replacement-front-fender",
        "chk": "2027-01-01"
       }
      ],
@@ -72218,7 +72149,7 @@
       {
        "v": "TB Electric Moto",
        "p": 30,
-       "url": "https://tbelectricmoto.com/products/tuttio-soleil01-carbon-fiber-effect-front-fender",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-carbon-fiber-effect-front-fender",
        "chk": "2027-01-01"
       }
      ],
@@ -72301,7 +72232,7 @@
       {
        "v": "TB Electric Moto",
        "p": 30,
-       "url": "https://tbelectricmoto.com/products/tuttio-soleil01-carbon-fiber-effect-rear-fender",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-carbon-fiber-effect-rear-fender",
        "chk": "2027-01-01"
       }
      ],
@@ -72384,7 +72315,7 @@
       {
        "v": "Tuttio",
        "p": 25.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-dirt-bike-number-plate?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-dirt-bike-number-plate%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -72468,7 +72399,7 @@
       {
        "v": "Tuttio",
        "p": 23.1,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-custom-number-plate-series-1?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-custom-number-plate-series-1%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -72552,7 +72483,7 @@
       {
        "v": "Tuttio",
        "p": 23.1,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-custom-number-plate-series-1-副本?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-custom-number-plate-series-1-%E5%89%AF%E6%9C%AC%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -72636,7 +72567,7 @@
       {
        "v": "Tuttio",
        "p": 23.1,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-custom-number-plate-series-1-副本-1?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-custom-number-plate-series-1-%E5%89%AF%E6%9C%AC-1%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -72720,7 +72651,7 @@
       {
        "v": "Tuttio",
        "p": 23.1,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-custom-number-plate-series-4?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-custom-number-plate-series-4%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -72804,7 +72735,7 @@
       {
        "v": "Tuttio",
        "p": 23.1,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-downhill-electric-bike-number-plate?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-downhill-electric-bike-number-plate%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -72888,7 +72819,7 @@
       {
        "v": "Tuttio",
        "p": 29.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-frame-front-plastic-cover?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-frame-front-plastic-cover%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -72972,7 +72903,7 @@
       {
        "v": "Tuttio",
        "p": 30,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-front-fender-for-electric-dirt-bike?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-front-fender-for-electric-dirt-bike%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -73056,7 +72987,7 @@
       {
        "v": "Tuttio",
        "p": 65,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-gb-ebike-fender?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-gb-ebike-fender%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true,
        "was": 85,
@@ -73142,7 +73073,7 @@
       {
        "v": "Tuttio",
        "p": 23.1,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-gb-ebike-upgraded-number-plate-series-1?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-gb-ebike-upgraded-number-plate-series-1%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -73226,7 +73157,7 @@
       {
        "v": "Tuttio",
        "p": 23.1,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-gb-ebike-upgraded-number-plate-series-2?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-gb-ebike-upgraded-number-plate-series-2%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -73310,7 +73241,7 @@
       {
        "v": "Tuttio",
        "p": 23.1,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-gb-original-number-plate?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-gb-original-number-plate%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -73394,7 +73325,7 @@
       {
        "v": "Tuttio",
        "p": 23.1,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-lo-ebike-number-plate?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-lo-ebike-number-plate%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -73478,7 +73409,7 @@
       {
        "v": "Tuttio",
        "p": 23.1,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-models-ebike-christmas-special-number-plates?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-models-ebike-christmas-special-number-plates%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -73562,7 +73493,7 @@
       {
        "v": "Tuttio",
        "p": 23.1,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-models-ebike-christmas-special-number-plates-副本?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-models-ebike-christmas-special-number-plates-%E5%89%AF%E6%9C%AC%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -73646,7 +73577,7 @@
       {
        "v": "Tuttio",
        "p": 23.1,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-models-ebike-christmas-special-number-plates-副本-1?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-models-ebike-christmas-special-number-plates-%E5%89%AF%E6%9C%AC-1%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -73730,7 +73661,7 @@
       {
        "v": "Tuttio",
        "p": 30,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-rear-fender-for-electric-dirt-bike?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-rear-fender-for-electric-dirt-bike%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -73814,7 +73745,7 @@
       {
        "v": "Tuttio",
        "p": 85,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-se-ebike-fender?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-se-ebike-fender%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -73898,7 +73829,7 @@
       {
        "v": "Tuttio",
        "p": 23.1,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-se-ebike-number-plate?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-se-ebike-number-plate%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -74978,7 +74909,7 @@
       {
        "v": "TB Electric Moto",
        "p": 26,
-       "url": "https://tbelectricmoto.com/products/e-ride-pro-front-number-plate",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/e-ride-pro-front-number-plate",
        "chk": "2027-01-01"
       }
      ],
@@ -75061,7 +74992,7 @@
       {
        "v": "TB Electric Moto",
        "p": 70,
-       "url": "https://tbelectricmoto.com/products/e-ride-pro-real-carbon-fiber-plastics",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/e-ride-pro-real-carbon-fiber-plastics",
        "chk": "2027-01-01"
       }
      ],
@@ -78988,14 +78919,7 @@
      "pid": "voro-eride-ss-72v-40ah-battery",
      "name": "E Ride Pro SS 72V 40Ah OEM Battery (E7001)",
      "img": "img/parts/voro-eride-ss-72v-40ah-battery.webp",
-     "prices": [
-      {
-       "v": "VORO Motors",
-       "p": 1999.95,
-       "url": "https://voromotors.com/products/72v-40ah-battery-for-e-ride-pro-ss",
-       "chk": "2026-12-03"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -81001,7 +80925,7 @@
       {
        "v": "TB Electric Moto",
        "p": 42.99,
-       "url": "https://tbelectricmoto.com/products/upgraded-headlight-baja-light-battery-powered",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/upgraded-headlight-baja-light-battery-powered",
        "chk": "2027-01-01"
       }
      ],
@@ -81084,7 +81008,7 @@
       {
        "v": "Tuttio",
        "p": 55,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-battery-charger?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-battery-charger%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -81168,7 +81092,7 @@
       {
        "v": "Tuttio",
        "p": 759.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-27ah-extended-range-battery-upgrade-kit-battery-3a-charger?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-27ah-extended-range-battery-upgrade-kit-battery-3a-charger%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -81252,7 +81176,7 @@
       {
        "v": "Tuttio",
        "p": 25,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-battery-charging-port?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-battery-charging-port%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -81336,7 +81260,7 @@
       {
        "v": "Tuttio",
        "p": 19.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-battery-connector-spark-proof-1?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-battery-connector-spark-proof-1%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -81420,7 +81344,7 @@
       {
        "v": "Tuttio",
        "p": 45,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-battery-connectornon-spark-proof?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-battery-connectornon-spark-proof%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -81504,7 +81428,7 @@
       {
        "v": "Tuttio",
        "p": 65,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-battery-securing-clamp?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-battery-securing-clamp%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -81588,7 +81512,7 @@
       {
        "v": "Tuttio",
        "p": 598.98,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-electric-bike-battery?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-electric-bike-battery%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true,
        "was": 649.99,
@@ -81674,7 +81598,7 @@
       {
        "v": "Tuttio",
        "p": 45,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-electric-bike-battery-connector-discharge-port-spark-proof?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-electric-bike-battery-connector-discharge-port-spark-proof%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -81758,7 +81682,7 @@
       {
        "v": "Tuttio",
        "p": 45.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-lo-battery-charger?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-lo-battery-charger%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -83278,7 +83202,7 @@
       {
        "v": "TB Electric Moto",
        "p": 100,
-       "url": "https://tbelectricmoto.com/products/prickly-50mm-rise-31-8mm-bars",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/prickly-50mm-rise-31-8mm-bars",
        "chk": "2027-01-01"
       }
      ],
@@ -83370,7 +83294,7 @@
       {
        "v": "TB Electric Moto",
        "p": 100,
-       "url": "https://tbelectricmoto.com/products/prickly-50mm-rise35mm-bars",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/prickly-50mm-rise35mm-bars",
        "chk": "2027-01-01"
       }
      ],
@@ -83550,7 +83474,7 @@
       {
        "v": "TB Electric Moto",
        "p": 89,
-       "url": "https://tbelectricmoto.com/products/rise3-e-moto-handlebars",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/rise3-e-moto-handlebars",
        "chk": "2027-01-01"
       }
      ],
@@ -83642,7 +83566,7 @@
       {
        "v": "TB Electric Moto",
        "p": 91.26,
-       "url": "https://tbelectricmoto.com/products/renthal-fatbar-lite-35-40mm-rise-gold",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/renthal-fatbar-lite-35-40mm-rise-gold",
        "chk": "2027-01-01"
       }
      ],
@@ -83722,14 +83646,7 @@
      "pid": "voro-eride-ss-handlebar",
      "name": "E Ride Pro SS OEM Handlebar (E7083)",
      "img": "img/parts/voro-eride-ss-handlebar.webp",
-     "prices": [
-      {
-       "v": "VORO Motors",
-       "p": 39.95,
-       "url": "https://voromotors.com/products/handlebar-for-e-ride-pro-ss",
-       "chk": "2026-12-03"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -83810,7 +83727,7 @@
       {
        "v": "TB Electric Moto",
        "p": 18.99,
-       "url": "https://tbelectricmoto.com/products/talaria-komodo-oem-handlebar-base",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-handlebar-base",
        "chk": "2027-01-01"
       }
      ],
@@ -83893,7 +83810,7 @@
       {
        "v": "TB Electric Moto",
        "p": 27,
-       "url": "https://tbelectricmoto.com/products/talaria-komodo-1-bar-risers",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-1-bar-risers",
        "chk": "2027-01-01"
       },
       {
@@ -83988,7 +83905,7 @@
       {
        "v": "TB Electric Moto",
        "p": 36,
-       "url": "https://tbelectricmoto.com/products/surron-ultra-bee-bar-mount",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/surron-ultra-bee-bar-mount",
        "chk": "2027-01-01"
       }
      ],
@@ -84487,7 +84404,7 @@
       {
        "v": "TB Electric Moto",
        "p": 39,
-       "url": "https://tbelectricmoto.com/products/handlebar-riser-cnc-aluminum-15mm-surron-ultra-bee",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/handlebar-riser-cnc-aluminum-15mm-surron-ultra-bee",
        "chk": "2027-01-01"
       }
      ],
@@ -84570,7 +84487,7 @@
       {
        "v": "TB Electric Moto",
        "p": 60,
-       "url": "https://tbelectricmoto.com/products/sur-ron-light-bee-handlebar-mount",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/sur-ron-light-bee-handlebar-mount",
        "chk": "2027-01-01"
       }
      ],
@@ -86222,7 +86139,7 @@
       {
        "v": "TB Electric Moto",
        "p": 9.99,
-       "url": "https://tbelectricmoto.com/products/handlebar-shims-converts-31-8-to-28-6-mx-bars",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/handlebar-shims-converts-31-8-to-28-6-mx-bars",
        "chk": "2027-01-01"
       }
      ],
@@ -88222,7 +88139,7 @@
       {
        "v": "TB Electric Moto",
        "p": 89.95,
-       "url": "https://tbelectricmoto.com/products/odi-podium-handlebars-7-8th-altis-sigma-rtr",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/odi-podium-handlebars-7-8th-altis-sigma-rtr",
        "chk": "2027-01-01"
       }
      ],
@@ -88305,7 +88222,7 @@
       {
        "v": "Tuttio",
        "p": 99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-handlebar?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-handlebar%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -88389,7 +88306,7 @@
       {
        "v": "Tuttio",
        "p": 35,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-handlebars-mount?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-handlebars-mount%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -88473,7 +88390,7 @@
       {
        "v": "Tuttio",
        "p": 28.79,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-handlebars-mount-assembly?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-handlebars-mount-assembly%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -88557,7 +88474,7 @@
       {
        "v": "Tuttio",
        "p": 59.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-se-ebike-crossbar-pad?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-se-ebike-crossbar-pad%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -91132,12 +91049,6 @@
      "img": "img/parts/eride-e7305-charger.webp",
      "prices": [
       {
-       "v": "VORO Motors",
-       "p": 306,
-       "url": "https://voromotors.com/products/84v-charger-for-e-ride-pro-ss",
-       "chk": "2026-12-03"
-      },
-      {
        "v": "E Ride Pro",
        "p": 299,
        "url": "https://www.eridepro.com/products/e7305",
@@ -91473,7 +91384,7 @@
       {
        "v": "TB Electric Moto",
        "p": 295,
-       "url": "https://tbelectricmoto.com/products/ventus-one-charger-ventus-oem",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-one-charger-ventus-oem",
        "chk": "2027-01-01"
       }
      ],
@@ -91639,7 +91550,7 @@
       {
        "v": "TB Electric Moto",
        "p": 33,
-       "url": "https://tbelectricmoto.com/products/warp-9-surron-light-bee-charger-extension-cord",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-surron-light-bee-charger-extension-cord",
        "chk": "2027-01-01"
       }
      ],
@@ -91722,7 +91633,7 @@
       {
        "v": "TB Electric Moto",
        "p": 36,
-       "url": "https://tbelectricmoto.com/products/warp-9",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9",
        "chk": "2027-01-01"
       }
      ],
@@ -91805,7 +91716,7 @@
       {
        "v": "TB Electric Moto",
        "p": 49,
-       "url": "https://tbelectricmoto.com/products/warp-9-surron-light-bee-ultra-bee-wall-charger-mount",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-surron-light-bee-ultra-bee-wall-charger-mount",
        "chk": "2027-01-01"
       }
      ],
@@ -93400,12 +93311,6 @@
      "img": "img/parts/voro-eride-ss-twist-throttle.webp",
      "prices": [
       {
-       "v": "VORO Motors",
-       "p": 69,
-       "url": "https://voromotors.com/products/twist-throttle-for-e-ride-pro-ss",
-       "chk": "2026-12-03"
-      },
-      {
        "v": "Charged Cycle Works",
        "p": 69,
        "url": "https://chargedcycleworks.com/products/e-ride-pro-oem-dual-hall-throttle",
@@ -93493,7 +93398,7 @@
       {
        "v": "TB Electric Moto",
        "p": 6,
-       "url": "https://tbelectricmoto.com/products/surron-ultra-bee-cnc-brake-lever-clamp",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/surron-ultra-bee-cnc-brake-lever-clamp",
        "chk": "2027-01-01"
       }
      ],
@@ -93909,7 +93814,7 @@
       {
        "v": "TB Electric Moto",
        "p": 18.99,
-       "url": "https://tbelectricmoto.com/products/talaria-komodo-oem-handlebar-upper-clamp-no-headlight-mount",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-handlebar-upper-clamp-no-headlight-mount",
        "chk": "2027-01-01"
       }
      ],
@@ -94237,14 +94142,7 @@
      "pid": "chargedcycleworks-ventus-one-plus-oem-triple-clamp-front-axle-take-off",
      "name": "Ventus One Plus OEM Triple Clamp & Front Axle - Take-Off",
      "img": "img/parts/chargedcycleworks-ventus-one-plus-oem-triple-clamp-front-axle-take-off.webp",
-     "prices": [
-      {
-       "v": "Charged Cycle Works",
-       "p": 169.99,
-       "url": "https://chargedcycleworks.com/products/ventus-one-plus-oem-triple-clamp-front-axle-take-off",
-       "chk": "2026-10-27"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "confirmed",
       "ventus-evo": "unknown",
@@ -94299,8 +94197,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "unknown"
      },
-     "stock": "in_stock",
-     "stockChk": "2026-10-27",
+     "stock": "unknown",
+     "stockChk": "2027-01-01",
      "tier": "OEM",
      "badge": "Controls",
      "spec": {
@@ -97254,14 +97152,7 @@
      "pid": "chargedcycleworks-prickly-31-8-direct-mount-stem-surron",
      "name": "Prickly 31.8mm Direct Mount Stem – Surron",
      "img": "img/parts/chargedcycleworks-prickly-31-8-direct-mount-stem-surron.webp",
-     "prices": [
-      {
-       "v": "Charged Cycle Works",
-       "p": 145,
-       "url": "https://chargedcycleworks.com/products/prickly-31-8-direct-mount-stem-surron",
-       "chk": "2026-12-09"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -101930,7 +101821,7 @@
       {
        "v": "TB Electric Moto",
        "p": 35.99,
-       "url": "https://tbelectricmoto.com/products/tuttio-soleil01-replacement-throttle",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-throttle",
        "chk": "2027-01-01"
       }
      ],
@@ -102013,7 +101904,7 @@
       {
        "v": "TB Electric Moto",
        "p": 9.99,
-       "url": "https://tbelectricmoto.com/products/upgraded-handlebar-grips",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/upgraded-handlebar-grips",
        "chk": "2027-01-01"
       }
      ],
@@ -102097,7 +101988,7 @@
       {
        "v": "Tuttio",
        "p": 39.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-handguards?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-handguards%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -102181,7 +102072,7 @@
       {
        "v": "Tuttio",
        "p": 39.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-headset-assembly?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-headset-assembly%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -102265,7 +102156,7 @@
       {
        "v": "Tuttio",
        "p": 24.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-left-grip?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-left-grip%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -102349,7 +102240,7 @@
       {
        "v": "Tuttio",
        "p": 169.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-new-and-upgraded-nfc-keyless-smart-display-and-throttle?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-new-and-upgraded-nfc-keyless-smart-display-and-throttle%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -102433,7 +102324,7 @@
       {
        "v": "Tuttio",
        "p": 148.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-se-ebike-throttle-integrated-display?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-se-ebike-throttle-integrated-display%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -102517,7 +102408,7 @@
       {
        "v": "Tuttio",
        "p": 16.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-self-locking-silicone-throttle-grip-cover?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-self-locking-silicone-throttle-grip-cover%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -102601,7 +102492,7 @@
       {
        "v": "Tuttio",
        "p": 139.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-throttle-integrated-display-kh?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-throttle-integrated-display-kh%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true,
        "was": 169.99,
@@ -104601,7 +104492,7 @@
       {
        "v": "TB Electric Moto",
        "p": 70,
-       "url": "https://tbelectricmoto.com/products/tb-direct-mount-stem-2",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tb-direct-mount-stem-2",
        "chk": "2027-01-01"
       }
      ],
@@ -104767,7 +104658,7 @@
       {
        "v": "TB Electric Moto",
        "p": 55,
-       "url": "https://tbelectricmoto.com/products/warp-9-e-ride-pro-display",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-e-ride-pro-display",
        "chk": "2027-01-01"
       }
      ],
@@ -108612,7 +108503,7 @@
       {
        "v": "TB Electric Moto",
        "p": 6,
-       "url": "https://tbelectricmoto.com/products/dirtybike-final-drive-front-sprocket-surron-lbx",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dirtybike-final-drive-front-sprocket-surron-lbx",
        "chk": "2027-01-01"
       },
       {
@@ -108707,7 +108598,7 @@
       {
        "v": "TB Electric Moto",
        "p": 6.95,
-       "url": "https://tbelectricmoto.com/products/dirtybike-420-primary-chain-drive-alignment-shim-surron-lbx",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dirtybike-420-primary-chain-drive-alignment-shim-surron-lbx",
        "chk": "2027-01-01"
       },
       {
@@ -109045,7 +108936,7 @@
       {
        "v": "TB Electric Moto",
        "p": 20,
-       "url": "https://tbelectricmoto.com/products/e-ride-pro-ss-motor-cover",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/e-ride-pro-ss-motor-cover",
        "chk": "2027-01-01"
       }
      ],
@@ -109211,7 +109102,7 @@
       {
        "v": "TB Electric Moto",
        "p": 60,
-       "url": "https://tbelectricmoto.com/products/ebmx-sprocket-for-e-ride-pro-sr-3-0",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebmx-sprocket-for-e-ride-pro-sr-3-0",
        "chk": "2027-01-01"
       }
      ],
@@ -118373,7 +118264,7 @@
       {
        "v": "TB Electric Moto",
        "p": 36,
-       "url": "https://tbelectricmoto.com/products/e-moto-shift-lock-stunt-pegs-for-tuttio-soleil01",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/e-moto-shift-lock-stunt-pegs-for-tuttio-soleil01",
        "chk": "2027-01-01"
       }
      ],
@@ -118456,7 +118347,7 @@
       {
        "v": "TB Electric Moto",
        "p": 61.56,
-       "url": "https://tbelectricmoto.com/products/renthal-420-r-1-works-chain",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/renthal-420-r-1-works-chain",
        "chk": "2027-01-01"
       }
      ],
@@ -118539,7 +118430,7 @@
       {
        "v": "TB Electric Moto",
        "p": 25,
-       "url": "https://tbelectricmoto.com/products/sprockets-for-pitbikes-yozma-heybike-tuttio-rtr",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/sprockets-for-pitbikes-yozma-heybike-tuttio-rtr",
        "chk": "2027-01-01"
       }
      ],
@@ -118622,7 +118513,7 @@
       {
        "v": "TB Electric Moto",
        "p": 30,
-       "url": "https://tbelectricmoto.com/products/tuttio-soleil01-replacement-chain",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-chain",
        "chk": "2027-01-01"
       }
      ],
@@ -118705,7 +118596,7 @@
       {
        "v": "TB Electric Moto",
        "p": 8.99,
-       "url": "https://tbelectricmoto.com/products/tuttio-soleil01-replacement-front-sprocket",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-front-sprocket",
        "chk": "2027-01-01"
       }
      ],
@@ -118788,7 +118679,7 @@
       {
        "v": "TB Electric Moto",
        "p": 57,
-       "url": "https://tbelectricmoto.com/products/warp-9-aluminum-420-rear-sprocket-for-pitbikes-yozma-heybike-tuttio-rtr",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-aluminum-420-rear-sprocket-for-pitbikes-yozma-heybike-tuttio-rtr",
        "chk": "2027-01-01"
       }
      ],
@@ -118871,7 +118762,7 @@
       {
        "v": "Tuttio",
        "p": 35,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-chains-for-dirt-bike?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-chains-for-dirt-bike%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -118955,7 +118846,7 @@
       {
        "v": "Tuttio",
        "p": 39.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-chain-tensioner-block-kit?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-chain-tensioner-block-kit%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -119039,7 +118930,7 @@
       {
        "v": "Tuttio",
        "p": 15,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-sprocket-for-sale?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-sprocket-for-sale%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -120617,7 +120508,7 @@
       {
        "v": "TB Electric Moto",
        "p": 55,
-       "url": "https://tbelectricmoto.com/products/e-ride-oem-sprocket-for-e-ride-pro-ss-3-0-sr-44-48-50-52",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/e-ride-oem-sprocket-for-e-ride-pro-ss-3-0-sr-44-48-50-52",
        "chk": "2027-01-01"
       }
      ],
@@ -124602,14 +124493,7 @@
      "pid": "voro-eride-ss-headlight-bar",
      "name": "E Ride Pro SS OEM LED Headlight Bar (E7045)",
      "img": "img/parts/voro-eride-ss-headlight-bar.webp",
-     "prices": [
-      {
-       "v": "VORO Motors",
-       "p": 39.95,
-       "url": "https://voromotors.com/products/headlight-led-light-bar-for-e-ride-pro-ss",
-       "chk": "2026-12-03"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -124690,7 +124574,7 @@
       {
        "v": "TB Electric Moto",
        "p": 60,
-       "url": "https://tbelectricmoto.com/products/ventus-aetos-harness-kits",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-aetos-harness-kits",
        "chk": "2027-01-01"
       }
      ],
@@ -124782,7 +124666,7 @@
       {
        "v": "TB Electric Moto",
        "p": 6,
-       "url": "https://tbelectricmoto.com/products/talaria-sting-oem-replacement-display",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-sting-oem-replacement-display",
        "chk": "2027-01-01"
       }
      ],
@@ -125119,7 +125003,7 @@
       {
        "v": "TB Electric Moto",
        "p": 34,
-       "url": "https://tbelectricmoto.com/products/oem-ignition-bracket-lbx",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/oem-ignition-bracket-lbx",
        "chk": "2027-01-01"
       }
      ],
@@ -125202,7 +125086,7 @@
       {
        "v": "TB Electric Moto",
        "p": 24,
-       "url": "https://tbelectricmoto.com/products/tb-e-ride-pro-ss-key-ignition-cover",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tb-e-ride-pro-ss-key-ignition-cover",
        "chk": "2027-01-01"
       }
      ],
@@ -125370,7 +125254,7 @@
       {
        "v": "TB Electric Moto",
        "p": 42.99,
-       "url": "https://tbelectricmoto.com/products/talaria-komodo-oem-ignition-and-key-set",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-ignition-and-key-set",
        "chk": "2027-01-01"
       }
      ],
@@ -125449,14 +125333,7 @@
      "pid": "revrides-psm-eride-pro-ss-billet-display-cover",
      "name": "PSM ERide Pro SS Talaria XXX Billet Display Cover",
      "img": "img/parts/revrides-psm-eride-pro-ss-billet-display-cover.webp",
-     "prices": [
-      {
-       "v": "REV Rides",
-       "p": 79.99,
-       "url": "https://revrides.com/products/psm-eride-pro-ss-billet-display-cover",
-       "chk": "2026-12-29"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -125511,8 +125388,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "confirmed"
      },
-     "stock": "in_stock",
-     "stockChk": "2026-12-29",
+     "stock": "unknown",
+     "stockChk": "2027-01-01",
      "tier": "mid",
      "badge": "Electrical",
      "spec": {
@@ -125621,7 +125498,7 @@
       {
        "v": "TB Electric Moto",
        "p": 180,
-       "url": "https://tbelectricmoto.com/products/talaria-sting-mx5-oem-replacement-display",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-sting-mx5-oem-replacement-display",
        "chk": "2027-01-01"
       }
      ],
@@ -132503,7 +132380,7 @@
       {
        "v": "Tuttio",
        "p": 12.99,
-       "url": "https://tuttiosport.com/products/tuttio-ebike-soliel01-lo-magnetic-safety-switch-top-cover?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-ebike-soliel01-lo-magnetic-safety-switch-top-cover%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -137023,7 +136900,7 @@
       {
        "v": "TB Electric Moto",
        "p": 8.99,
-       "url": "https://tbelectricmoto.com/products/talaria-komodo-oem-upper-chain-guard-board",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-upper-chain-guard-board",
        "chk": "2027-01-01"
       }
      ],
@@ -137189,7 +137066,7 @@
       {
        "v": "TB Electric Moto",
        "p": 9.99,
-       "url": "https://tbelectricmoto.com/products/titanium-chain-guard-bolts-set-of-two-talaria-xxx-mx3-mx4",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/titanium-chain-guard-bolts-set-of-two-talaria-xxx-mx3-mx4",
        "chk": "2027-01-01"
       }
      ],
@@ -137686,14 +137563,7 @@
      "pid": "revrides-psm-talaria-rotor-guard",
      "name": "PSM Rear Rotor Guard | For Talaria Sting MX3, MX4 and XXX",
      "img": "img/parts/revrides-psm-talaria-rotor-guard.webp",
-     "prices": [
-      {
-       "v": "REV Rides",
-       "p": 79.99,
-       "url": "https://revrides.com/products/psm-talaria-rotor-guard",
-       "chk": "2026-12-29"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -137748,8 +137618,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "confirmed"
      },
-     "stock": "in_stock",
-     "stockChk": "2026-12-29",
+     "stock": "unknown",
+     "stockChk": "2027-01-01",
      "tier": "mid",
      "badge": "Guard",
      "spec": {
@@ -140804,7 +140674,7 @@
       {
        "v": "TB Electric Moto",
        "p": 30,
-       "url": "https://tbelectricmoto.com/products/tuttio-soleil01-carbon-fiber-effect-frame-cover",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-carbon-fiber-effect-frame-cover",
        "chk": "2027-01-01"
       }
      ],
@@ -140887,7 +140757,7 @@
       {
        "v": "Tuttio",
        "p": 25,
-       "url": "https://tuttiosport.com/products/tuttio-soleil-01-chain-protector-for-pit-dirt-bike?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil-01-chain-protector-for-pit-dirt-bike%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -142406,7 +142276,7 @@
       {
        "v": "TB Electric Moto",
        "p": 18,
-       "url": "https://tbelectricmoto.com/products/prickly-linkage-rebuild-kit-for-surron-lightbee",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/prickly-linkage-rebuild-kit-for-surron-lightbee",
        "chk": "2027-01-01"
       }
      ],
@@ -142489,7 +142359,7 @@
       {
        "v": "TB Electric Moto",
        "p": 21,
-       "url": "https://tbelectricmoto.com/products/warp-9-ultra-bee-triangle-pivot-bolt-kit",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-ultra-bee-triangle-pivot-bolt-kit",
        "chk": "2027-01-01"
       },
       {
@@ -142579,7 +142449,7 @@
       {
        "v": "TB Electric Moto",
        "p": 42,
-       "url": "https://tbelectricmoto.com/products/dirtybike-aluminum-suspension-triangle-surron-lbx",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dirtybike-aluminum-suspension-triangle-surron-lbx",
        "chk": "2027-01-01"
       }
      ],
@@ -142658,14 +142528,7 @@
      "pid": "revrides-psm-eride-pro-ss-adjustable-triangle",
      "name": "PSM ERide Pro SS Adjustable Triangle",
      "img": "img/parts/revrides-psm-eride-pro-ss-adjustable-triangle.webp",
-     "prices": [
-      {
-       "v": "REV Rides",
-       "p": 52.99,
-       "url": "https://revrides.com/products/psm-eride-pro-ss-adjustable-triangle",
-       "chk": "2026-12-29"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -142720,8 +142583,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "unknown"
      },
-     "stock": "in_stock",
-     "stockChk": "2026-12-29",
+     "stock": "unknown",
+     "stockChk": "2027-01-01",
      "tier": "mid",
      "badge": "Linkage",
      "spec": {
@@ -144595,14 +144458,7 @@
      "pid": "chargedcycleworks-warp-9-cryo-hardened-linkage-bolts",
      "name": "Warp9 12.9 Cryo Hardened Linkage Bolt Kit",
      "img": "img/parts/chargedcycleworks-warp-9-cryo-hardened-linkage-bolts.webp",
-     "prices": [
-      {
-       "v": "Charged Cycle Works",
-       "p": 95,
-       "url": "https://chargedcycleworks.com/products/warp-9-cryo-hardened-linkage-bolts",
-       "chk": "2026-12-09"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -144657,8 +144513,8 @@
       "segway-x260": "confirmed",
       "talaria-xxx": "unknown"
      },
-     "stock": "in_stock",
-     "stockChk": "2026-12-09",
+     "stock": "unknown",
+     "stockChk": "2027-01-01",
      "tier": "midrange",
      "badge": "",
      "spec": {
@@ -146188,7 +146044,7 @@
       {
        "v": "TB Electric Moto",
        "p": 11,
-       "url": "https://tbelectricmoto.com/products/bearing-kit-suspension-triangle-surron-lbx",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/bearing-kit-suspension-triangle-surron-lbx",
        "chk": "2027-01-01"
       },
       {
@@ -146370,7 +146226,7 @@
       {
        "v": "TB Electric Moto",
        "p": 16,
-       "url": "https://tbelectricmoto.com/products/dirtybike-bearing-kit-swingarm-surron-lbx",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dirtybike-bearing-kit-swingarm-surron-lbx",
        "chk": "2027-01-01"
       }
      ],
@@ -146453,7 +146309,7 @@
       {
        "v": "TB Electric Moto",
        "p": 16,
-       "url": "https://tbelectricmoto.com/products/dirtybike-bearing-kit-front-wheel-surron-lbx-talaria-sting",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dirtybike-bearing-kit-front-wheel-surron-lbx-talaria-sting",
        "chk": "2027-01-01"
       }
      ],
@@ -146619,7 +146475,7 @@
       {
        "v": "TB Electric Moto",
        "p": 16.39,
-       "url": "https://tbelectricmoto.com/products/talaria-komodo-oem-side-kickstand-sensor",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-side-kickstand-sensor",
        "chk": "2027-01-01"
       }
      ],
@@ -146714,7 +146570,7 @@
       {
        "v": "TB Electric Moto",
        "p": 18,
-       "url": "https://tbelectricmoto.com/products/swingarm-bearing-kit-talaria-sting-mx3-mx4",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/swingarm-bearing-kit-talaria-sting-mx3-mx4",
        "chk": "2027-01-01"
       }
      ],
@@ -146882,7 +146738,7 @@
       {
        "v": "TB Electric Moto",
        "p": 18,
-       "url": "https://tbelectricmoto.com/products/bearing-kit-swingarm-e-ride-pro-sr-and-3-0",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/bearing-kit-swingarm-e-ride-pro-sr-and-3-0",
        "chk": "2027-01-01"
       }
      ],
@@ -176206,7 +176062,7 @@
       {
        "v": "TB Electric Moto",
        "p": 59.99,
-       "url": "https://tbelectricmoto.com/products/kke-footpegs-billet-foot-rest-for-surron-ultra-bee-2023-2024-e-bike-collective",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/kke-footpegs-billet-foot-rest-for-surron-ultra-bee-2023-2024-e-bike-collective",
        "chk": "2027-01-01"
       }
      ],
@@ -177210,7 +177066,7 @@
       {
        "v": "TB Electric Moto",
        "p": 12,
-       "url": "https://tbelectricmoto.com/products/ultra-bee-e-moto-footpeg-pins-springs-and-washers",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ultra-bee-e-moto-footpeg-pins-springs-and-washers",
        "chk": "2027-01-01"
       }
      ],
@@ -177293,7 +177149,7 @@
       {
        "v": "TB Electric Moto",
        "p": 12,
-       "url": "https://tbelectricmoto.com/products/dirtybike-aluminum-foot-peg-support-brace-surron-lbx",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dirtybike-aluminum-foot-peg-support-brace-surron-lbx",
        "chk": "2027-01-01"
       }
      ],
@@ -177459,7 +177315,7 @@
       {
        "v": "TB Electric Moto",
        "p": 19,
-       "url": "https://tbelectricmoto.com/products/e-ride-pro-foot-peg-mount-bracket-s-ss2-0-ss3-0-sr",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/e-ride-pro-foot-peg-mount-bracket-s-ss2-0-ss3-0-sr",
        "chk": "2027-01-01"
       }
      ],
@@ -181904,7 +181760,7 @@
       {
        "v": "TB Electric Moto",
        "p": 35,
-       "url": "https://tbelectricmoto.com/products/tuttio-soleil01-cnc-footpegs",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-cnc-footpegs",
        "chk": "2027-01-01"
       }
      ],
@@ -181987,7 +181843,7 @@
       {
        "v": "Tuttio",
        "p": 54.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil-01-aluminum-alloy-pedals?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil-01-aluminum-alloy-pedals%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true,
        "was": 69,
@@ -182073,7 +181929,7 @@
       {
        "v": "Tuttio",
        "p": 43.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil-01-lo-aluminum-die-casting-pedals?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil-01-lo-aluminum-die-casting-pedals%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -182157,7 +182013,7 @@
       {
        "v": "Tuttio",
        "p": 19.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-foot-peg-mount?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-foot-peg-mount%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -182573,7 +182429,7 @@
       {
        "v": "TB Electric Moto",
        "p": 260,
-       "url": "https://tbelectricmoto.com/products/kyvex-billet-footpeg-bracket-compatible-w-e-ride-pro-ss-3-0-4-0-and-sr",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/kyvex-billet-footpeg-bracket-compatible-w-e-ride-pro-ss-3-0-4-0-and-sr",
        "chk": "2027-01-01"
       }
      ],
@@ -182822,7 +182678,7 @@
       {
        "v": "TB Electric Moto",
        "p": 124.95,
-       "url": "https://tbelectricmoto.com/products/emoto-x-upgraded-foot-pegs",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/emoto-x-upgraded-foot-pegs",
        "chk": "2027-01-01"
       }
      ],
@@ -184494,7 +184350,7 @@
       {
        "v": "TB Electric Moto",
        "p": 79.99,
-       "url": "https://tbelectricmoto.com/products/guts-custom-seat-cover",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-custom-seat-cover",
        "chk": "2027-01-01"
       }
      ],
@@ -184750,20 +184606,7 @@
      "pid": "voro-eride-ss-seat",
      "name": "E Ride Pro SS OEM Seat (E7165)",
      "img": "img/parts/voro-eride-ss-seat.webp",
-     "prices": [
-      {
-       "v": "VORO Motors",
-       "p": 44.95,
-       "url": "https://voromotors.com/products/seat-for-e-ride-pro-ss",
-       "chk": "2026-12-03"
-      },
-      {
-       "v": "TB Electric Moto",
-       "p": 9,
-       "url": "https://tbelectricmoto.com/products/warp-9-surron-ultra-bee-seat-spacer",
-       "chk": "2027-01-01"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -184818,7 +184661,7 @@
       "segway-x260": "unknown",
       "talaria-xxx": "unknown"
      },
-     "stock": "in_stock",
+     "stock": "unknown",
      "stockChk": "2027-01-01",
      "tier": "OEM",
      "badge": "OEM",
@@ -185684,7 +185527,7 @@
       {
        "v": "TB Electric Moto",
        "p": 79.99,
-       "url": "https://tbelectricmoto.com/products/guts-seat-cover-for-talaria-komodo",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-seat-cover-for-talaria-komodo",
        "chk": "2027-01-01"
       }
      ],
@@ -187350,7 +187193,7 @@
       {
        "v": "TB Electric Moto",
        "p": 99.99,
-       "url": "https://tbelectricmoto.com/products/guts-custom-seat-cover-rf1-design",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-custom-seat-cover-rf1-design",
        "chk": "2027-01-01"
       }
      ],
@@ -187433,7 +187276,7 @@
       {
        "v": "TB Electric Moto",
        "p": 79.99,
-       "url": "https://tbelectricmoto.com/products/guts-seat-cover-for-tuttio-soleil01",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-seat-cover-for-tuttio-soleil01",
        "chk": "2027-01-01"
       }
      ],
@@ -187516,7 +187359,7 @@
       {
        "v": "TB Electric Moto",
        "p": 35.99,
-       "url": "https://tbelectricmoto.com/products/tuttio-soleil01-replacement-seat",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-seat",
        "chk": "2027-01-01"
       }
      ],
@@ -187599,7 +187442,7 @@
       {
        "v": "Tuttio",
        "p": 119.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-replacement-seat?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-seat%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -187683,7 +187526,7 @@
       {
        "v": "Tuttio",
        "p": 219.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-se-ebike-seat?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-se-ebike-seat%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -187767,7 +187610,7 @@
       {
        "v": "Tuttio",
        "p": 20,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-seat-khob-screws?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-seat-khob-screws%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -188266,7 +188109,7 @@
       {
        "v": "TB Electric Moto",
        "p": 55,
-       "url": "https://tbelectricmoto.com/products/e-ride-pro-fatty-upgraded-seat",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/e-ride-pro-fatty-upgraded-seat",
        "chk": "2027-01-01"
       }
      ],
@@ -189521,7 +189364,7 @@
       {
        "v": "TB Electric Moto",
        "p": 169.99,
-       "url": "https://tbelectricmoto.com/products/tusk-plug-and-play-turn-signal-kit",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tusk-plug-and-play-turn-signal-kit",
        "chk": "2027-01-01"
       },
       {
@@ -189613,7 +189456,7 @@
       {
        "v": "TB Electric Moto",
        "p": 195.95,
-       "url": "https://tbelectricmoto.com/products/project-9-talaria-sting-mx4-5-turn-signal-kit",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/project-9-talaria-sting-mx4-5-turn-signal-kit",
        "chk": "2027-01-01"
       }
      ],
@@ -189941,7 +189784,7 @@
       {
        "v": "TB Electric Moto",
        "p": 9.99,
-       "url": "https://tbelectricmoto.com/products/headlight-adapter-yozma-in10-to-surron-light-bee-light",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/headlight-adapter-yozma-in10-to-surron-light-bee-light",
        "chk": "2027-01-01"
       }
      ],
@@ -190024,7 +189867,7 @@
       {
        "v": "TB Electric Moto",
        "p": 9.99,
-       "url": "https://tbelectricmoto.com/products/headlight-adapter-talaria-sting-mx4-to-surron-light-bee",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/headlight-adapter-talaria-sting-mx4-to-surron-light-bee",
        "chk": "2027-01-01"
       }
      ],
@@ -190276,7 +190119,7 @@
       {
        "v": "TB Electric Moto",
        "p": 19,
-       "url": "https://tbelectricmoto.com/products/gritshift-blazer-led-headlight-for-talaria-mx4-talaria-sting-mx4-r-only",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/gritshift-blazer-led-headlight-for-talaria-mx4-talaria-sting-mx4-r-only",
        "chk": "2027-01-01"
       },
       {
@@ -190550,7 +190393,7 @@
       {
        "v": "TB Electric Moto",
        "p": 59.95,
-       "url": "https://tbelectricmoto.com/products/project-9-cyber-tail-light-for-talaria-sting-mx4",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/project-9-cyber-tail-light-for-talaria-sting-mx4",
        "chk": "2027-01-01"
       }
      ],
@@ -191969,7 +191812,7 @@
       {
        "v": "Tuttio",
        "p": 34.99,
-       "url": "https://tuttiosport.com/products/tuttio-ebike-smart-bike-tail-light?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-ebike-smart-bike-tail-light%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -192978,14 +192821,7 @@
      "pid": "voro-eride-ss-swingarm",
      "name": "E Ride Pro SS OEM Swingarm (E7008)",
      "img": "img/parts/voro-eride-ss-swingarm.webp",
-     "prices": [
-      {
-       "v": "VORO Motors",
-       "p": 349.95,
-       "url": "https://voromotors.com/products/swingarm-for-e-ride-pro-ss",
-       "chk": "2026-12-03"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -193316,7 +193152,7 @@
       {
        "v": "TB Electric Moto",
        "p": 14,
-       "url": "https://tbelectricmoto.com/products/dirtybike-swingarm-alignment-tool-for-sur-ron-ultra-bee",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dirtybike-swingarm-alignment-tool-for-sur-ron-ultra-bee",
        "chk": "2027-01-01"
       },
       {
@@ -193411,7 +193247,7 @@
       {
        "v": "TB Electric Moto",
        "p": 14.99,
-       "url": "https://tbelectricmoto.com/products/tusk-surron-light-bee-swingarm-castle-nut-socket",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tusk-surron-light-bee-swingarm-castle-nut-socket",
        "chk": "2027-01-01"
       }
      ],
@@ -193494,7 +193330,7 @@
       {
        "v": "TB Electric Moto",
        "p": 23.99,
-       "url": "https://tbelectricmoto.com/products/talaria-komodo-oem-rear-swingarm-bolt",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-rear-swingarm-bolt",
        "chk": "2027-01-01"
       }
      ],
@@ -200265,14 +200101,7 @@
      "pid": "voro-eride-ss-cst-80100-19",
      "name": "CST 80/100-19 OEM Tire — E Ride Pro SS (E7207)",
      "img": "img/parts/voro-eride-ss-cst-80100-19.webp",
-     "prices": [
-      {
-       "v": "VORO Motors",
-       "p": 49.95,
-       "url": "https://voromotors.com/products/cst-80-100-19-tire-for-e-ride-pro-ss",
-       "chk": "2026-12-03"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -201355,7 +201184,7 @@
       {
        "v": "TB Electric Moto",
        "p": 79,
-       "url": "https://tbelectricmoto.com/products/fattyoff-road-100-90-18-rear-tire-tube-rim-strip",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/fattyoff-road-100-90-18-rear-tire-tube-rim-strip",
        "chk": "2027-01-01"
       }
      ],
@@ -202718,12 +202547,6 @@
        "p": 116.99,
        "url": "https://chargedcycleworks.com/products/dunlop-at82-geomax-all-terrain-terrain-tire",
        "chk": "2027-01-01"
-      },
-      {
-       "v": "Warp 9 Racing",
-       "p": 116.99,
-       "url": "https://warp9racing.com/products/dunlop-geomax-at82-tire",
-       "chk": "2026-12-03"
       },
       {
        "v": "GritShift",
@@ -215515,7 +215338,7 @@
       {
        "v": "TB Electric Moto",
        "p": 60.71,
-       "url": "https://tbelectricmoto.com/products/bridgestone-battle-cross-x30-tire-16in",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/bridgestone-battle-cross-x30-tire-16in",
        "chk": "2027-01-01"
       }
      ],
@@ -215598,7 +215421,7 @@
       {
        "v": "TB Electric Moto",
        "p": 49.88,
-       "url": "https://tbelectricmoto.com/products/bridgestone-m203-soft-intermediate-terrain-tire",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/bridgestone-m203-soft-intermediate-terrain-tire",
        "chk": "2027-01-01"
       }
      ],
@@ -215681,7 +215504,7 @@
       {
        "v": "TB Electric Moto",
        "p": 48.88,
-       "url": "https://tbelectricmoto.com/products/bridgestone-m204-soft-intermediate-terrain-tire",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/bridgestone-m204-soft-intermediate-terrain-tire",
        "chk": "2027-01-01"
       }
      ],
@@ -215764,7 +215587,7 @@
       {
        "v": "TB Electric Moto",
        "p": 65.95,
-       "url": "https://tbelectricmoto.com/products/dunlop-mx34-geomax-soft-intermediate-terrain-tire",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dunlop-mx34-geomax-soft-intermediate-terrain-tire",
        "chk": "2027-01-01"
       }
      ],
@@ -215851,7 +215674,7 @@
       {
        "v": "TB Electric Moto",
        "p": 64.95,
-       "url": "https://tbelectricmoto.com/products/dunlop-mx53-geomax-intermediate-hard-terrain-tire",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dunlop-mx53-geomax-intermediate-hard-terrain-tire",
        "chk": "2027-01-01"
       }
      ],
@@ -215938,7 +215761,7 @@
       {
        "v": "TB Electric Moto",
        "p": 66.95,
-       "url": "https://tbelectricmoto.com/products/dunlop-mx54-geomax-intermediate-hard-terrain-tire",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/dunlop-mx54-geomax-intermediate-hard-terrain-tire",
        "chk": "2027-01-01"
       }
      ],
@@ -216025,7 +215848,7 @@
       {
        "v": "TB Electric Moto",
        "p": 69.99,
-       "url": "https://tbelectricmoto.com/products/pivotrax-90-100x16-rear-tire",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/pivotrax-90-100x16-rear-tire",
        "chk": "2027-01-01"
       }
      ],
@@ -216108,7 +215931,7 @@
       {
        "v": "TB Electric Moto",
        "p": 10.99,
-       "url": "https://tbelectricmoto.com/products/pivotrax-heavy-duty-tubes",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/pivotrax-heavy-duty-tubes",
        "chk": "2027-01-01",
        "was": 20.99,
        "wasChk": "2026-12-29"
@@ -216194,7 +216017,7 @@
       {
        "v": "TB Electric Moto",
        "p": 77.95,
-       "url": "https://tbelectricmoto.com/products/shinko-524-soft-intermediate-tire",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/shinko-524-soft-intermediate-tire",
        "chk": "2027-01-01"
       }
      ],
@@ -216277,7 +216100,7 @@
       {
        "v": "TB Electric Moto",
        "p": 50.88,
-       "url": "https://tbelectricmoto.com/products/tusk-ground-wire-e-motorcycle-tire",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tusk-ground-wire-e-motorcycle-tire",
        "chk": "2027-01-01"
       }
      ],
@@ -216360,7 +216183,7 @@
       {
        "v": "TB Electric Moto",
        "p": 49.88,
-       "url": "https://tbelectricmoto.com/products/tusk-recon-hybrid-tire",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tusk-recon-hybrid-tire",
        "chk": "2027-01-01"
       }
      ],
@@ -216443,7 +216266,7 @@
       {
        "v": "TB Electric Moto",
        "p": 37.27,
-       "url": "https://tbelectricmoto.com/products/tusk-t35-soft-intermediate-terrain-tire",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tusk-t35-soft-intermediate-terrain-tire",
        "chk": "2027-01-01"
       }
      ],
@@ -216530,7 +216353,7 @@
       {
        "v": "TB Electric Moto",
        "p": 37.27,
-       "url": "https://tbelectricmoto.com/products/tusk-t45-intermediate-hard-pack-terrain-tire",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tusk-t45-intermediate-hard-pack-terrain-tire",
        "chk": "2027-01-01"
       }
      ],
@@ -216617,7 +216440,7 @@
       {
        "v": "TB Electric Moto",
        "p": 55,
-       "url": "https://tbelectricmoto.com/products/warp-9-mxe-9-tire",
+       "url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-mxe-9-tire",
        "chk": "2027-01-01"
       }
      ],
@@ -216700,7 +216523,7 @@
       {
        "v": "Tuttio",
        "p": 29.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-electric-bike-fat-tire-bike-tube?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-electric-bike-fat-tire-bike-tube%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -216784,7 +216607,7 @@
       {
        "v": "Tuttio",
        "p": 245.99,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-electric-dirt-bike-street-tire-set?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-electric-dirt-bike-street-tire-set%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -216868,7 +216691,7 @@
       {
        "v": "Tuttio",
        "p": 86,
-       "url": "https://tuttiosport.com/products/tuttio-soleil01-front-and-rear-tire-1?ref=eejkbrkx",
+       "url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-front-and-rear-tire-1%3Fref%3Deejkbrkx",
        "chk": "2027-01-01",
        "aff": true
       }
@@ -216948,14 +216771,7 @@
      "pid": "warp9racing-dunlop-d606-tire",
      "name": "Dunlop D606 Tire (120/90-18 rear)",
      "img": "img/parts/warp9racing-dunlop-d606-tire.webp",
-     "prices": [
-      {
-       "v": "Warp 9 Racing",
-       "p": 139.99,
-       "url": "https://warp9racing.com/products/dunlop-d606-tire",
-       "chk": "2026-12-03"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -217010,8 +216826,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "unknown"
      },
-     "stock": "in_stock",
-     "stockChk": "2026-12-03",
+     "stock": "unknown",
+     "stockChk": "2027-01-01",
      "tier": "midrange",
      "badge": "Dunlop",
      "spec": {
@@ -217031,14 +216847,7 @@
      "pid": "warp9racing-dunlop-geomax-en91-tire",
      "name": "Dunlop Geomax EN91 Tire (120/90-18 rear)",
      "img": "img/parts/warp9racing-dunlop-geomax-en91-tire.webp",
-     "prices": [
-      {
-       "v": "Warp 9 Racing",
-       "p": 144.95,
-       "url": "https://warp9racing.com/products/dunlop-geomax-en91-tire",
-       "chk": "2026-11-22"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -217093,8 +216902,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "unknown"
      },
-     "stock": "in_stock",
-     "stockChk": "2026-11-22",
+     "stock": "unknown",
+     "stockChk": "2027-01-01",
      "tier": "midrange",
      "badge": "Dunlop",
      "spec": {
@@ -217114,14 +216923,7 @@
      "pid": "warp9racing-dunlop-geomax-mx34-tire",
      "name": "Dunlop Geomax MX34 Soft/Intermediate Terrain Tire",
      "img": "img/parts/warp9racing-dunlop-geomax-mx34-tire.webp",
-     "prices": [
-      {
-       "v": "Warp 9 Racing",
-       "p": 57.99,
-       "url": "https://warp9racing.com/products/dunlop-geomax-mx34-tire",
-       "chk": "2026-12-03"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -217176,8 +216978,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "unknown"
      },
-     "stock": "in_stock",
-     "stockChk": "2026-12-03",
+     "stock": "unknown",
+     "stockChk": "2027-01-01",
      "tier": "midrange",
      "badge": "Dunlop",
      "spec": {
@@ -217201,14 +217003,7 @@
      "pid": "warp9racing-dunlop-geomax-mx53-tire",
      "name": "Dunlop Geomax MX53 Intermediate/Hard Terrain Tire",
      "img": "img/parts/warp9racing-dunlop-geomax-mx53-tire.webp",
-     "prices": [
-      {
-       "v": "Warp 9 Racing",
-       "p": 111.95,
-       "url": "https://warp9racing.com/products/dunlop-geomax-mx53-tire",
-       "chk": "2026-12-16"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -217263,8 +217058,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "unknown"
      },
-     "stock": "in_stock",
-     "stockChk": "2026-12-16",
+     "stock": "unknown",
+     "stockChk": "2027-01-01",
      "tier": "midrange",
      "badge": "Dunlop",
      "spec": {
@@ -217284,14 +217079,7 @@
      "pid": "warp9racing-dunlop-geomax-mx54-tire",
      "name": "Dunlop Geomax MX54 Intermediate/Hard Terrain Tire",
      "img": "img/parts/warp9racing-dunlop-geomax-mx54-tire.webp",
-     "prices": [
-      {
-       "v": "Warp 9 Racing",
-       "p": 57.99,
-       "url": "https://warp9racing.com/products/dunlop-geomax-mx54-tire",
-       "chk": "2026-12-03"
-      }
-     ],
+     "prices": [],
      "fit": {
       "ventus-plus": "unknown",
       "ventus-evo": "unknown",
@@ -217346,8 +217134,8 @@
       "segway-x260": "unknown",
       "talaria-xxx": "unknown"
      },
-     "stock": "in_stock",
-     "stockChk": "2026-12-03",
+     "stock": "unknown",
+     "stockChk": "2027-01-01",
      "tier": "midrange",
      "badge": "Dunlop",
      "spec": {

@@ -1480,6 +1480,30 @@ else if(location.hash){
   $('start').hidden = true; $('app').hidden = false;
   render(); window.scrollTo(0,0);
 }
+/* QA Jan 1: react to in-page URL/hash changes (same-page links to the builder,
+   browser back/forward), not only the first load. saveHash uses replaceState,
+   which fires neither event, so builder edits don't re-trigger this. */
+(function(){
+  function isBuildHash(h){ return /^#(%7B|\{)/i.test(h); }
+  function onUrlChange(){
+    var h = location.hash || '';
+    if(/^#power/.test(h)) return; /* handled by the power hashchange listener */
+    if(isBuildHash(h)){
+      var wasBuilder = !$('app').hidden && !$('builderPane').hidden;
+      state.sel = {};
+      loadHash();
+      $('start').hidden = true; $('app').hidden = false;
+      if(!wasBuilder) state.step = 0;
+      showTab('builder'); render();
+      if(!wasBuilder) window.scrollTo(0,0);
+    } else if(!h && /^\/(index\.html)?$/.test(location.pathname) && $('start').hidden){
+      $('start').hidden = false; $('app').hidden = true;
+      window.scrollTo(0,0);
+    }
+  }
+  window.addEventListener('hashchange', onUrlChange);
+  window.addEventListener('popstate', onUrlChange);
+})();
 
 /* ---------- selected-part tray: real product photos of non-stock picks ---------- */
 function goToCat(cid){

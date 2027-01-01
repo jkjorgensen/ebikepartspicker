@@ -2749,3 +2749,14 @@ a.rb:not(.brow .rb) {
   border-color: #d4d4d4 !important;
   box-shadow: none !important;
 }
+
+/* QA Jan 1: inline .cta links that wrap on phones painted their padding over the
+   neighbouring text (upgrades + compare pages). inline-block keeps the pill
+   inside its own box and lets wrapped lines stack cleanly. */
+.tp-main a.cta, .seo-main a.cta { display: inline-block; line-height: 1.3; margin: 4px 6px 4px 0; vertical-align: middle; max-width: 100%; }
+/* QA Jan 1: keep the fixed mobile bottom nav from covering the last rows of
+   compare tables / page content when scrolled to the bottom. */
+@media (max-width: 760px) {
+  body:has(.b-mobnav) { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+  .tp-main table td:first-child, .tp-main table th:first-child { min-width: 96px; }
+}

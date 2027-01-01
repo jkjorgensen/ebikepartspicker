@@ -1385,7 +1385,7 @@
     {
       "badge": "XLB-60",
       "brand": "EBMX",
-      "buy_url": "https://tbelectricmoto.com/products/ebmx-xlb-60-core-motor",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebmx-xlb-60-core-motor",
       "category": "motor",
       "id": "ebmx-xlb-60",
       "is_upgrade": true,
@@ -1405,7 +1405,7 @@
       "vendor": "TB Electric Moto",
       "vendors": [
         {
-          "buy_url": "https://tbelectricmoto.com/products/ebmx-xlb-60-core-motor",
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebmx-xlb-60-core-motor",
           "price_usd": 999.89,
           "vendor": "TB Electric Moto"
         },
@@ -1428,7 +1428,7 @@
     {
       "badge": "Sotion FW01",
       "brand": "Sotion",
-      "buy_url": "https://tbelectricmoto.com/products/sotion-motor-upgrade-for-surron-light-bee-e-moto",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/sotion-motor-upgrade-for-surron-light-bee-e-moto",
       "category": "motor",
       "id": "sotion-fw01",
       "is_upgrade": true,
@@ -1448,7 +1448,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 739.0,
-          "buy_url": "https://tbelectricmoto.com/products/sotion-motor-upgrade-for-surron-light-bee-e-moto"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/sotion-motor-upgrade-for-surron-light-bee-e-moto"
         },
         {
           "vendor": "Darwin EV",
@@ -1477,7 +1477,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 1034.1,
-          "buy_url": "https://tbelectricmoto.com/products/ebmx-xta-60-upgraded-talaria-motor"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ebmx-xta-60-upgraded-talaria-motor"
         },
         {
           "buy_url": "https://gritshift.com/products/ebmx-talaria-sting-mx4-xlb-60-core-motor-upgrade",
@@ -1510,12 +1510,12 @@
       "category": "motor",
       "price_usd": 739.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/sotion-motor-upgrade-for-talaria-sting-e-moto-24kw-god-mode",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/sotion-motor-upgrade-for-talaria-sting-e-moto-24kw-god-mode",
       "vendors": [
         {
           "vendor": "TB Electric Moto",
           "price_usd": 739.0,
-          "buy_url": "https://tbelectricmoto.com/products/sotion-motor-upgrade-for-talaria-sting-e-moto-24kw-god-mode"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/sotion-motor-upgrade-for-talaria-sting-e-moto-24kw-god-mode"
         }
       ],
       "stock_status": "in_stock",
@@ -1614,7 +1614,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 1399.0,
-          "buy_url": "https://tbelectricmoto.com/products/ventus-ryuga-81kw-ultra-bee"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-ryuga-81kw-ultra-bee"
         },
         {
           "buy_url": "https://gritshift.com/products/ventus-vtb-ryuga-81kw-motor-upgrade",
@@ -1645,12 +1645,12 @@
       "category": "motor",
       "price_usd": 1199.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/ventus-ryuga-52kw-motor-1",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-ryuga-52kw-motor-1",
       "vendors": [
         {
           "vendor": "TB Electric Moto",
           "price_usd": 1199.0,
-          "buy_url": "https://tbelectricmoto.com/products/ventus-ryuga-52kw-motor-1"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/ventus-ryuga-52kw-motor-1"
         },
         {
           "vendor": "GritShift",
@@ -2091,12 +2091,12 @@
       "category": "motor",
       "price_usd": 349.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/etm-rtr-high-speed-mod-motor",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/etm-rtr-high-speed-mod-motor",
       "vendors": [
         {
           "vendor": "TB Electric Moto",
           "price_usd": 349.0,
-          "buy_url": "https://tbelectricmoto.com/products/etm-rtr-high-speed-mod-motor"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/etm-rtr-high-speed-mod-motor"
         }
       ],
       "stock_status": "in_stock",
@@ -2593,7 +2593,7 @@
           "category": "motor",
           "price_usd": 35.0,
           "vendor": "TB Electric Moto",
-          "buy_url": "https://tbelectricmoto.com/products/tuttio-soleil01-moto-cover",
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-moto-cover",
           "tier": "budget",
           "is_upgrade": true,
           "stock_status": "in_stock",
@@ -2614,7 +2614,7 @@
                 {
                       "vendor": "TB Electric Moto",
                       "price_usd": 35.0,
-                      "buy_url": "https://tbelectricmoto.com/products/tuttio-soleil01-moto-cover"
+                      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-moto-cover"
                 }
           ]
     }
@@ -2626,7 +2626,7 @@
           "category": "motor",
           "price_usd": 45.0,
           "vendor": "Tuttio",
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-motor-cover",
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-motor-cover%3Fref%3Deejkbrkx",
           "tier": "OEM",
           "is_upgrade": false,
           "stock_status": "in_stock",
@@ -2647,7 +2647,7 @@
                 {
                       "vendor": "Tuttio",
                       "price_usd": 45.0,
-                      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-motor-cover"
+                      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-motor-cover%3Fref%3Deejkbrkx"
                 }
           ]
     }
@@ -2659,7 +2659,7 @@
           "category": "motor",
           "price_usd": 20.0,
           "vendor": "Tuttio",
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-motor-side-cover-replacement-screws",
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-motor-side-cover-replacement-screws%3Fref%3Deejkbrkx",
           "tier": "OEM",
           "is_upgrade": false,
           "stock_status": "in_stock",
@@ -2680,7 +2680,7 @@
                 {
                       "vendor": "Tuttio",
                       "price_usd": 20.0,
-                      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-motor-side-cover-replacement-screws"
+                      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-motor-side-cover-replacement-screws%3Fref%3Deejkbrkx"
                 }
           ]
     }
@@ -2692,7 +2692,7 @@
           "category": "motor",
           "price_usd": 459.99,
           "vendor": "Tuttio",
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-motor-kits",
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-motor-kits%3Fref%3Deejkbrkx",
           "tier": "OEM",
           "is_upgrade": false,
           "stock_status": "in_stock",
@@ -2713,7 +2713,7 @@
                 {
                       "vendor": "Tuttio",
                       "price_usd": 459.99,
-                      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-motor-kits"
+                      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-motor-kits%3Fref%3Deejkbrkx"
                 }
           ]
     }
@@ -2951,7 +2951,7 @@
       "category": "motor",
       "price_usd": 259.0,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-motor",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-motor%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -2972,7 +2972,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 259.0,
-          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-motor"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-motor%3Fref%3Deejkbrkx"
         }
       ],
       "image": "img/parts/tuttio-tuttio-adria26-ebike-motor.webp"
