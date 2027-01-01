@@ -519,32 +519,7 @@ if(document.getElementById('app')){
   if(window.__app) start(); else { document.addEventListener('ebpp:app', start); document.addEventListener('DOMContentLoaded', start); }
 } else if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
-/* Color system Jan 1: mark the current section in the category nav (one active state). */
-(function(){
-  function mark(){
-    var p = location.pathname;
-    var bars = document.querySelectorAll('.b-catbar');
-    if(!bars.length) return;
-    var target = null;
-    if(/^\/bikes(\/|$)/.test(p)) target = '/bikes/';
-    else if(/^\/compare(\/|$)/.test(p)) target = '/compare/';
-    else if(/^\/power(\/|$)/.test(p)) target = '/power/';
-    else if(/^\/parts\/([^\/]+)/.test(p)) target = '/parts/' + p.split('/')[2] + '/';
-    else if(document.getElementById('app') && !document.getElementById('start')) target = null;
-    bars.forEach(function(bar){
-      bar.querySelectorAll('a').forEach(function(a){
-        var h = a.getAttribute('href');
-        var on = target && h === target;
-        if(!target && bar.closest('#start') && h === '/bikes/') on = false;
-        a.classList.toggle('on', !!on);
-        if(on) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
-      });
-    });
-  }
-  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', mark); else mark();
-})();
-
-/* Hybrid palette Jan 1: mobile bottom nav active state follows the current page. */
+/* v4.17.92: Unified top nav active state + single mobile drawer sheet */
 (function(){
   function isBuilder(){
     var app = document.getElementById('app'), start = document.getElementById('start');
@@ -552,58 +527,137 @@ if(document.getElementById('app')){
     if(start && !start.hidden) return false;
     return !app.hidden;
   }
-  function garageOpen(){
-    var g = document.querySelector('.ux-pick');
-    return !!(g && !g.hidden && g.getClientRects().length);
+  function activeKey(){
+    if(isBuilder()) return 'builder';
+    var p = location.pathname;
+    if(p.indexOf('/bikes') === 0) return 'bikes';
+    if(p.indexOf('/parts') === 0) return 'parts';
+    if(p.indexOf('/compare') === 0) return 'compare';
+    if(p.indexOf('/guides') === 0 || p.indexOf('/upgrades') === 0 || p.indexOf('/power') === 0) return 'guides';
+    return '';
   }
   function markNav(){
-    var nav = document.querySelector('.b-mobnav');
-    if(!nav) return;
-    var p = location.pathname, key = null;
-    if(garageOpen()) key = 'My Garage';
-    else if(isBuilder()) key = 'Builder';
-    else if(p === '/' || p === '/index.html') key = 'Home';
-    else if(p.indexOf('/bikes') === 0) key = 'Bikes';
-    else if(p.indexOf('/parts') === 0 || p.indexOf('/compare') === 0 || p.indexOf('/upgrades') === 0) key = 'Parts';
-    nav.querySelectorAll('.b-mni').forEach(function(el){
-      var label = (el.textContent || '').trim();
-      var on = key !== null && label === key;
-      el.classList.toggle('on', on);
-      if(on) el.setAttribute('aria-current','page'); else el.removeAttribute('aria-current');
+    var key = activeKey();
+    document.querySelectorAll('.g-nav a, .ux-drawer-nav a').forEach(function(a){
+      var k = a.getAttribute('data-nav') || '';
+      var on = !!key && k === key;
+      a.classList.toggle('on', on);
+      if(on) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
     });
   }
+
+  function wireBuilderLinks(root){
+    (root || document).querySelectorAll('a[data-nav="builder"]').forEach(function(a){
+      if(a._ebppWired) return;
+      a._ebppWired = true;
+      a.addEventListener('click', function(ev){
+        if((location.pathname === '/' || location.pathname === '/index.html') && document.getElementById('app')){
+          var btn = document.getElementById('btnStart');
+          if(btn && document.getElementById('start') && !document.getElementById('start').hidden){
+            ev.preventDefault();
+            closeDrawer();
+            btn.click();
+          }
+        }
+      });
+    });
+  }
+
+  var drawerEl = null;
+  function ensureDrawer(){
+    if(drawerEl) return drawerEl;
+    var d = document.createElement('div');
+    d.id = 'uxDrawer';
+    d.className = 'ux-drawer';
+    d.hidden = true;
+    d.setAttribute('role', 'dialog');
+    d.setAttribute('aria-modal', 'true');
+    d.setAttribute('aria-label', 'Site menu');
+    d.innerHTML =
+      '<div class="ux-drawer-bg" data-ux-close></div>' +
+      '<div class="ux-drawer-panel">' +
+        '<div class="ux-drawer-hd">' +
+          '<a class="g-brand" href="/"><span class="logo-mark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" fill="currentColor"/></svg></span><span>eBikePartsPicker</span></a>' +
+          '<button type="button" class="ux-drawer-close" data-ux-close aria-label="Close menu">&times;</button>' +
+        '</div>' +
+        '<nav class="ux-drawer-nav" aria-label="Main navigation">' +
+          '<a href="/bikes/" data-nav="bikes">Bikes <span>&rsaquo;</span></a>' +
+          '<a href="/parts/" data-nav="parts">Parts <span>&rsaquo;</span></a>' +
+          '<a href="/#%7B%22b%22%3A%22ultrabee%22%7D" data-nav="builder">Builder <span>&rsaquo;</span></a>' +
+          '<a href="/compare/" data-nav="compare">Compare <span>&rsaquo;</span></a>' +
+          '<a href="/guides/" data-nav="guides">Guides <span>&rsaquo;</span></a>' +
+        '</nav>' +
+        '<div class="ux-drawer-actions">' +
+          '<button type="button" class="ux-drawer-act" data-drawer-search>Search</button>' +
+          '<button type="button" class="ux-drawer-act" data-drawer-bike>My Garage</button>' +
+        '</div>' +
+        '<div class="ux-drawer-sec">' +
+          '<div class="ux-drawer-sec-t">More</div>' +
+          '<a href="/power/">Power upgrades</a>' +
+          '<a href="/upcoming/">Upcoming e-motos</a>' +
+          '<a href="/fitment-methodology">Fitment methodology</a>' +
+          '<a href="/about">About</a>' +
+          '<a href="/report-a-part">Report a part</a>' +
+        '</div>' +
+      '</div>';
+    document.body.appendChild(d);
+    d.querySelectorAll('[data-ux-close]').forEach(function(el){
+      el.addEventListener('click', closeDrawer);
+    });
+    var ds = d.querySelector('[data-drawer-search]');
+    if(ds) ds.addEventListener('click', function(){
+      closeDrawer();
+      var b = document.querySelector('[data-ux-search]');
+      if(b) b.click();
+    });
+    var db = d.querySelector('[data-drawer-bike]');
+    if(db) db.addEventListener('click', function(){
+      closeDrawer();
+      var b = document.querySelector('[data-ux-bike]');
+      if(b) b.click();
+    });
+    wireBuilderLinks(d);
+    drawerEl = d;
+    markNav();
+    return d;
+  }
+
+  function openDrawer(){
+    var d = ensureDrawer();
+    d.hidden = false;
+    document.documentElement.style.overflow = 'hidden';
+    document.querySelectorAll('[data-ux-menu]').forEach(function(b){ b.setAttribute('aria-expanded', 'true'); });
+    markNav();
+  }
+  function closeDrawer(){
+    if(!drawerEl) return;
+    drawerEl.hidden = true;
+    document.documentElement.style.overflow = '';
+    document.querySelectorAll('[data-ux-menu]').forEach(function(b){ b.setAttribute('aria-expanded', 'false'); });
+  }
+
   function init(){
     markNav();
+    wireBuilderLinks(document);
+    document.querySelectorAll('[data-ux-menu]').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        if(drawerEl && !drawerEl.hidden) closeDrawer();
+        else openDrawer();
+      });
+    });
+    document.addEventListener('keydown', function(ev){
+      if(ev.key === 'Escape') closeDrawer();
+    });
     window.addEventListener('hashchange', function(){ setTimeout(markNav, 50); });
     window.addEventListener('popstate', function(){ setTimeout(markNav, 50); });
-    document.addEventListener('click', function(){ setTimeout(markNav, 120); }, true);
     if(window.MutationObserver){
       var mo = new MutationObserver(function(){ markNav(); });
-      mo.observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:['hidden']});
+      var start = document.getElementById('start'), app = document.getElementById('app');
+      if(start) mo.observe(start, { attributes: true, attributeFilter: ['hidden'] });
+      if(app) mo.observe(app, { attributes: true, attributeFilter: ['hidden'] });
     }
   }
-  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', init); else init();
-})();
-
-/* Hybrid palette Jan 1: on phones the builder tabs are a separate compact row
-   directly below the category nav, with no overlap. */
-(function(){
-  var tabs = document.querySelector('#app .topbar .tabs');
-  var bar = document.querySelector('#app > .b-catbar');
-  if(!tabs || !bar) return;
-  var home = tabs.parentElement, next = tabs.nextSibling;
-  var mq = window.matchMedia('(max-width: 640px)');
-  function place(){
-    if(mq.matches){
-      if(tabs.parentElement !== bar.parentElement){
-        bar.insertAdjacentElement('afterend', tabs);
-      }
-      tabs.classList.add('builder-tabs');
-    } else {
-      tabs.classList.remove('builder-tabs');
-      if(tabs.parentElement !== home){ home.insertBefore(tabs, next); }
-    }
-  }
-  place();
-  if(mq.addEventListener) mq.addEventListener('change', place); else mq.addListener(place);
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
 })();

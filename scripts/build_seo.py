@@ -1,7 +1,7 @@
 """Generate static crawlable pages from the app data. Run: python scripts/seo_extract.py /tmp/seo.json && python scripts/build_seo.py /tmp/seo.json"""
 import json,sys,os,html,shutil,urllib.parse,re,glob as _glob
 D=json.load(open(sys.argv[1])); ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE='https://ebikepartspicker.net'; V='4.17.91'; IMGV='4.5.0'; TODAY='2027-01-01'; STOCK_CHECKED='Jan 1, 2027'
+BASE='https://ebikepartspicker.net'; V='4.17.92'; IMGV='4.5.0'; TODAY='2027-01-01'; STOCK_CHECKED='Jan 1, 2027'
 # PWA service-worker registration snippet (plain string, NOT an f-string:
 # its braces would break the page() f-string below).
 SWREG="<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>"
@@ -40,7 +40,7 @@ def bike_buy_html(bid, name):
   out.append('</div>')
   return ''.join(out)
 
-FONTQ='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Oswald:wght@600;700&display=swap'
+FONTQ='https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap'
 FONTS=(\
 '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
 '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
@@ -168,17 +168,15 @@ def page(path,title,desc,body,crumbs,img=None,ld_extra=None,preload='',robots=No
 {FONTS}{preload}
 <script type="application/ld+json">{json.dumps(lds if len(lds)>1 else bl,ensure_ascii=False)}</script>
 </head><body class="tp seo">
-<header class="tp-head"><a class="tp-brand" href="/"><span class="logo-mark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" fill="currentColor"/></svg></span><span>eBikePartsPicker</span></a>{TOOLS}<a class="tp-back" href="/">Parts Builder &rarr;</a></header>
-<nav class="b-catbar" aria-label="Shop by category"><div class="b-catbar-in"><a href="/bikes/">Shop by Bike</a><a href="/parts/controller/">Controllers</a><a href="/parts/motor/">Motors</a><a href="/parts/batteries/">Batteries</a><a href="/parts/fork/">Forks</a><a href="/parts/shock/">Shocks</a><a href="/parts/wheels/">Wheels</a><a href="/parts/brakes/">Brakes</a><a href="/compare/">Compare</a><a href="/power/">Power</a></div></nav>
+<header class="g-head"><div class="g-head-in"><a class="g-brand" href="/" aria-label="eBikePartsPicker home"><span class="logo-mark"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z" fill="currentColor"/></svg></span><span>eBikePartsPicker</span></a><nav class="g-nav" aria-label="Primary"><a href="/bikes/" data-nav="bikes">Bikes</a><a href="/parts/" data-nav="parts">Parts</a><a href="/#%7B%22b%22%3A%22ultrabee%22%7D" data-nav="builder">Builder</a><a href="/compare/" data-nav="compare">Compare</a><a href="/guides/" data-nav="guides">Guides</a></nav><div class="g-tools"><button type="button" class="g-search" data-ux-search aria-label="Search parts, bikes and categories"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ux-sbtn-t">Search</span><kbd>/</kbd></button><button type="button" class="g-garage" data-ux-bike><span class="ux-bike-t">My Garage</span></button><button type="button" class="g-menu" data-ux-menu aria-label="Open menu" aria-expanded="false"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div></header>
 <main class="tp-main seo-main"><nav class="crumbs">{cr}</nav>{body}
 <p class="seo-fine">Prices and stock were checked on the retailer\u2019s page on the date shown and can change. Confirm fitment, price and stock before you buy. Some links are affiliate links{AFF}.</p></main>
-<footer class="sitefoot tp-foot"><nav class="tp-nav">{nav}</nav></footer>
+<footer class="sitefoot tp-foot"><div class="ft-in"><div class="ft-brand-col"><strong>eBikePartsPicker</strong><p>Built by Josh in St. George, UT. 52 e-motos and 2,617 fit-checked aftermarket parts with real retailer prices. Some links are <a href="/affiliate-disclosure">affiliate links</a>.</p><a href="mailto:ebikepartspicker@gmail.com?subject=eBikePartsPicker">ebikepartspicker@gmail.com</a></div><div><div class="ft-col-t">Browse</div><nav class="ft-links" aria-label="Browse"><a href="/bikes/">Bikes</a><a href="/parts/">Parts by category</a><a href="/#%7B%22b%22%3A%22ultrabee%22%7D">Parts Builder</a><a href="/compare/">Compare bikes</a><a href="/guides/">Build guides</a><a href="/power/">Power upgrades</a><a href="/upcoming/">Upcoming e-motos</a></nav></div><div><div class="ft-col-t">Info &amp; Trust</div><nav class="ft-links" aria-label="Info"><a href="/fitment-methodology">Fitment methodology</a><a href="/about">About</a><a href="/report-a-part">Report a part</a><a href="/submit-build">Submit a build</a><a href="/affiliate-disclosure">Affiliate disclosure</a><a href="/privacy">Privacy</a><a href="/terms">Terms of use</a><a href="/contact">Contact</a></nav></div></div></footer>
 <script src="/ux.js?v={V}" defer></script>
 <script src="/track.js?v=1" defer></script>
 <script src="/view.js?v=1" defer></script>
 {NOPROMPT}
 {SWREG}
-<nav class="b-mobnav" aria-label="Mobile navigation"><button type="button" class="b-mni" data-ux-bike><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10.5 12 4l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Garage</span></button><a class="b-mni" href="/parts/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span>Parts</span></a><a class="b-mni b-mni-home" href="/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg><span>Home</span></a><a class="b-mni" href="/bikes/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm-3 11.5V14l-3-3 4-3 2 3h2"/></svg><span>Bikes</span></a><a class="b-mni" href="/#%7B%22b%22%3A%22ultrabee%22%7D"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>Builder</span></a></nav>
 </body></html>
 """
   d=os.path.join(ROOT,path.strip('/')); os.makedirs(d,exist_ok=True); open(os.path.join(d,'index.html'),'w').write(out)
@@ -334,6 +332,7 @@ for b in seo_bikes:
 <figure class="seo-hero" data-ux-pagebike="{e(bid)}" data-name="{e(b['name'])}"><img src="/img/bikes/{pimg}-800.webp?v={IMGV}" srcset="/img/bikes/{pimg}-800.webp?v={IMGV} 800w, /img/bikes/{pimg}.webp?v={IMGV} 1600w" sizes="(max-width: 900px) 100vw, 720px" fetchpriority="high" decoding="async" alt="{e(b['name'])} electric dirt bike" width="1600" height="1000"></figure>
 <dl class="seo-specs">{specs}</dl>
 {owner_reports_html(bid)}{mfr_specs_html(bid,b['name'])}{bikebuy}
+<div class="bk-sticky"><span class="bk-sticky-name">{e(b['name'])}</span><div class="bk-sticky-acts">{(f'<a class="bk-sticky-sec" href="#{cats[0][0]["id"]}">See parts ({nconf})</a>' if cats else '')}<a class="bk-sticky-btn" href="{e(builder(bid))}">Build this bike &rarr;</a></div></div>
 <p class="seo-cta"><a class="cta" href="{e(builder(bid))}">Build your {e(b['name'])}</a></p>
 {extra}<nav class="seo-toc">{toc}</nav>{secs}
 {faqh}{G.guide_bike_buy(b,BUY_URLS,bike_buy_html)}<p>{FM}<a href="/bikes/">All bikes</a></p>"""
@@ -416,8 +415,22 @@ for cid in [c['id'] for c in D['cats']]:
     f"{len(items)+len(others)} aftermarket {c['name'].lower()} options for Sur-Ron, Talaria, E Ride Pro and more, with the bikes each seller confirms, and retailer prices, stock last checked {STOCK_CHECKED}.",
     f'<h1>{e(c["name"])} upgrades</h1><p class="seo-lede">{e(c["blurb"])}</p>'+(f'<ul class="sp-list" data-ux-fitlist>{li}</ul>' if li else '')+(f'<h2 id="more">More {e(c["name"].lower())} listings</h2><p class="sp-chk">Fit not confirmed for a specific bike yet. Open a part to see store prices and the fit status for each bike.</p><ul class="seo-links seo-az">'+''.join(f'<li><a href="/parts/{cid}/{e(o["pid"])}/">{e(o["name"])}</a></li>' for o in others)+'</ul>' if others else ''),[('Home','/'),('Parts','/parts/'),(c['name'],f'/parts/{cid}/')]))
 cats_done=[u for u in urls if '/parts/' in u]
-li=''.join(f'<li><a href="{u.replace(BASE,"")}">{e(CAT[u.rstrip("/").split("/")[-1]]["name"])}</a></li>' for u in cats_done)
-urls.append(page('/parts/','E-Moto Parts by Category | eBikePartsPicker','Aftermarket e-moto parts by category, with the bikes each part is confirmed to fit.',f'<h1>Parts by category</h1><ul class="seo-links">{li}</ul>',[('Home','/'),('Parts','/parts/')]))
+_SNAP_CAT={c['id']:c for c in SNAP['cats']}
+def _cat_card(u):
+  cid=u.rstrip("/").split("/")[-1]; c=CAT[cid]; sc=_SNAP_CAT.get(cid,{})
+  opts=sc.get("opts") or []
+  cnt=len(opts)
+  th=next((o.get("img") for o in opts if o.get("img")), "")
+  if th:
+    bname=os.path.splitext(os.path.basename(th))[0]
+    tp=f'img/parts/thumbs/{bname}.webp'
+    src='/'+tp if os.path.exists(os.path.join(ROOT,tp)) else '/'+th
+    im=f'<div class="parts-card-img"><img src="{e(src)}" alt="{e(c["name"])}" width="60" height="60" loading="lazy" decoding="async"></div>'
+  else:
+    im='<div class="parts-card-img"></div>'
+  return f'<a class="parts-card" href="{u.replace(BASE,"")}">{im}<div><strong>{e(c["name"])}</strong><small>{cnt} part{"s" if cnt!=1 else ""}</small></div></a>'
+cards=''.join(_cat_card(u) for u in cats_done)
+urls.append(page('/parts/','E-Moto Parts by Category | eBikePartsPicker','Aftermarket e-moto parts by category, with the bikes each part is confirmed to fit.',f'<h1>Parts by category</h1><p class="seo-lede">Browse 2,617 fit-checked aftermarket parts across all {len(cats_done)} categories.</p><div class="parts-grid">{cards}</div>',[('Home','/'),('Parts','/parts/')]))
 # per-part pages: real catalog fields only; unknown values say "Not verified"; affiliate store links marked when the offer has aff
 BN={b['id']:b['name'] for b in SNAP['bikes']}
 seob0={b['id'] for b in seo_bikes}
