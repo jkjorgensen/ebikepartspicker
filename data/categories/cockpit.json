@@ -100,8 +100,8 @@
       "brand": "OEM",
       "category": "cockpit",
       "price_usd": 69.0,
-      "vendor": "VORO Motors",
-      "buy_url": "https://voromotors.com/products/twist-throttle-for-e-ride-pro-ss",
+      "vendor": "Charged Cycle Works",
+      "buy_url": "https://chargedcycleworks.com/products/e-ride-pro-oem-dual-hall-throttle",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -111,12 +111,6 @@
       ],
       "last_checked": "2026-10-15",
       "vendors": [
-        {
-          "vendor": "VORO Motors",
-          "price_usd": 69.0,
-          "buy_url": "https://voromotors.com/products/twist-throttle-for-e-ride-pro-ss",
-          "affiliate": false
-        },
         {
           "vendor": "Charged Cycle Works",
           "price_usd": 69.0,
@@ -132,7 +126,7 @@
       "category": "cockpit",
       "price_usd": 6.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/surron-ultra-bee-cnc-brake-lever-clamp",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/surron-ultra-bee-cnc-brake-lever-clamp",
       "tier": "budget",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -153,7 +147,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 6.0,
-          "buy_url": "https://tbelectricmoto.com/products/surron-ultra-bee-cnc-brake-lever-clamp"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/surron-ultra-bee-cnc-brake-lever-clamp"
         }
       ],
       "weight_delta_kg": null,
@@ -304,7 +298,7 @@
       "category": "cockpit",
       "price_usd": 18.99,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/talaria-komodo-oem-handlebar-upper-clamp-no-headlight-mount",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-handlebar-upper-clamp-no-headlight-mount",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -325,7 +319,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 18.99,
-          "buy_url": "https://tbelectricmoto.com/products/talaria-komodo-oem-handlebar-upper-clamp-no-headlight-mount"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-handlebar-upper-clamp-no-headlight-mount"
         }
       ],
       "weight_delta_kg": null,
@@ -3383,7 +3377,7 @@
       "category": "cockpit",
       "price_usd": 35.99,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/tuttio-soleil01-replacement-throttle",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-throttle",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -3404,7 +3398,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 35.99,
-          "buy_url": "https://tbelectricmoto.com/products/tuttio-soleil01-replacement-throttle"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-throttle"
         }
       ]
     },
@@ -3415,7 +3409,7 @@
       "category": "cockpit",
       "price_usd": 9.99,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/upgraded-handlebar-grips",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/upgraded-handlebar-grips",
       "tier": "budget",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -3436,7 +3430,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 9.99,
-          "buy_url": "https://tbelectricmoto.com/products/upgraded-handlebar-grips"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/upgraded-handlebar-grips"
         }
       ]
     },
@@ -3447,7 +3441,7 @@
       "category": "cockpit",
       "price_usd": 39.99,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-handguards",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-handguards%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -3468,7 +3462,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 39.99,
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-handguards"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-handguards%3Fref%3Deejkbrkx"
         }
       ]
     },
@@ -3479,7 +3473,7 @@
       "category": "cockpit",
       "price_usd": 39.99,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-headset-assembly",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-headset-assembly%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -3500,7 +3494,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 39.99,
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-headset-assembly"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-headset-assembly%3Fref%3Deejkbrkx"
         }
       ]
     },
@@ -3511,7 +3505,7 @@
       "category": "cockpit",
       "price_usd": 24.99,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-left-grip",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-left-grip%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -3532,7 +3526,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 24.99,
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-left-grip"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-left-grip%3Fref%3Deejkbrkx"
         }
       ]
     },
@@ -3543,7 +3537,7 @@
       "category": "cockpit",
       "price_usd": 169.99,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-new-and-upgraded-nfc-keyless-smart-display-and-throttle",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-new-and-upgraded-nfc-keyless-smart-display-and-throttle%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -3564,7 +3558,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 169.99,
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-new-and-upgraded-nfc-keyless-smart-display-and-throttle"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-new-and-upgraded-nfc-keyless-smart-display-and-throttle%3Fref%3Deejkbrkx"
         }
       ]
     },
@@ -3575,7 +3569,7 @@
       "category": "cockpit",
       "price_usd": 148.99,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-se-ebike-throttle-integrated-display",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-se-ebike-throttle-integrated-display%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -3596,7 +3590,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 148.99,
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-se-ebike-throttle-integrated-display"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-se-ebike-throttle-integrated-display%3Fref%3Deejkbrkx"
         }
       ]
     },
@@ -3607,7 +3601,7 @@
       "category": "cockpit",
       "price_usd": 16.99,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-self-locking-silicone-throttle-grip-cover",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-self-locking-silicone-throttle-grip-cover%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -3628,7 +3622,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 16.99,
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-self-locking-silicone-throttle-grip-cover"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-self-locking-silicone-throttle-grip-cover%3Fref%3Deejkbrkx"
         }
       ]
     },
@@ -3639,7 +3633,7 @@
       "category": "cockpit",
       "price_usd": 169.99,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-throttle-integrated-display-kh",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-throttle-integrated-display-kh%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -3660,7 +3654,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 169.99,
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-throttle-integrated-display-kh"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-throttle-integrated-display-kh%3Fref%3Deejkbrkx"
         }
       ]
     },
@@ -4663,7 +4657,7 @@
       "category": "cockpit",
       "price_usd": 49.99,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-dual-motor-ebike-throttle",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-dual-motor-ebike-throttle%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -4684,7 +4678,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 49.99,
-          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-dual-motor-ebike-throttle"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-dual-motor-ebike-throttle%3Fref%3Deejkbrkx"
         }
       ],
       "image": "img/parts/tuttio-tuttio-adria26-dual-motor-ebike-throttle.webp"
@@ -4696,7 +4690,7 @@
       "category": "cockpit",
       "price_usd": 75.0,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-dual-motor-electric-bike-display",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-dual-motor-electric-bike-display%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -4717,7 +4711,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 75.0,
-          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-dual-motor-electric-bike-display"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-dual-motor-electric-bike-display%3Fref%3Deejkbrkx"
         }
       ],
       "image": "img/parts/tuttio-tuttio-adria26-dual-motor-electric-bike-display.webp"
@@ -4729,7 +4723,7 @@
       "category": "cockpit",
       "price_usd": 75.0,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-dual-motor-ebike-display",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-dual-motor-ebike-display%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -4750,7 +4744,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 75.0,
-          "buy_url": "https://tuttiosport.com/products/tuttio-dual-motor-ebike-display"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-dual-motor-ebike-display%3Fref%3Deejkbrkx"
         }
       ],
       "image": "img/parts/tuttio-tuttio-dual-motor-ebike-display.webp"

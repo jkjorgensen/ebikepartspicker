@@ -126,7 +126,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 9.0,
-          "buy_url": "https://tbelectricmoto.com/products/warp-9-surron-ultra-bee-seat-spacer"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/warp-9-surron-ultra-bee-seat-spacer"
         }
       ],
       "weight_delta_kg": null,
@@ -461,7 +461,7 @@
       "category": "seats",
       "price_usd": 79.99,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/guts-seat-cover-for-talaria-komodo",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-seat-cover-for-talaria-komodo",
       "tier": "mid",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -482,7 +482,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 79.99,
-          "buy_url": "https://tbelectricmoto.com/products/guts-seat-cover-for-talaria-komodo"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-seat-cover-for-talaria-komodo"
         }
       ],
       "weight_delta_kg": null,
@@ -1189,7 +1189,7 @@
       "category": "seats",
       "price_usd": 99.99,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/guts-custom-seat-cover-rf1-design",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-custom-seat-cover-rf1-design",
       "tier": "midrange",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -1210,7 +1210,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 99.99,
-          "buy_url": "https://tbelectricmoto.com/products/guts-custom-seat-cover-rf1-design"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-custom-seat-cover-rf1-design"
         }
       ]
     },
@@ -1221,7 +1221,7 @@
       "category": "seats",
       "price_usd": 79.99,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/guts-seat-cover-for-tuttio-soleil01",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-seat-cover-for-tuttio-soleil01",
       "tier": "midrange",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -1242,7 +1242,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 79.99,
-          "buy_url": "https://tbelectricmoto.com/products/guts-seat-cover-for-tuttio-soleil01"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-seat-cover-for-tuttio-soleil01"
         }
       ],
       "image": "img/parts/tbelectricmoto-guts-seat-cover-for-tuttio-soleil01.webp"
@@ -1254,7 +1254,7 @@
       "category": "seats",
       "price_usd": 35.99,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/tuttio-soleil01-replacement-seat",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-seat",
       "tier": "budget",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -1275,7 +1275,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 35.99,
-          "buy_url": "https://tbelectricmoto.com/products/tuttio-soleil01-replacement-seat"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-seat"
         }
       ]
     },
@@ -1286,7 +1286,7 @@
       "category": "seats",
       "price_usd": 120.0,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-replacement-seat",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-seat%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -1307,7 +1307,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 120.0,
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-replacement-seat"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-replacement-seat%3Fref%3Deejkbrkx"
         }
       ]
     },
@@ -1318,7 +1318,7 @@
       "category": "seats",
       "price_usd": 219.99,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-se-ebike-seat",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-se-ebike-seat%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -1339,7 +1339,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 219.99,
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-se-ebike-seat"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-se-ebike-seat%3Fref%3Deejkbrkx"
         }
       ]
     },
@@ -1350,7 +1350,7 @@
       "category": "seats",
       "price_usd": 20.0,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-seat-khob-screws",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-seat-khob-screws%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -1371,7 +1371,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 20.0,
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-seat-khob-screws"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-seat-khob-screws%3Fref%3Deejkbrkx"
         }
       ]
     },
@@ -1518,7 +1518,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 79.99,
-          "buy_url": "https://tbelectricmoto.com/products/guts-custom-seat-cover"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/guts-custom-seat-cover"
         }
       ],
       "stock_status": "in_stock",
@@ -1833,7 +1833,7 @@
       "category": "seats",
       "price_usd": 118.99,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-saddle-seat",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-saddle-seat%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -1854,7 +1854,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 118.99,
-          "buy_url": "https://tuttiosport.com/products/tuttio-adria26-ebike-saddle-seat"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-adria26-ebike-saddle-seat%3Fref%3Deejkbrkx"
         }
       ],
       "image": "img/parts/tuttio-tuttio-adria26-ebike-saddle-seat.webp"

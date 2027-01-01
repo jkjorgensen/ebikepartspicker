@@ -2051,7 +2051,7 @@
     {
       "badge": "Prickly",
       "brand": "Prickly",
-      "buy_url": "https://tbelectricmoto.com/products/prickly-50mm-rise-31-8mm-bars",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/prickly-50mm-rise-31-8mm-bars",
       "category": "handlebar",
       "id": "prickly-50mm-318",
       "is_upgrade": true,
@@ -2068,7 +2068,7 @@
       "vendor": "TB Electric Moto",
       "vendors": [
         {
-          "buy_url": "https://tbelectricmoto.com/products/prickly-50mm-rise-31-8mm-bars",
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/prickly-50mm-rise-31-8mm-bars",
           "price_usd": 100,
           "vendor": "TB Electric Moto"
         }
@@ -2080,7 +2080,7 @@
     {
       "badge": "Prickly",
       "brand": "Prickly",
-      "buy_url": "https://tbelectricmoto.com/products/prickly-50mm-rise35mm-bars",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/prickly-50mm-rise35mm-bars",
       "category": "handlebar",
       "id": "prickly-50mm-35",
       "is_upgrade": true,
@@ -2097,7 +2097,7 @@
       "vendor": "TB Electric Moto",
       "vendors": [
         {
-          "buy_url": "https://tbelectricmoto.com/products/prickly-50mm-rise35mm-bars",
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/prickly-50mm-rise35mm-bars",
           "price_usd": 100,
           "vendor": "TB Electric Moto"
         }
@@ -2144,7 +2144,7 @@
       "tier": "budget",
       "price_usd": 89.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/rise3-e-moto-handlebars",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/rise3-e-moto-handlebars",
       "stock_status": "in_stock",
       "weight_kg": null,
       "power_change_kw": null,
@@ -2158,7 +2158,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 89.0,
-          "buy_url": "https://tbelectricmoto.com/products/rise3-e-moto-handlebars"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/rise3-e-moto-handlebars"
         }
       ],
       "weight_delta_kg": null,
@@ -2173,7 +2173,7 @@
       "tier": "budget",
       "price_usd": 91.26,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/renthal-fatbar-lite-35-40mm-rise-gold",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/renthal-fatbar-lite-35-40mm-rise-gold",
       "stock_status": "in_stock",
       "weight_kg": null,
       "power_change_kw": null,
@@ -2187,7 +2187,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 91.26,
-          "buy_url": "https://tbelectricmoto.com/products/renthal-fatbar-lite-35-40mm-rise-gold"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/renthal-fatbar-lite-35-40mm-rise-gold"
         }
       ],
       "weight_delta_kg": null,
@@ -2198,9 +2198,9 @@
       "name": "E Ride Pro SS OEM Handlebar (E7083)",
       "brand": "OEM",
       "category": "handlebar",
-      "price_usd": 39.95,
-      "vendor": "VORO Motors",
-      "buy_url": "https://voromotors.com/products/handlebar-for-e-ride-pro-ss",
+      "price_usd": null,
+      "vendor": null,
+      "buy_url": null,
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -2209,14 +2209,7 @@
         "https://voromotors.com/products/handlebar-for-e-ride-pro-ss"
       ],
       "last_checked": "2026-10-15",
-      "vendors": [
-        {
-          "vendor": "VORO Motors",
-          "price_usd": 39.95,
-          "buy_url": "https://voromotors.com/products/handlebar-for-e-ride-pro-ss",
-          "affiliate": false
-        }
-      ],
+      "vendors": [],
       "image": "img/parts/voro-eride-ss-handlebar.webp"
     },
     {
@@ -2226,7 +2219,7 @@
       "category": "handlebar",
       "price_usd": 18.99,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/talaria-komodo-oem-handlebar-base",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-handlebar-base",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -2247,7 +2240,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 18.99,
-          "buy_url": "https://tbelectricmoto.com/products/talaria-komodo-oem-handlebar-base"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-oem-handlebar-base"
         }
       ],
       "weight_delta_kg": null,
@@ -2260,7 +2253,7 @@
       "category": "handlebar",
       "price_usd": 27.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/talaria-komodo-1-bar-risers",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-1-bar-risers",
       "tier": "budget",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -2282,7 +2275,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 27.0,
-          "buy_url": "https://tbelectricmoto.com/products/talaria-komodo-1-bar-risers"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/talaria-komodo-1-bar-risers"
         },
         {
           "vendor": "GritShift",
@@ -2300,7 +2293,7 @@
       "category": "handlebar",
       "price_usd": 36.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/surron-ultra-bee-bar-mount",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/surron-ultra-bee-bar-mount",
       "tier": "budget",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -2321,7 +2314,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 36.0,
-          "buy_url": "https://tbelectricmoto.com/products/surron-ultra-bee-bar-mount"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/surron-ultra-bee-bar-mount"
         }
       ],
       "weight_delta_kg": null,
@@ -2506,7 +2499,7 @@
       "category": "handlebar",
       "price_usd": 39.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/handlebar-riser-cnc-aluminum-15mm-surron-ultra-bee",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/handlebar-riser-cnc-aluminum-15mm-surron-ultra-bee",
       "tier": "budget",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -2527,7 +2520,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 39.0,
-          "buy_url": "https://tbelectricmoto.com/products/handlebar-riser-cnc-aluminum-15mm-surron-ultra-bee"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/handlebar-riser-cnc-aluminum-15mm-surron-ultra-bee"
         }
       ],
       "weight_delta_kg": null,
@@ -2540,7 +2533,7 @@
       "category": "handlebar",
       "price_usd": 60.0,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/sur-ron-light-bee-handlebar-mount",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/sur-ron-light-bee-handlebar-mount",
       "tier": "mid",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -2561,7 +2554,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 60.0,
-          "buy_url": "https://tbelectricmoto.com/products/sur-ron-light-bee-handlebar-mount"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/sur-ron-light-bee-handlebar-mount"
         }
       ],
       "weight_delta_kg": null,
@@ -4043,7 +4036,7 @@
       "category": "handlebar",
       "price_usd": 89.95,
       "vendor": "TB Electric Moto",
-      "buy_url": "https://tbelectricmoto.com/products/odi-podium-handlebars-7-8th-altis-sigma-rtr",
+      "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/odi-podium-handlebars-7-8th-altis-sigma-rtr",
       "tier": "midrange",
       "is_upgrade": true,
       "stock_status": "in_stock",
@@ -4064,7 +4057,7 @@
         {
           "vendor": "TB Electric Moto",
           "price_usd": 89.95,
-          "buy_url": "https://tbelectricmoto.com/products/odi-podium-handlebars-7-8th-altis-sigma-rtr"
+          "buy_url": "https://tbelectricmoto.com/discount/JOSHJORGENSEN?redirect=/products/odi-podium-handlebars-7-8th-altis-sigma-rtr"
         }
       ]
     },
@@ -4075,7 +4068,7 @@
       "category": "handlebar",
       "price_usd": 99.0,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-handlebar",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-handlebar%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -4096,7 +4089,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 99.0,
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-handlebar"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-handlebar%3Fref%3Deejkbrkx"
         }
       ]
     },
@@ -4107,7 +4100,7 @@
       "category": "handlebar",
       "price_usd": 35.0,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-handlebars-mount",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-handlebars-mount%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -4128,7 +4121,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 35.0,
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-handlebars-mount"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-handlebars-mount%3Fref%3Deejkbrkx"
         }
       ]
     },
@@ -4139,7 +4132,7 @@
       "category": "handlebar",
       "price_usd": 28.79,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-handlebars-mount-assembly",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-handlebars-mount-assembly%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -4160,7 +4153,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 28.79,
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-ebike-handlebars-mount-assembly"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-ebike-handlebars-mount-assembly%3Fref%3Deejkbrkx"
         }
       ]
     },
@@ -4171,7 +4164,7 @@
       "category": "handlebar",
       "price_usd": 59.99,
       "vendor": "Tuttio",
-      "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-se-ebike-crossbar-pad",
+      "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-se-ebike-crossbar-pad%3Fref%3Deejkbrkx",
       "tier": "OEM",
       "is_upgrade": false,
       "stock_status": "in_stock",
@@ -4192,7 +4185,7 @@
         {
           "vendor": "Tuttio",
           "price_usd": 59.99,
-          "buy_url": "https://tuttiosport.com/products/tuttio-soleil01-se-ebike-crossbar-pad"
+          "buy_url": "https://tuttiosport.com/discount/JOSHJORGENSEN?redirect=/products/tuttio-soleil01-se-ebike-crossbar-pad%3Fref%3Deejkbrkx"
         }
       ]
     },
