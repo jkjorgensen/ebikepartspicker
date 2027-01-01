@@ -3428,3 +3428,25 @@ body, .start { padding-bottom: 40px !important; }
 }
 .b-hero-right { display: flex !important; flex-direction: column !important; }
 .b-promo { flex: 1 1 auto !important; }
+
+/* Align home sections with the hero container. */
+#start .b-shell .popular {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 34px 0 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+#start > .featured:not([hidden]), #start > .ux-shelf:not([hidden]) {
+  width: min(1240px, calc(100% - 40px)) !important;
+  max-width: 1240px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+@media (max-width: 900px) {
+  #start > .featured:not([hidden]), #start > .ux-shelf:not([hidden]) {
+    width: calc(100% - 24px) !important;
+  }
+}
