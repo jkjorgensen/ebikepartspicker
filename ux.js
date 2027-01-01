@@ -519,3 +519,91 @@ if(document.getElementById('app')){
   if(window.__app) start(); else { document.addEventListener('ebpp:app', start); document.addEventListener('DOMContentLoaded', start); }
 } else if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
+/* Color system Jan 1: mark the current section in the category nav (one active state). */
+(function(){
+  function mark(){
+    var p = location.pathname;
+    var bars = document.querySelectorAll('.b-catbar');
+    if(!bars.length) return;
+    var target = null;
+    if(/^\/bikes(\/|$)/.test(p)) target = '/bikes/';
+    else if(/^\/compare(\/|$)/.test(p)) target = '/compare/';
+    else if(/^\/power(\/|$)/.test(p)) target = '/power/';
+    else if(/^\/parts\/([^\/]+)/.test(p)) target = '/parts/' + p.split('/')[2] + '/';
+    else if(document.getElementById('app') && !document.getElementById('start')) target = null;
+    bars.forEach(function(bar){
+      bar.querySelectorAll('a').forEach(function(a){
+        var h = a.getAttribute('href');
+        var on = target && h === target;
+        if(!target && bar.closest('#start') && h === '/bikes/') on = false;
+        a.classList.toggle('on', !!on);
+        if(on) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+      });
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', mark); else mark();
+})();
+
+/* Hybrid palette Jan 1: mobile bottom nav active state follows the current page. */
+(function(){
+  function isBuilder(){
+    var app = document.getElementById('app'), start = document.getElementById('start');
+    if(!app) return false;
+    if(start && !start.hidden) return false;
+    return !app.hidden;
+  }
+  function garageOpen(){
+    var g = document.querySelector('.ux-pick');
+    return !!(g && !g.hidden && g.getClientRects().length);
+  }
+  function markNav(){
+    var nav = document.querySelector('.b-mobnav');
+    if(!nav) return;
+    var p = location.pathname, key = null;
+    if(garageOpen()) key = 'My Garage';
+    else if(isBuilder()) key = 'Builder';
+    else if(p === '/' || p === '/index.html') key = 'Home';
+    else if(p.indexOf('/bikes') === 0) key = 'Bikes';
+    else if(p.indexOf('/parts') === 0 || p.indexOf('/compare') === 0 || p.indexOf('/upgrades') === 0) key = 'Parts';
+    nav.querySelectorAll('.b-mni').forEach(function(el){
+      var label = (el.textContent || '').trim();
+      var on = key !== null && label === key;
+      el.classList.toggle('on', on);
+      if(on) el.setAttribute('aria-current','page'); else el.removeAttribute('aria-current');
+    });
+  }
+  function init(){
+    markNav();
+    window.addEventListener('hashchange', function(){ setTimeout(markNav, 50); });
+    window.addEventListener('popstate', function(){ setTimeout(markNav, 50); });
+    document.addEventListener('click', function(){ setTimeout(markNav, 120); }, true);
+    if(window.MutationObserver){
+      var mo = new MutationObserver(function(){ markNav(); });
+      mo.observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:['hidden']});
+    }
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+
+/* Hybrid palette Jan 1: on phones the builder tabs are a separate compact row
+   directly below the category nav, with no overlap. */
+(function(){
+  var tabs = document.querySelector('#app .topbar .tabs');
+  var bar = document.querySelector('#app > .b-catbar');
+  if(!tabs || !bar) return;
+  var home = tabs.parentElement, next = tabs.nextSibling;
+  var mq = window.matchMedia('(max-width: 640px)');
+  function place(){
+    if(mq.matches){
+      if(tabs.parentElement !== bar.parentElement){
+        bar.insertAdjacentElement('afterend', tabs);
+      }
+      tabs.classList.add('builder-tabs');
+    } else {
+      tabs.classList.remove('builder-tabs');
+      if(tabs.parentElement !== home){ home.insertBefore(tabs, next); }
+    }
+  }
+  place();
+  if(mq.addEventListener) mq.addEventListener('change', place); else mq.addListener(place);
+})();
