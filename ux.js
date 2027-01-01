@@ -519,3 +519,27 @@ if(document.getElementById('app')){
   if(window.__app) start(); else { document.addEventListener('ebpp:app', start); document.addEventListener('DOMContentLoaded', start); }
 } else if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
+/* Color system Jan 1: mark the current section in the category nav (one active state). */
+(function(){
+  function mark(){
+    var p = location.pathname;
+    var bars = document.querySelectorAll('.b-catbar');
+    if(!bars.length) return;
+    var target = null;
+    if(/^\/bikes(\/|$)/.test(p)) target = '/bikes/';
+    else if(/^\/compare(\/|$)/.test(p)) target = '/compare/';
+    else if(/^\/power(\/|$)/.test(p)) target = '/power/';
+    else if(/^\/parts\/([^\/]+)/.test(p)) target = '/parts/' + p.split('/')[2] + '/';
+    else if(document.getElementById('app') && !document.getElementById('start')) target = null;
+    bars.forEach(function(bar){
+      bar.querySelectorAll('a').forEach(function(a){
+        var h = a.getAttribute('href');
+        var on = target && h === target;
+        if(!target && bar.closest('#start') && h === '/bikes/') on = false;
+        a.classList.toggle('on', !!on);
+        if(on) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+      });
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', mark); else mark();
+})();
