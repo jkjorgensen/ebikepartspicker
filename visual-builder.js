@@ -461,15 +461,11 @@
       if (DEBUG_MODE) {
         var dbg = document.getElementById('vbDebugPanel');
         dbg.hidden = false;
-        dbg.textContent = 'DEBUG LAYERS (' + liveCount + ')
-Occlusion: ' + (info.occZones.join(', ') || 'none') +
-          '
-Plastics tint: ' + (info.hasPlasticsTint ? WRAP_COLOR : 'off') + '
-' +
+        dbg.textContent = 'DEBUG LAYERS (' + liveCount + ')' + '\nOcclusion: ' + (info.occZones.join(', ') || 'none') +
+          '\nPlastics tint: ' + (info.hasPlasticsTint ? WRAP_COLOR : 'off') + '\n' +
           info.activeLayers.map(function (al) {
             return '- ' + al.pid + ' [' + al.cfg.z + '] ' + JSON.stringify(al.cfg.placements);
-          }).join('
-');
+          }).join('\n');
       }
     });
   }
