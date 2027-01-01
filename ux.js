@@ -585,8 +585,8 @@ if(document.getElementById('app')){
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
 
-/* Hybrid palette Jan 1: on phones the builder tab row sits inside the category nav row,
-   so the builder header is the same height as the other pages. */
+/* Hybrid palette Jan 1: on phones the builder tabs are a separate compact row
+   directly below the category nav, with no overlap. */
 (function(){
   var tabs = document.querySelector('#app .topbar .tabs');
   var bar = document.querySelector('#app > .b-catbar');
@@ -594,8 +594,15 @@ if(document.getElementById('app')){
   var home = tabs.parentElement, next = tabs.nextSibling;
   var mq = window.matchMedia('(max-width: 640px)');
   function place(){
-    if(mq.matches){ if(tabs.parentElement !== bar) bar.insertBefore(tabs, bar.firstChild); }
-    else if(tabs.parentElement !== home){ home.insertBefore(tabs, next); }
+    if(mq.matches){
+      if(tabs.parentElement !== bar.parentElement){
+        bar.insertAdjacentElement('afterend', tabs);
+      }
+      tabs.classList.add('builder-tabs');
+    } else {
+      tabs.classList.remove('builder-tabs');
+      if(tabs.parentElement !== home){ home.insertBefore(tabs, next); }
+    }
   }
   place();
   if(mq.addEventListener) mq.addEventListener('change', place); else mq.addListener(place);

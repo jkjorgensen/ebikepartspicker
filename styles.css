@@ -2669,7 +2669,7 @@ body:not(.tp) #start .b-catbar a[href="/bikes/"] {
 }
 
 /* Builder header on phones: logo + Submit on row 1, search + garage on row 2,
-   tabs folded into the category nav row so total height matches other pages */
+   tabs in a compact row below the category nav */
 @media (max-width: 640px) {
   #app .topbar {
     display: grid !important;
@@ -2681,44 +2681,12 @@ body:not(.tp) #start .b-catbar a[href="/bikes/"] {
   #app .topbar .logo { grid-column: 1; grid-row: 1; }
   #app .topbar .suggestbtn { grid-column: 2; grid-row: 1; order: 0 !important; margin: 0 !important; justify-self: end; }
   #app .topbar .ux-tools { grid-column: 1 / -1; grid-row: 2; order: 0 !important; width: 100%; }
-  #app .topbar .tabs {
-    position: absolute !important;
-    left: 12px; right: 12px;
-    top: calc(100% + 5px);
-    height: 32px !important;
-    margin: 0 !important;
-    padding: 2px !important;
-    order: 0 !important;
-    z-index: 56;
-    overflow-x: auto;
-  }
-  #app .topbar .tab { padding: 4px 11px !important; font-size: 13px !important; }
-  #app > .b-catbar { margin-top: 42px; }
 }
 #app .topbar { position: relative; }
 
 /* Remaining red accents that are not sale/warning: make neutral */
 .b-promo-tag { background: #ffffff !important; color: #1a1a1a !important; }
 .steplabel .stepnum { background: #222222 !important; color: #ffffff !important; }
-@media (max-width: 640px) {
-  #app > .b-catbar { margin-top: 0 !important; display: flex; align-items: stretch; }
-  #app > .b-catbar > .tabs {
-    flex: 0 0 auto;
-    display: flex;
-    align-items: center;
-    height: auto !important;
-    margin: 5px 0 5px 12px !important;
-    padding: 2px !important;
-    max-width: 62%;
-    overflow-x: auto;
-    scrollbar-width: none;
-    background: #f2f2f2 !important;
-    border: 1px solid #e3e3e3 !important;
-    border-radius: 999px;
-  }
-  #app > .b-catbar > .tabs .tab { padding: 4px 10px !important; font-size: 12.5px !important; white-space: nowrap; }
-  #app > .b-catbar > .b-catbar-in { flex: 1 1 auto; min-width: 0; width: auto; padding-left: 8px; overflow-x: auto; }
-}
 /* Bike/part pages set button text via --accent-ink (white); force dark text on volt buttons */
 .tp-main .cta, .tp-main .buybtn, .tp-main .sbuy-voro, .seo-cta .cta, .pp-cta, a.pp-cta,
 .tp-main .cta:hover, .tp-main .buybtn:hover, .tp-main .sbuy-voro:hover {
@@ -2726,3 +2694,58 @@ body:not(.tp) #start .b-catbar a[href="/bikes/"] {
 }
 .seo-main a.pp-cta, .seo-main a.pp-cta:hover { color: #111111 !important; }
 .pp-cta:hover, a.pp-cta:hover { filter: none !important; background: #b4de2a !important; }
+
+/* Builder phone navigation: independent compact scrollable rows, no overlap */
+@media (max-width: 640px) {
+  #app > .b-catbar { margin-top: 0 !important; display: block; }
+  #app > .builder-tabs {
+    position: static !important;
+    display: flex !important;
+    flex-wrap: nowrap;
+    align-items: center;
+    box-sizing: border-box;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 36px !important;
+    margin: 0 !important;
+    padding: 0 12px !important;
+    gap: 4px;
+    overflow-x: auto !important;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    background: #f7f7f7 !important;
+    border: 0 !important;
+    border-bottom: 1px solid #e3e3e3 !important;
+    border-radius: 0 !important;
+  }
+  #app > .builder-tabs::-webkit-scrollbar { display: none; }
+  #app > .builder-tabs .tab {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    align-self: stretch;
+    box-sizing: border-box;
+    padding: 4px 10px !important;
+    font-size: 12.5px !important;
+    line-height: 1.2;
+    white-space: nowrap;
+    border-radius: 0 !important;
+  }
+}
+
+/* Regular prices and totals are neutral; red remains for sales and warnings */
+#app #mTotal, #app .metric:first-child strong, #mTotal,
+.brow.total .p, .card .gtotal span:last-child, .uprice {
+  color: #222222 !important;
+}
+
+/* Other non-sale accents */
+#app .cname, .feat-submit a { color: #525252 !important; }
+body .seo-main h2::after { background: #d4d4d4 !important; box-shadow: none !important; }
+a.rb:not(.brow .rb) {
+  background: #f7f7f7 !important;
+  color: #222222 !important;
+  border-color: #d4d4d4 !important;
+  box-shadow: none !important;
+}
