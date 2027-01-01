@@ -1,7 +1,7 @@
 """Generate static crawlable pages from the app data. Run: python scripts/seo_extract.py /tmp/seo.json && python scripts/build_seo.py /tmp/seo.json"""
 import json,sys,os,html,shutil,urllib.parse,re,glob as _glob
 D=json.load(open(sys.argv[1])); ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE='https://ebikepartspicker.net'; V='4.17.88'; IMGV='4.5.0'; TODAY='2027-01-01'; STOCK_CHECKED='Jan 1, 2027'
+BASE='https://ebikepartspicker.net'; V='4.17.89'; IMGV='4.5.0'; TODAY='2027-01-01'; STOCK_CHECKED='Jan 1, 2027'
 # PWA service-worker registration snippet (plain string, NOT an f-string:
 # its braces would break the page() f-string below).
 SWREG="<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});}</script>"
@@ -334,7 +334,7 @@ for b in seo_bikes:
 <figure class="seo-hero" data-ux-pagebike="{e(bid)}" data-name="{e(b['name'])}"><img src="/img/bikes/{pimg}-800.webp?v={IMGV}" srcset="/img/bikes/{pimg}-800.webp?v={IMGV} 800w, /img/bikes/{pimg}.webp?v={IMGV} 1600w" sizes="(max-width: 900px) 100vw, 720px" fetchpriority="high" decoding="async" alt="{e(b['name'])} electric dirt bike" width="1600" height="1000"></figure>
 <dl class="seo-specs">{specs}</dl>
 {owner_reports_html(bid)}{mfr_specs_html(bid,b['name'])}{bikebuy}
-<p class="seo-cta"><a class="cta" href="{e(builder(bid))}">Build your {e(b['name'])}</a></p>
+<p class="seo-cta"><a class="cta" href="{e(builder(bid))}">Build your {e(b['name'])}</a>{(' <a class="ghostbtn" href="/builder/visual/" style="text-decoration:none">Visual Builder (Light Bee X) &rarr;</a>') if bid=='lightbee' else ''}</p>
 {extra}<nav class="seo-toc">{toc}</nav>{secs}
 {faqh}{G.guide_bike_buy(b,BUY_URLS,bike_buy_html)}<p>{FM}<a href="/bikes/">All bikes</a></p>"""
   shown=parts[:100]
@@ -618,12 +618,12 @@ urls.append(page('/upcoming/','Upcoming E-Motos | eBikePartsPicker',
   f'Announced and pre-order e-motos, with listed prices and sources. Release dates change — checked {_up["checked"]}.',
   _up_body,[('Home','/'),('Upcoming e-motos','/upcoming/')]))
 
-static=['/','/about.html','/fitment-methodology.html','/affiliate-disclosure.html','/contact.html','/privacy.html','/terms.html','/report-a-part.html','/submission-guidelines.html','/submit-build.html']
+static=['/','/builder/visual/','/about.html','/fitment-methodology.html','/affiliate-disclosure.html','/contact.html','/privacy.html','/terms.html','/report-a-part.html','/submission-guidelines.html','/submit-build.html']
 # Static hand-written pages had no canonical tag, so Google picked one itself (and /about vs /about.html vs /about/
 # are all reachable). Stamp a self-canonical that equals the sitemap URL exactly (extensionless, as Cloudflare Pages serves it).
 for _s_ in static:
   _fp=os.path.join(ROOT,_s_.strip('/') or 'index.html')
-  if _s_=='/' or not os.path.exists(_fp): continue
+  if _s_=='/' or _s_.endswith('/') or not os.path.exists(_fp): continue
   _t=open(_fp).read()
   if 'rel="canonical"' not in _t:
     _t=_t.replace('<link rel="icon"','<link rel="canonical" href="'+BASE+_s_[:-5]+'">\n<link rel="icon"',1)
@@ -637,7 +637,7 @@ def _ondisk(sec):
     if 'name="robots"' in open(_f).read(): continue
     out.append(BASE+uq('/'+os.path.relpath(os.path.dirname(_f),ROOT)+'/'))
   return out
-allu=[BASE+(s[:-5] if s.endswith('.html') else s) for s in static if os.path.exists(os.path.join(ROOT,s.strip('/') or 'index.html'))]+[u for u in urls if u not in NOINDEX and u not in DUPS]+[u for u in _ondisk('compare')+_ondisk('upgrades') if u not in urls]
+allu=[BASE+(s[:-5] if s.endswith('.html') else s) for s in static if os.path.exists(os.path.join(ROOT,s.strip('/') or 'index.html')) or os.path.exists(os.path.join(ROOT,s.strip('/'),'index.html'))]+[u for u in urls if u not in NOINDEX and u not in DUPS]+[u for u in _ondisk('compare')+_ondisk('upgrades') if u not in urls]
 open(os.path.join(ROOT,'sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'  <url><loc>{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in allu)+'</urlset>\n')
 open(os.path.join(ROOT,'robots.txt'),'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\n')
 print(len(allu),'urls',len(NOINDEX),'thin bike pages noindex',len(DUPS),'duplicate part pages canonicalised to a primary')
