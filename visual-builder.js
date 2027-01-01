@@ -5,7 +5,7 @@
   var BIKE = null;
   var PARTS_BY_PID = {};
   var CAT_PARTS = {};
-  var ACTIVE_CAT = 'wheels';
+  var ACTIVE_CAT = 'decals';
   var SELECTED = [];
   var WRAP_COLOR = 'volt';
   var VIEW_MODE = 'bike';
@@ -16,6 +16,7 @@
   var ACTIVE_CANVAS = 'A';
   var RENDER_SEQ = 0;
   var PULSE_TIMER = null;
+  var LAST_LIST_CLICK = null;
   var DEBUG_MODE = location.search.indexOf('debug=layers') !== -1;
 
   function fitEvidence(pid, bikeId) {
@@ -84,6 +85,11 @@
 
   function hasVisualLayer(pid) {
     return !!(CONFIG && CONFIG.layers && CONFIG.layers[pid]);
+  }
+
+  function isListOnlyCategory(vc) {
+    var items = CAT_PARTS[vc.id] || [];
+    return !!vc.listOnly || !items.some(function (p) { return p.hasLayer; });
   }
 
   function buildCatalog() {
@@ -197,6 +203,7 @@
       }
       SELECTED.push(pid);
     }
+    LAST_LIST_CLICK = p.hasLayer ? null : { pid: pid, added: SELECTED.indexOf(pid) !== -1 };
     syncHash();
     renderAll(true);
   }
@@ -204,6 +211,7 @@
   function applyPreset(presetId) {
     var pr = CONFIG.presets.find(function (x) { return x.id === presetId; });
     if (!pr) return;
+    LAST_LIST_CLICK = null;
     SELECTED = (pr.pids || []).filter(function (pid) { return !!PARTS_BY_PID[pid]; });
     if (pr.wrapColor) WRAP_COLOR = pr.wrapColor;
     syncHash();
@@ -452,10 +460,14 @@
         badge.hidden = true;
       }
 
-      if (liveCount > 0) {
+      if (LAST_LIST_CLICK) {
+        note.textContent = 'Shown in your build list' + (LAST_LIST_CLICK.added ? ': ' + PARTS_BY_PID[LAST_LIST_CLICK.pid].name + ' added.' : ': ' + PARTS_BY_PID[LAST_LIST_CLICK.pid].name + ' removed.');
+      } else if (info.activeLayers.length > 0) {
         note.textContent = 'Real catalog photos composited on Light Bee X (' + liveCount + ' active).';
+      } else if (info.hasPlasticsTint) {
+        note.textContent = 'Plastics color preview on Light Bee X.';
       } else {
-        note.textContent = 'Tap any part below to swap it live on the bike.';
+        note.textContent = 'Choose a color in Decals to preview it on the bike.';
       }
 
       if (DEBUG_MODE) {
@@ -490,7 +502,8 @@
       var cnt = selectedInCat(vc.id).length;
       var on = vc.id === ACTIVE_CAT;
       return '<button type="button" role="tab" aria-selected="' + (on ? 'true' : 'false') + '" class="vb-ctab' + (on ? ' on' : '') + '" data-vb-cat="' + esc(vc.id) + '">' +
-        '<span>' + esc(vc.label) + '</span>' +
+        '<span class="vb-ctab-label"><span>' + esc(vc.label) + '</span>' +
+        (isListOnlyCategory(vc) ? '<small class="vb-ctab-note">Shown in your build list</small>' : '') + '</span>' +
         '<span class="vb-ctab-cnt' + (cnt ? '' : ' zero') + '">' + cnt + '</span>' +
         '</button>';
     }).join('');
@@ -504,7 +517,7 @@
     var meta = document.getElementById('vbCatMeta');
     meta.innerHTML =
       '<div><strong>' + esc(vc.label) + '</strong> &middot; ' + items.length + ' confirmed (' + inStockCnt + ' in stock)</div>' +
-      '<span>' + (layerCnt ? layerCnt + ' live on bike' : 'List selection only') + (vc.multi ? ' &middot; Multi-select' : ' &middot; Pick 1') + '</span>';
+      '<span>' + (isListOnlyCategory(vc) ? '<strong class="vb-list-note" role="status" id="vbListNote">Shown in your build list</strong>' : layerCnt + ' live on bike') + (vc.multi ? ' &middot; Multi-select' : ' &middot; Pick 1') + '</span>';
 
     var swBar = document.getElementById('vbSwatchBar');
     if (vc.id === 'decals') {
@@ -538,7 +551,7 @@
         ? '<span class="vb-badge-oos">Out of stock</span>'
         : '<span class="vb-badge-fit">&#10003; Confirmed Fit</span>';
       var dropBadge = p.was ? '<span class="vb-badge-drop">Was ' + money(p.was) + '</span>' : '';
-      var layerBadge = p.hasLayer ? '' : '<span class="vb-badge-nolayer">No on-bike preview</span>';
+      var layerBadge = p.hasLayer ? '' : '<span class="vb-badge-nolayer">Shown in your build list</span>';
       return '<button type="button" class="vb-card' + (sel ? ' sel' : '') + (p.oos ? ' oos' : '') + '" data-vb-pid="' + esc(p.pid) + '" aria-pressed="' + (sel ? 'true' : 'false') + '">' +
         '<div class="vb-thumb">' + thumb + '</div>' +
         '<div class="vb-card-body">' +
@@ -597,6 +610,7 @@
         '<div class="vb-sel-info">' +
           '<div class="vb-sel-cat">' + esc(p.vcatLabel) + (p.oos ? ' &middot; OUT OF STOCK' : '') + '</div>' +
           '<div class="vb-sel-name">' + esc(p.name) + '</div>' +
+          (p.hasLayer ? '' : '<div class="vb-sel-note">Shown in your build list</div>') +
           '<div class="vb-sel-links">' +
             '<a href="' + esc(p.partUrl) + '">Part page</a>' +
             (p.buyUrl ? '<a href="' + esc(p.buyUrl) + '" target="_blank" rel="' + rel + '">Buy at ' + esc(p.vendor || 'store') + ' &rarr;</a>' : '') +
@@ -850,6 +864,7 @@
     document.getElementById('vbSwatchBar').addEventListener('click', function (e) {
       var btn = e.target.closest('[data-vb-wrap]');
       if (!btn) return;
+      LAST_LIST_CLICK = null;
       WRAP_COLOR = btn.getAttribute('data-vb-wrap');
       if (SELECTED.indexOf('ecd-wrap-lbx-solid') === -1 && PARTS_BY_PID['ecd-wrap-lbx-solid']) {
         SELECTED.push('ecd-wrap-lbx-solid');
@@ -914,7 +929,7 @@
 
   function init() {
     setViewMode('bike');
-    fetch('/data/visual-lbx.json?v=4.17.91')
+    fetch('/data/visual-lbx.json?v=4.17.93')
       .then(function (r) { return r.json(); })
       .then(function (cfg) {
         CONFIG = cfg;

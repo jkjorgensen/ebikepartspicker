@@ -642,3 +642,9 @@ body.vb-page {
   .vb-logo .wordmark { font-size: 15px !important; }
   .vb-mtab { padding: 5px 9px; font-size: 12px; }
 }
+
+.vb-ctab { padding-top: 7px; padding-bottom: 7px; }
+.vb-ctab-label { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
+.vb-ctab-note { font-size: 10px; line-height: 1.2; font-weight: 400; color: #666666; }
+.vb-cat-meta .vb-list-note { font-size: 12px; font-weight: 600; color: #525252; }
+.vb-sel-note { margin-top: 2px; font-size: 11px; color: #666666; }
